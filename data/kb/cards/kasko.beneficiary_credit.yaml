@@ -1,0 +1,16 @@
+intent: kasko.beneficiary_credit
+applies:
+  product: kasko
+blocks:
+- ref: page/kasko/overview#strahovatel-i-poluchatel
+  quote: По авто, приобретенным в кредит, – страхователь в случае ущерба, банк в случае угона или полной гибели автомобиля
+personal:
+- beneficiary
+- credit
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko/overview: db59bf70
+checked:
+  page/kasko/overview#strahovatel-i-poluchatel: file

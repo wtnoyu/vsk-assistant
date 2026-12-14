@@ -1,0 +1,19 @@
+intent: osago.benefits_disabled
+applies:
+  product: osago
+blocks:
+- ref: page/osago/faq#kakie-lgoty-polagayutsya-po-osago-grazhdanam-s-ogr
+  quote: 'Гражданам с ограниченными возможностями (в том числе детям-инвалидам), имеющим транспортные средства в соответствии с медицинскими показаниями, или их законным представителям предоставляется компенсация в размере 50 % от уплаченной ими страховой премии по договору обязательного страхования ОСАГО.
+
+    Компенсация предоставляется на один автомобиль, если им пользуется инвалид и еще не более чем два водителя, указанные в полисе ОСАГО.'
+- ref: page/osago/faq#kakie-lgoty-polagayutsya-po-osago-grazhdanam-s-ogr
+  quote: 'Для получения в заявлении о заключении договора ОСАГО нужно указать СНИЛС получателя: гражданина с ограниченными возможностями или его законного представителя, если собственник ТС он.'
+omit:
+- C-15
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/osago/faq: 4605673d
+checked:
+  page/osago/faq#kakie-lgoty-polagayutsya-po-osago-grazhdanam-s-ogr: file

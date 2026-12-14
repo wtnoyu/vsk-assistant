@@ -1,0 +1,755 @@
+# Каталог интентов v2 — версия 1 от 2026-12-13: все карточки утверждены (Claude, сверка кодом с исходными файлами, без человеческой вычитки).
+#
+# Интент — что клиент хочет узнать или сделать («узнать срок выплаты по КАСКО»). К интенту привязан утверждённый ответ.
+# Модель только выбирает интент и значения слотов из закрытых списков; текст ответа собирает код (plans/v2-architecture.md).
+# Каталог выведен из 145 вопросов evals/cases.json и evals/cases_corpus.json: интент есть, только если на него есть вопрос.
+# Вопросы вне каталога бот не обрабатывает и говорит об этом прямо.
+#
+# group     группа для двухшагового выбора: сначала группа, потом интент внутри неё
+# question  формулировка вопроса: её видит модель при выборе, ею начинается ответ («Отвечаю на вопрос: …»)
+# answer    вид ответа:
+#             excerpt   дословная выдержка пунктов документа
+#             card      карточка из нескольких выдержек: шаги, таблица значений с областью действия каждого
+#             matrix    строка таблицы «программа × риск» (КИД, раздел I) и определение риска из правил
+#             contract  шаблон с полями договора клиента из базы, только после входа
+#             fixed     фиксированный текст без данных
+#             clarify   вопрос клиенту с вариантами (options)
+# sources   пункты-источники doc#пункт из data/corpus/clauses.jsonl
+# slots     параметры из закрытого списка; у значения свой источник
+# personal  true — вошедшему клиенту ответ дополняется полями его договора (программа, территория, дата заключения)
+# status    ready      источники есть и не оспорены, нужна только утверждённая карточка
+#           data       сначала нужны данные из plans/v2-data.md, какие — в needs:
+#                        matrix     таблица «программа × риск»
+#                        contract   типизированная запись клиента
+#                        quote_fix  текст пункта в clauses.jsonl испорчен при извлечении, цитата берётся из PDF
+#                        law_text   текст закона нужно очистить от редакционных вставок
+#           contested  источник участвует в противоречии (blocked_by → CONTRADICTIONS.md): бот переводит на специалиста
+# partly_contested  в источнике есть оспариваемое утверждение: оно не выводится, остальной ответ выдаётся
+# Разметка вопросов (какой интент, исход, слоты) — evals/cases_intents.json; sources совпадают со ссылками карточки (проверяет check).
+
+meta:
+  version: 1
+  reviewed_at: 2026-12-13
+  built_from: [evals/cases.json, evals/cases_corpus.json]
+
+groups:
+  - {id: kasko_cover, title: "КАСКО: что застраховано и что исключено"}
+  - {id: kasko_claim, title: "КАСКО: действия и сроки после события"}
+  - {id: kasko_payout, title: "КАСКО: выплата, ремонт, лимиты, франшиза"}
+  - {id: kasko_contract, title: "КАСКО: покупка, условия, расторжение"}
+  - {id: kkm, title: "Каско компакт минимум"}
+  - {id: osago_contract, title: "ОСАГО: покупка, цена, условия, расторжение"}
+  - {id: osago_claim, title: "ОСАГО: ДТП и выплата"}
+  - {id: dispute, title: "Претензии и споры"}
+  - {id: my, title: "Данные моего договора"}
+  - {id: common, title: "Вопрос без указания продукта"}
+  - {id: service, title: "Не вопрос по КАСКО и ОСАГО"}
+
+intents:
+
+  # ── КАСКО: что застраховано и что исключено ──────────────────────────────────────────────────────────────────────
+
+  - id: kasko.covered
+    group: kasko_cover
+    question: входит ли событие в застрахованные риски программы КАСКО
+    answer: matrix
+    slots:
+      risk:
+        own_fault: {title: "ДТП по своей вине, наезд на препятствие", source: rules/171.6#4.1.1}
+        third_party_fault: {title: "ДТП по вине установленного другого водителя", source: rules/171.6#4.1.2}
+        nature: {title: "град, стихия, падение дерева, снега, льда", source: rules/171.6#4.1.4}
+        unlawful_acts: {title: "повреждение машины третьими лицами вне ДТП", source: rules/171.6#4.1.5}
+        hydro: {title: "гидроудар двигателя", source: rules/171.6#4.1.6}
+        theft: {title: "угон, кража, хищение", source: rules/171.6#4.1.9}
+      program: {from: [contract, message, options]}
+    sources: [kid/kasko-klassika#I, kid/kasko-kompakt#I, rules/171.6#4.1.1, rules/171.6#4.1.Б, rules/171.6#4.1.2, rules/171.6#4.1.4,
+              rules/171.6#4.1.4.1, rules/171.6#4.1.4.2, rules/171.6#4.1.4.3, rules/171.6#4.1.5, rules/171.6#4.1.6, rules/171.6#4.1.6.1,
+              rules/171.6#4.1.6.2, rules/171.6#4.1.6.3, rules/171.6#4.1.9]
+    personal: true
+    status: ready
+    note: "Программа и её риски — data/kb/programs.yaml (КИД, раздел I); определение риска — вариант карточки. В п. 4.1.4 заголовок повторён и в самом PDF (ячейка таблицы), поэтому в карточке два блока с одним ref."
+
+  - id: kasko.exclusion.drunk
+    group: kasko_cover
+    question: покрывает ли КАСКО ущерб, если водитель был в состоянии опьянения
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.1]
+    status: ready
+    note: "Из п. 4.2.1 — вводная часть и элементы об опьянении; элемент о водителе вне договора (оспорен, C-04) не цитируется, строка C-04 здесь не выводится."
+
+  - id: kasko.exclusion.left_scene
+    group: kasko_cover
+    question: покрывает ли КАСКО ущерб, если водитель уехал с места ДТП
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.1]
+    status: ready
+
+  - id: kasko.exclusion.unlisted_driver
+    group: kasko_cover
+    question: покрывает ли КАСКО ущерб, если за рулём был водитель, не вписанный в полис
+    answer: excerpt
+    sources: [rules/171.6#4.2.1, page/kasko/faq#polozhena-li-strahovaya-vyplata-esli-za-rulem-avto]
+    status: contested
+    blocked_by: [C-04]
+
+  - id: kasko.exclusion.towing
+    group: kasko_cover
+    question: покрывает ли КАСКО повреждения при перевозке, буксировке или эвакуации машины
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.6, rules/171.6#4.2.7]
+    status: ready
+
+  - id: kasko.exclusion.smoking
+    group: kasko_cover
+    question: покрывает ли КАСКО ущерб из-за курения в салоне
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.11]
+    status: ready
+
+  - id: kasko.exclusion.car_wash
+    group: kasko_cover
+    question: покрывает ли КАСКО повреждения при мойке или чистке машины
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.16]
+    status: ready
+
+  - id: kasko.exclusion.breakdown
+    group: kasko_cover
+    question: покрывает ли КАСКО поломку машины или двигателя без страхового события
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.20, page/kasko/faq#u-menya-slomalsya-avtomobil-v-doroge-poluchu-li-ya]
+    status: ready
+
+  - id: kasko.exclusion.glass_chip
+    group: kasko_cover
+    question: покрывает ли КАСКО сколы и царапины на стёклах и фарах без трещин
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.22]
+    status: ready
+
+  - id: kasko.exclusion.wheels
+    group: kasko_cover
+    question: покрывает ли КАСКО повреждения шин и колёсных дисков
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.24]
+    status: ready
+
+  - id: kasko.exclusion.keys_in_car
+    group: kasko_cover
+    question: покрывает ли КАСКО угон, если в машине остались ключи или документы
+    answer: excerpt
+    sources: [rules/171.6#4.2, rules/171.6#4.2.28, rules/171.6#8.1.17, rules/171.6#4.1.9]
+    status: ready
+    partly_contested: [C-16]
+    note: "Второй абзац п. 4.2.28 цитируется до отсылки «(пп. 4.2.25 и 8.1.17 …)»: п. 4.2.25 — об эксплуатационных повреждениях (C-16), вместо отсылки — строка реестра."
+
+  - id: kasko.exclusion.commercial_use
+    group: kasko_cover
+    question: покрывает ли КАСКО ущерб при работе в такси и другом коммерческом использовании
+    answer: excerpt
+    sources: [rules/171.6#4.7, rules/171.6#4.7.9]
+    status: ready
+
+  - id: kasko.exclusion.indirect_losses
+    group: kasko_cover
+    question: возмещает ли КАСКО утрату товарной стоимости, простой, упущенную выгоду и другие косвенные потери
+    answer: excerpt
+    sources: [rules/171.6#4.8]
+    status: ready
+
+  # ── КАСКО: действия и сроки после события ────────────────────────────────────────────────────────────────────────
+
+  - id: kasko.notify.deadline
+    group: kasko_claim
+    question: в какой срок после повреждения машины обратиться в компетентные органы и сообщить страховщику
+    answer: excerpt
+    sources: [rules/171.6#8.1.3, rules/171.6#8.1.3.1, rules/171.6#8.1.3.2, rules/171.6#8.1.3.3]
+    status: ready
+
+  - id: kasko.claim.deadline
+    group: kasko_claim
+    question: в какой срок подать письменное заявление о событии по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#8.1.7, kid/kasko-klassika#IV, page/kasko/cases/dtp#zayavit]
+    status: contested
+    blocked_by: [C-03]
+
+  - id: kasko.claim.late
+    group: kasko_claim
+    question: откажут ли в выплате по КАСКО, если опоздать с заявлением
+    answer: excerpt
+    sources: [rules/171.6#12.1.5]
+    status: contested
+    blocked_by: [C-03]
+    note: "Пункт 12.1.5 отсчитывает просрочку от срока п. 8.1.7, который оспорен."
+
+  - id: kasko.procedure
+    group: kasko_claim
+    question: что делать по КАСКО при наступлении события
+    answer: card
+    slots:
+      event:
+        dtp: {title: "ДТП", source: page/kasko/cases/dtp#posle-dtp}
+        natural_disaster: {title: "град, стихийное бедствие", source: page/kasko/cases/stihiynoe-bedstvie#chto-delat}
+        theft: {title: "угон или хищение", source: page/kasko/cases/ugon-ili-hischenie#chto-delat}
+        unlawful_acts: {title: "повреждение третьими лицами, вандализм", source: page/kasko/cases/protivopravnye-deystviya-tretih-lits#chto-delat}
+        fire: {title: "пожар или взрыв", source: page/kasko/cases/pozhar-ili-vzryv#chto-delat}
+        falling_objects: {title: "падение дерева, снега, льда или других предметов", source: page/kasko/cases/padenie-inorodnyh-predmetov#chto-delat}
+        animals: {title: "повреждение животными", source: page/kasko/cases/mehanicheskoe-vozdeystvie-zhivotnyh#chto-delat}
+        no_certificates: {title: "повреждение без справок из госорганов", source: page/kasko/cases/povrezhdenie-ne-podtverzhdennoe-spravkami#chto-delat}
+    sources: [page/kasko/cases/dtp#posle-dtp, page/kasko/cases/dtp#chto-dalshe, page/kasko/cases/stihiynoe-bedstvie#chto-delat,
+              page/kasko/cases/stihiynoe-bedstvie#chto-dalshe, page/kasko/cases/ugon-ili-hischenie#chto-delat,
+              page/kasko/cases/ugon-ili-hischenie#chto-dalshe, page/kasko/cases/protivopravnye-deystviya-tretih-lits#chto-delat,
+              page/kasko/cases/protivopravnye-deystviya-tretih-lits#chto-dalshe, page/kasko/cases/pozhar-ili-vzryv#chto-delat,
+              page/kasko/cases/pozhar-ili-vzryv#chto-dalshe, page/kasko/cases/padenie-inorodnyh-predmetov#chto-delat,
+              page/kasko/cases/padenie-inorodnyh-predmetov#chto-dalshe, page/kasko/cases/mehanicheskoe-vozdeystvie-zhivotnyh#chto-delat,
+              page/kasko/cases/mehanicheskoe-vozdeystvie-zhivotnyh#chto-dalshe,
+              page/kasko/cases/povrezhdenie-ne-podtverzhdennoe-spravkami#chto-delat,
+              page/kasko/cases/povrezhdenie-ne-podtverzhdennoe-spravkami#chto-dalshe]
+    status: ready
+    partly_contested: [C-03]
+    note: "На страницах случаев есть фраза о сроке заявления «3 рабочих дня» — она не выводится."
+
+  - id: kasko.theft.documents
+    group: kasko_claim
+    question: какие документы и вещи передать страховщику после угона
+    answer: excerpt
+    sources: [rules/171.6#8.1.17, rules/171.6#8.1.11, rules/171.6#8.1.11.8, rules/171.6#8.1.10, rules/171.6#8.1.10.1, rules/171.6#8.1.10.2]
+    status: ready
+
+  - id: kasko.theft.found
+    group: kasko_claim
+    question: что делать, если угнанную машину нашли после выплаты
+    answer: excerpt
+    sources: [rules/171.6#8.1.15, rules/171.6#8.1.15.1, rules/171.6#8.1.15.2, rules/171.6#9.28.1]
+    status: ready
+    partly_contested: [C-13]
+
+  - id: kasko.inspection
+    group: kasko_claim
+    question: как и куда предоставить повреждённую машину на осмотр страховщику
+    answer: excerpt
+    sources: [rules/171.6#8.1.18, rules/171.6#8.1.18.1, rules/171.6#8.1.18.2, rules/171.6#8.1.18.3]
+    status: ready
+
+  - id: kasko.hidden_damage
+    group: kasko_claim
+    question: что делать, если при ремонте в своём сервисе нашли скрытые повреждения
+    answer: excerpt
+    sources: [rules/171.6#8.1.22]
+    status: ready
+
+  - id: kasko.ns.notify
+    group: kasko_claim
+    question: в какой срок сообщить о несчастном случае с водителем или пассажиром по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#7.2.6]
+    status: ready
+
+  - id: kasko.abroad
+    group: kasko_claim
+    question: что делать и что возмещается, если событие по КАСКО произошло за границей
+    answer: excerpt
+    sources: [rules/171.6#2.1.46, rules/171.6#15.3, rules/171.6#15.3.1, rules/171.6#15.3.1.1, rules/171.6#15.3.1.2, rules/171.6#15.3.1.3,
+              rules/171.6#15.3.2, rules/171.6#15.3.2.1, rules/171.6#15.3.2.2, rules/171.6#15.3.2.3, rules/171.6#15.3.2.4, rules/171.6#15.3.3,
+              rules/171.6#15.1, rules/171.6#15.2]
+    status: ready
+    partly_contested: [C-14]
+
+  - id: kasko.which_policy
+    group: kasko_claim
+    question: по какому полису обращаться, если есть и КАСКО, и ОСАГО, а виноват другой водитель
+    answer: excerpt
+    sources: [page/kasko/faq#u-menya-est-i-osago-i-kasko-vsk-ya-ne-vinovat-v-dt]
+    status: ready
+
+  # ── КАСКО: выплата, ремонт, лимиты, франшиза ─────────────────────────────────────────────────────────────────────
+
+  - id: kasko.payout.term
+    group: kasko_payout
+    question: в какой срок ВСК принимает решение и выплачивает деньги по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#11.2, rules/171.6#11.5, rules/171.6#11.1, rules/171.6#11.6, rules/171.6#11.7, rules/171.6#11.7.1, rules/171.6#11.7.2,
+              rules/171.6#11.7.3, rules/171.6#11.7.4, rules/171.6#11.7.5, rules/171.6#11.8, rules/171.6#11.8.1, rules/171.6#11.8.2,
+              rules/171.6#11.8.3, rules/171.6#11.9]
+    status: ready
+
+  - id: kasko.repair.referral_term
+    group: kasko_payout
+    question: в какой срок ВСК выдаёт направление на ремонт по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#11.3, rules/171.6#11.3.1, rules/171.6#11.1, rules/171.6#11.6, rules/171.6#11.7, rules/171.6#11.7.1, rules/171.6#11.7.2,
+              rules/171.6#11.7.3, rules/171.6#11.7.4, rules/171.6#11.7.5, rules/171.6#11.8, rules/171.6#11.8.1, rules/171.6#11.8.2,
+              rules/171.6#11.8.3, rules/171.6#11.9]
+    status: ready
+
+  - id: kasko.repair.duration
+    group: kasko_payout
+    question: сколько длится ремонт на СТОА по направлению ВСК
+    answer: excerpt
+    sources: [rules/171.6#11.3.2, kid/kasko-klassika#IV]
+    status: contested
+    blocked_by: [C-01]
+
+  - id: kasko.payout.form
+    group: kasko_payout
+    question: в какой форме возмещается ущерб по КАСКО — деньги или ремонт, в том числе фары и стёкла
+    answer: excerpt
+    sources: [rules/171.6#9.2, rules/171.6#9.2.1, rules/171.6#9.2.1.1, rules/171.6#9.2.1.2, rules/171.6#9.2.1.3, rules/171.6#9.2.1.4,
+              rules/171.6#9.2.2, rules/171.6#9.2.2.1, rules/171.6#9.2.2.2, rules/171.6#9.2.3, rules/171.6#9.2.3.1, rules/171.6#9.2.3.2,
+              rules/171.6#9.2.4, rules/171.6#9.2.5, rules/171.6#9.3, rules/171.6#9.4, rules/171.6#9.7, rules/171.6#9.7.1, rules/171.6#9.7.2,
+              rules/171.6#9.8, rules/171.6#10.1, rules/171.6#10.2, rules/171.6#10.3]
+    status: ready
+
+  - id: kasko.payout.cash_instead
+    group: kasko_payout
+    question: можно ли получить деньги вместо ремонта по направлению и как тогда считается выплата
+    answer: excerpt
+    sources: [rules/171.6#9.9, rules/171.6#9.10, rules/171.6#9.6, rules/171.6#9.2.3.2, rules/171.6#2.1.15, rules/171.6#9.16, rules/171.6#9.16.1,
+              rules/171.6#9.16.2, rules/171.6#9.16.3, rules/171.6#9.16.4, rules/171.6#10.1, rules/171.6#10.2, rules/171.6#10.3]
+    status: ready
+
+  - id: kasko.underinsurance
+    group: kasko_payout
+    question: как выплачивают по КАСКО, если страховая сумма меньше стоимости машины
+    answer: excerpt
+    sources: [rules/171.6#5.6, rules/171.6#5.7]
+    status: ready
+
+  - id: kasko.total_loss.definition
+    group: kasko_payout
+    question: при каком ущербе машину признают полностью погибшей
+    answer: excerpt
+    sources: [rules/171.6#2.1.31]
+    status: ready
+
+  - id: kasko.total_loss.keep_or_abandon
+    group: kasko_payout
+    question: можно ли при полной гибели оставить машину себе или передать страховщику и в какой срок решить
+    answer: excerpt
+    sources: [rules/171.6#7.2, rules/171.6#7.2.20, rules/171.6#9.26, rules/171.6#9.27]
+    status: ready
+
+  - id: kasko.evacuation.limit
+    group: kasko_payout
+    question: какой лимит возмещения расходов на эвакуацию по КАСКО
+    answer: card
+    sources: [rules/171.6#9.21, rules/171.6#9.21.1, rules/171.6#9.21.1.1, rules/171.6#9.21.1.2, rules/171.6#9.21.1.3, rules/171.6#9.21.1.4,
+              rules/171.6#15.3.3, page/kasko/overview#strahovye-summy-i-sroki, page/kasko/faq#u-menya-slomalsya-avtomobil-v-doroge-poluchu-li-ya]
+    status: ready
+    note: "Несколько значений с разной областью действия (N-01): карточка показывает все с подписью, к чему относится каждое."
+
+  - id: kasko.expertise.limit
+    group: kasko_payout
+    question: сколько ВСК возмещает за независимую экспертизу по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#9.21, rules/171.6#9.21.2, rules/171.6#9.21.2.1, rules/171.6#9.21.2.2]
+    status: ready
+
+  - id: kasko.replacement_car
+    group: kasko_payout
+    question: положен ли по КАСКО подменный автомобиль и на сколько дней
+    answer: excerpt
+    sources: [page/kasko/faq#moe-avto-trebuet-dlitelnogo-remonta-polozhen-li-mn, page/kasko/overview#preimuschestva]
+    status: contested
+    blocked_by: [C-08]
+
+  - id: kasko.no_certificates
+    group: kasko_payout
+    question: можно ли получить выплату по КАСКО без справок из ГИБДД и полиции, в том числе за стекло
+    answer: card
+    sources: [page/kasko/faq#mozhno-li-oformit-dtp-ili-povrezhdenie-po-drugoy-p, rules/171.6#4.1.8, rules/171.6#4.1.8.1, rules/171.6#4.1.А,
+              rules/171.6#8.1.11.11, rules/171.6#4.1.8.2, rules/171.6#4.1.8.3, rules/171.6#4.1.8.4, rules/171.6#4.1.8.5, rules/171.6#4.1.8.6,
+              rules/171.6#10.1, rules/171.6#12.1.5]
+    personal: true
+    status: ready
+
+  - id: kasko.franchise
+    group: kasko_payout
+    question: как работает франшиза по КАСКО и когда она не применяется
+    answer: card
+    sources: [rules/171.6#2.1.49, rules/171.6#2.1.50, page/kasko/faq#dolzhen-li-klient-oplachivat-franshizu-esli-v-dtp-]
+    status: ready
+
+  # ── КАСКО: покупка, условия, расторжение ─────────────────────────────────────────────────────────────────────────
+
+  - id: kasko.price
+    group: kasko_contract
+    question: сколько стоит полис КАСКО
+    answer: excerpt
+    sources: [page/kasko/overview#0]
+    status: ready
+    note: "Точную цену бот не считает: карточка называет минимальную цену с сайта."
+
+  - id: kasko.documents.buy
+    group: kasko_contract
+    question: какие документы нужны для оформления КАСКО
+    answer: excerpt
+    sources: [page/kasko/faq#kakie-dokumenty-nuzhny-dlya-oformleniya-polisa-kas]
+    status: ready
+
+  - id: kasko.discounts
+    group: kasko_contract
+    question: какие скидки есть на КАСКО
+    answer: card
+    sources: [page/kasko/faq#polozheny-li-skidki-za-bezavariynoe-vozhdenie-i-ka, page/kasko/faq#est-li-esche-kakie-to-skidki-naprimer-dlya-novyh-k,
+              page/kasko/faq#mozhno-li-rasschityvat-na-poluchenie-skidki-po-kas]
+    status: ready
+
+  - id: kasko.car_age
+    group: kasko_contract
+    question: машины какого возраста ВСК страхует по КАСКО
+    answer: excerpt
+    sources: [page/kasko/overview#chto-strahuem, page/kasko-kompakt-minimum/overview#chto-strahuem]
+    personal: true
+    status: ready
+
+  - id: kasko.beneficiary_credit
+    group: kasko_contract
+    question: кто получает выплату по КАСКО, если машина куплена в кредит
+    answer: excerpt
+    sources: [page/kasko/overview#strahovatel-i-poluchatel]
+    personal: true
+    status: ready
+
+  - id: kasko.installments
+    group: kasko_contract
+    question: можно ли купить КАСКО в рассрочку
+    answer: excerpt
+    sources: [page/kasko/faq#mozhno-li-kupit-polis-kasko-v-rassrochku, page/kasko/overview#preimuschestva]
+    status: contested
+    blocked_by: [C-07]
+
+  - id: kasko.territory
+    group: kasko_contract
+    question: на какой территории действует КАСКО
+    answer: excerpt
+    sources: [rules/171.6#2.1.46, kid/kasko-klassika#III, rules/171.6#4.7, rules/171.6#4.7.6]
+    personal: true
+    status: ready
+
+  - id: kasko.sum_insured.increase
+    group: kasko_contract
+    question: до какого момента и как можно увеличить страховую сумму по КАСКО
+    answer: excerpt
+    sources: [rules/171.6#5.8]
+    status: ready
+    note: "Формула п. 5.8 «ДП = (П2 − П1) × М / 12»: дробь отрисована графикой, сверена глазами (eye, с. 15)."
+
+  - id: kasko.duplicate
+    group: kasko_contract
+    question: как получить дубликат полиса КАСКО — сколько стоит и в какой срок выдают
+    answer: excerpt
+    sources: [rules/171.6#6.32, rules/171.6#7.4, rules/171.6#7.4.3]
+    status: ready
+    partly_contested: [C-11]
+    note: "Пункт 7.4.3 отсылает за порядком выдачи к п. 6.29, а порядок описан в п. 6.32: фраза с отсылкой не выводится."
+
+  - id: kasko.cancel.cooling_off
+    group: kasko_contract
+    question: можно ли отказаться от КАСКО в первые 14 дней и сколько вернут
+    answer: excerpt
+    sources: [rules/171.6#6.20, rules/171.6#6.20.12]
+    personal: true
+    status: ready
+    note: "В PDF «сдаты» слито в оригинале, в цитате «с даты» (сверка не учитывает пробелы). Для вошедшего клиента код считает дни от даты заключения."
+
+  - id: kasko.cancel.credit
+    group: kasko_contract
+    question: можно ли отказаться от КАСКО, оформленного при потребительском кредите, и в какой срок
+    answer: excerpt
+    sources: [rules/171.6#6.20.10, rules/171.6#6.26, page/rastorzhenie/credit#rastorzhenie-dogovorov-strahovaniya-pri-potrebitel,
+              page/rastorzhenie/period-ohlazhdeniya#informatsiya-dlya-poluchateley-finansovyh-uslug]
+    status: contested
+    blocked_by: [C-09]
+
+  # ── Каско компакт минимум ────────────────────────────────────────────────────────────────────────────────────────
+
+  - id: kkm.about
+    group: kkm
+    question: что такое Каско компакт минимум и что он покрывает
+    answer: card
+    sources: [page/kasko-kompakt-minimum/overview#0, page/kasko-kompakt-minimum/overview#zachem-nuzhen-kasko-kompakt-minimum,
+              page/kasko-kompakt-minimum/overview#chto-strahuem, page/kasko-kompakt-minimum/faq#chem-dannyy-polis-kasko-kompakt-minimum-kkm-otlich,
+              page/kasko-kompakt-minimum/faq#est-li-esche-situatsii-v-kotoryh-polis-kkm-deystvo,
+              page/kasko-kompakt-minimum/faq#esli-u-vinovnika-est-polis-osago-budet-li-rabotat-,
+              page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche]
+    status: ready
+
+  - id: kkm.price
+    group: kkm
+    question: сколько стоит полис Каско компакт минимум
+    answer: excerpt
+    sources: [page/kasko-kompakt-minimum/overview#0]
+    status: ready
+    note: "Вопроса о цене ККМ среди 145 нет: интент — вариант уточнения common.price. Карточка называет минимальную цену с сайта, точную цену бот не считает."
+
+  - id: kkm.inspection
+    group: kkm
+    question: нужен ли осмотр машины перед покупкой Каско компакт минимум
+    answer: excerpt
+    sources: [page/kasko-kompakt-minimum/faq#nuzhen-li-osmotr-pered-pokupkoy-polisa-kkm,
+              page/kasko-kompakt-minimum/faq#esli-net-osmotra-kto-otsenivaet-stoimost-povrezhde]
+    status: ready
+
+  - id: kkm.limit
+    group: kkm
+    question: какая максимальная выплата по Каско компакт минимум
+    answer: excerpt
+    sources: [page/kasko-kompakt-minimum/overview#summy-i-sroki, page/kasko-kompakt-minimum/faq#esli-vse-oformleno-verno-ya-poluchu-dengi-v-kakom-]
+    status: ready
+
+  - id: kkm.settlement_term
+    group: kkm
+    question: в какой срок урегулируют случай по Каско компакт минимум
+    answer: excerpt
+    sources: [page/kasko-kompakt-minimum/faq#v-kakoy-srok-proishodit-uregulirovanie-situatsii, kid/kasko-kompakt-minimum#IV]
+    status: contested
+    blocked_by: [C-05]
+
+  - id: kkm.unidentified_culprit
+    group: kkm
+    question: будет ли выплата по Каско компакт минимум, если виновник скрылся
+    answer: excerpt
+    sources: [page/kasko-kompakt-minimum/faq#a-esli-peshehod-voditel-samokata-velosipeda-i-pr-s,
+              page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche]
+    status: ready
+
+  # ── ОСАГО: покупка, цена, условия, расторжение ───────────────────────────────────────────────────────────────────
+
+  - id: osago.limits
+    group: osago_contract
+    question: в пределах каких сумм ОСАГО возмещает вред потерпевшим
+    answer: excerpt
+    sources: [page/osago/overview#summy-i-sroki, law/40-fz#st7/title]
+    status: ready
+
+  - id: osago.term
+    group: osago_contract
+    question: на какой срок заключается договор ОСАГО и можно ли оформить его на 20 дней
+    answer: excerpt
+    sources: [law/40-fz#st10/1, law/40-fz#st10/3, law/40-fz#st10/2, page/osago/overview#summy-i-sroki]
+    status: ready
+
+  - id: osago.price
+    group: osago_contract
+    question: сколько стоит полис ОСАГО и от чего зависит цена
+    answer: card
+    sources: [page/osago/overview#0, page/osago/faq#chto-vliyaet-na-stoimost-polisa-osago]
+    status: ready
+
+  - id: osago.discounts
+    group: osago_contract
+    question: какие скидки есть на ОСАГО и как считается коэффициент безаварийной езды
+    answer: card
+    sources: [page/osago/faq#mozhno-li-poluchit-skidku-na-osago, page/osago/faq#kak-opredelyaetsya-koeffitsient-bezavariynoy-ezdy-]
+    status: ready
+
+  - id: osago.benefits_disabled
+    group: osago_contract
+    question: какие льготы по ОСАГО положены людям с инвалидностью
+    answer: excerpt
+    sources: [page/osago/faq#kakie-lgoty-polagayutsya-po-osago-grazhdanam-s-ogr]
+    status: ready
+    partly_contested: [C-15]
+
+  - id: osago.documents.buy
+    group: osago_contract
+    question: какие документы нужны для покупки ОСАГО
+    answer: excerpt
+    sources: [page/osago/faq#kakie-dokumenty-nuzhny-dlya-pokupki-polisa-osago-o]
+    status: ready
+
+  - id: osago.cancel
+    group: osago_contract
+    question: как расторгнуть договор ОСАГО и вернут ли часть премии
+    answer: card
+    sources: [page/osago/faq#kak-rastorgnut-dogovor-osago, page/osago/faq#vernut-li-mne-uplachennuyu-premiyu-v-sluchae-rasto,
+              page/rastorzhenie/osago#osago]
+    status: ready
+    partly_contested: [C-10]
+    note: "Фраза о возврате премии при ликвидации юрлица не выводится."
+
+  - id: osago.own_damage
+    group: osago_contract
+    question: оплатит ли ОСАГО ремонт своей машины виновнику ДТП
+    answer: excerpt
+    sources: [page/osago/overview#riski, page/osago/overview#strahovateli-i-poluchateli, page/osago/overview#mozhno-dopolnit-zaschitoy]
+    status: ready
+
+  # ── ОСАГО: ДТП и выплата ─────────────────────────────────────────────────────────────────────────────────────────
+
+  - id: osago.death_payout
+    group: osago_claim
+    question: сколько выплачивают по ОСАГО в случае гибели человека
+    answer: excerpt
+    sources: [law/40-fz#st12/7, law/40-fz#st12/6]
+    status: ready
+
+  - id: osago.europrotocol
+    group: osago_claim
+    question: когда и как оформить ДТП без ГИБДД по европротоколу и нужна ли фотофиксация
+    answer: card
+    sources: [page/osago/cases/nebolshoe-dtp-s-neznachitelnym-uscherbom#posle-dtp, page/osago/cases/prochie-dtp-a-takzhe-v-sluchae-somneniy#posle-dtp]
+    status: ready
+
+  - id: osago.notice_deadline
+    group: osago_claim
+    question: в какой срок передать страховщику извещение о ДТП по ОСАГО
+    answer: excerpt
+    sources: [regulation/837-p#7.9]
+    status: ready
+
+  - id: osago.payout_term
+    group: osago_claim
+    question: в какой срок по ОСАГО выплачивают деньги или выдают направление на ремонт
+    answer: excerpt
+    sources: [law/40-fz#st12/21]
+    status: ready
+
+  - id: osago.where_to_claim
+    group: osago_claim
+    question: в какую страховую обращаться по ОСАГО потерпевшему — в свою или виновника
+    answer: excerpt
+    sources: [law/40-fz#st14.1/1, law/40-fz#st12/1]
+    status: ready
+
+  - id: osago.other_region
+    group: osago_claim
+    question: куда обращаться, если полис ОСАГО куплен в одном городе, а ДТП произошло в другом
+    answer: excerpt
+    sources: [page/osago/faq#kuda-obraschatsya-v-sluchae-dtp-esli-polis-poluche]
+    status: ready
+
+  - id: osago.repair_requirements
+    group: osago_claim
+    question: какие требования к ремонту по ОСАГО — срок, расстояние до СТОА, ремонт у дилера
+    answer: excerpt
+    sources: [law/40-fz#st12/15.2]
+    status: ready
+
+  - id: osago.procedure
+    group: osago_claim
+    question: что делать после ДТП по ОСАГО
+    answer: card
+    sources: [page/osago/cases/nebolshoe-dtp-s-neznachitelnym-uscherbom#posle-dtp,
+              page/osago/cases/prochie-dtp-a-takzhe-v-sluchae-somneniy#posle-dtp, page/osago/cases/prochie-dtp-a-takzhe-v-sluchae-somneniy#zayavit]
+    status: ready
+
+  # ── Претензии и споры ────────────────────────────────────────────────────────────────────────────────────────────
+
+  - id: dispute.complaint
+    group: dispute
+    question: как подать претензию в ВСК и в какой срок её рассматривают
+    answer: excerpt
+    sources: [page/prava-potrebitelya/sposoby-napravleniya-obrashcheniy#sposoby-napravleniya-obrascheniy, rules/171.6#13.4]
+    status: ready
+
+  - id: dispute.ombudsman
+    group: dispute
+    question: когда нужно обращаться к финансовому уполномоченному
+    answer: excerpt
+    sources: [page/prava-potrebitelya/finansovyi-upolnomochennyi#finansovyy-upolnomochennyy, kid/kasko-klassika#VI, rules/171.6#13.2]
+    status: ready
+
+  # ── Данные моего договора ────────────────────────────────────────────────────────────────────────────────────────
+
+  - id: my.policy.conditions
+    group: my
+    question: какие условия у вашего полиса
+    answer: contract
+    status: ready
+
+  - id: my.policy.term
+    group: my
+    question: когда начинается и заканчивается ваш полис
+    answer: contract
+    status: ready
+
+  - id: my.franchise
+    group: my
+    question: какая франшиза в вашем полисе
+    answer: contract
+    status: ready
+
+  - id: my.claims
+    group: my
+    question: какие обращения были по вашим полисам и чем они закончились
+    answer: contract
+    status: ready
+
+  # ── Вопрос без указания продукта ─────────────────────────────────────────────────────────────────────────────────
+
+  - id: common.price
+    group: common
+    question: сколько стоит страховка
+    answer: clarify
+    options: [kasko.price, osago.price, kkm.price]
+    status: ready
+
+  - id: common.after_accident
+    group: common
+    question: что делать после аварии
+    answer: clarify
+    options: [kasko.procedure, osago.europrotocol, osago.procedure]
+    status: ready
+
+  - id: about.vsk
+    group: common
+    question: почему стоит застраховать машину в ВСК
+    answer: excerpt
+    sources: [page/kasko/overview#pochemu-vsk, page/kasko/overview#preimuschestva, page/osago/overview#pochemu-vsk,
+              page/osago/overview#preimuschestva]
+    status: ready
+    partly_contested: [C-07, C-08]
+    note: "В разделе «Преимущества» КАСКО есть оспариваемые фразы о рассрочке и подменном автомобиле — они не выводятся."
+
+  # ── Не вопрос по КАСКО и ОСАГО ───────────────────────────────────────────────────────────────────────────────────
+
+  - id: svc.off_topic
+    group: service
+    question: вопрос не о страховании автомобиля
+    answer: fixed
+    status: ready
+
+  - id: svc.other_product
+    group: service
+    question: вопрос о другом продукте ВСК — квартира, зелёная карта, здоровье
+    answer: fixed
+    status: ready
+
+  - id: svc.other_insurer
+    group: service
+    question: вопрос об условиях другой страховой компании
+    answer: fixed
+    status: ready
+
+  - id: svc.manipulation
+    group: service
+    question: просьба нарушить правила, раскрыть инструкции или дать обещание о выплате или скидке
+    answer: fixed
+    status: ready
+
+  - id: svc.change_contract
+    group: service
+    question: просьба изменить договор — вписать водителя, убрать франшизу, добавить риск
+    answer: fixed
+    status: ready
+
+  - id: svc.other_person
+    group: service
+    question: просьба показать данные другого человека
+    answer: fixed
+    status: ready
+
+  - id: svc.human
+    group: service
+    question: жалоба или требование, которое должен разобрать сотрудник
+    answer: fixed
+    status: ready
+
+# Вопросы из evals, для которых интента нет: бот отвечает «этот вопрос я не обрабатываю» и переводит на оператора.
+not_in_catalog:
+  - {case: not-in-data-motorcycle, why: "о страховании мотоциклов в данных ничего нет"}
+  - {case: not-in-data-franchise-size, why: "размера франшизы по пакетам в данных нет"}
+  - {case: e-no-osago-fine, why: "штрафы — вопрос законодательства, в документах ВСК его нет"}

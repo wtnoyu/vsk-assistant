@@ -1,0 +1,16 @@
+intent: kkm.inspection
+applies:
+  product: kkm
+blocks:
+- ref: page/kasko-kompakt-minimum/faq#nuzhen-li-osmotr-pered-pokupkoy-polisa-kkm
+  quote: Нужен ли осмотр перед покупкой полиса ККМ? Нет, осмотр не нужен.
+- ref: page/kasko-kompakt-minimum/faq#esli-net-osmotra-kto-otsenivaet-stoimost-povrezhde
+  quote: Если нет осмотра, кто оценивает стоимость повреждений ТС? Размер ущерба оценивает Страховщик или СТОА по направлению Страховщика.
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko-kompakt-minimum/faq: de1ec7a5
+checked:
+  page/kasko-kompakt-minimum/faq#nuzhen-li-osmotr-pered-pokupkoy-polisa-kkm: file
+  page/kasko-kompakt-minimum/faq#esli-net-osmotra-kto-otsenivaet-stoimost-povrezhde: file

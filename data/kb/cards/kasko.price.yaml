@@ -1,0 +1,14 @@
+intent: kasko.price
+applies:
+  product: kasko
+blocks:
+- ref: page/kasko/overview#0
+  quote: от 13 500 ₽
+  lead: 'Цена полиса на странице продукта на сайте ВСК:'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko/overview: db59bf70
+checked:
+  page/kasko/overview#0: file

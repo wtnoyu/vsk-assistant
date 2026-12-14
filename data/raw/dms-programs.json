@@ -1,0 +1,2743 @@
+{
+ "source": {
+  "id": "dms-programs",
+  "name": "ДМС: программы",
+  "path": "/dms/programs",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 57,
+  "template": "generic",
+  "collection": "DmsPrograms",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/programs",
+ "fetched_at": "2026-12-11",
+ "content_sha": "b50e5f9e6b15",
+ "payload": {
+  "translations": [
+   {
+    "sectionTitle": "Преимущества",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "advantagesCards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>От 11 человек</h3>",
+       "content": "<p>Программы для компаний<br>с коллективом от 11 человек</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Более 9 000 лечебных учреждений&nbsp;</h3>",
+       "content": "<p>задействованы в обслуживании клиентов по ДМС ВСК</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Для взрослых и детей</h3>",
+       "content": "<p>Амбулаторно-поликлиническая помощь для взрослых и детей, включая стоматологию, а также выезд врача на дом</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Полный цикл медицинского сопровождения</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 4,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Личный кабинет</h3>",
+       "content": "<p>на сайте и в мобильном приложении</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Клиники с современным оборудованием</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "tables": [
+   {
+    "header": [
+     {
+      "DmsProgramType_id": {
+       "order": 0,
+       "translations": [
+        {
+         "name": "Классический",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 2,
+       "translations": [
+        {
+         "name": "Основной",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 3,
+       "translations": [
+        {
+         "name": "Оптимальный",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 4,
+       "translations": [
+        {
+         "name": "Онлайн",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "rows": [
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Амбулаторно-поликлиническая помощь</h2>\n<h3>Медицинская помощь при остром заболевании, обострении хронического заболевания, инфекционном заболевании, травме, отравлении и других состояниях.</h3>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>лечебно-диагностические приемы врачей, выдачу листков нетрудоспособности, медицинских справок, рецептов</li>\n<li>инструментальные и лабораторные** исследования</li>\n<li>физиотерапевтическое лечение (лечебный массаж, мануальная терапия и т.д.)</li>\n<li>лечебные процедуры, вмешательства</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Амбулаторно-поликлиническое обслуживание",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 1,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Скорая медицинская помощь</h2>\n<h3>Предоставление скорой медицинской помощи, оказываемой на дому или по месту нахождения застрахованного, а также в санитарном автомобиле при транспортировке застрахованного в стационар.</h3>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>возможность круглосуточного обращения за медицинской помощью по телефонам диспетчерского пульта</li>\n<li>выезд бригад скорой медицинской помощи (СМП)</li>\n<li>оказание медицинской помощи бригадой СМП, укомплектованной необходимыми специалистами, оборудованием и медикаментами</li>\n<li>проведение всех процедур и манипуляций с целью купирования острого состояния.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Скорая медицинская помощь",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 2,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2><strong>Экстренная госпитализация</strong></h2>\n<h3><strong>Помощь при внезапных острых заболеваниях, состояниях, обострении хронических заболеваний, представляющих угрозу жизни пациента</strong></h3>\n<p><strong>Осуществляется:</strong></p>\n<ul>\n<li>лечение в стационарных условиях</li>\n<li>круглосуточное медицинское наблюдение и лечение</li>\n<li>диагностические услуги</li>\n<li>лечебные процедуры и манипуляции</li>\n<li>лечебное питание</li>\n<li>оперативное лечение</li>\n<li>оплату медикаментов и расходных материалов</li>\n<li>другие медицинские услуги и манипуляции по медицинским показаниям.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Экстренная госпитализация",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 3,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Стационарное обслуживание</h2>\n<h3>Предоставление и оплата медицинских услуг при необходимости экстренного, неотложного или планового лечения в условиях стационара любого профиля в соответствии с программой страхования.</h3>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>пребывание в профильном отделении</li>\n<li>диагностические услуги</li>\n<li>лечебные процедуры и манипуляции</li>\n<li>лечебное питание</li>\n<li>оперативное лечение</li>\n<li>оплату медикаментов и расходных материалов</li>\n<li>другие медицинские услуги и манипуляции по медицинским показаниям.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Стационарное обслуживание",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 4,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2><strong>Помощь на дому</strong></h2>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>Приемы врачей на дому</li>\n<li>Оформление медицинской документации</li>\n<li>Организация госпитализации</li>\n<li>Услуги среднего медперсонала на дому</li>\n<li>назначение лечения</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Помощь на дому",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 5,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Стоматологическое обслуживание</h2>\n<h3>Оказание консультативных, диагностических, лечебных, профилактических услуги при заболеваниях зубов и мягких тканей полости рта.</h3>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>осмотр и рекомендации по необходимому уходу за полостью рта</li>\n<li>лечение заболеваний мягких тканей полости рта</li>\n<li>рентгенографию, визиографию, другие обследования</li>\n<li>лечение кариеса, пульпита, периодонтита, наложение пломб</li>\n<li>снятие зубных отложений</li>\n<li>покрытие зубов фторлаком</li>\n<li>другие услуги в соответствии с программой, необходимые по медицинским показаниям.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Стоматологическое обслуживание",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "translations": [
+     {
+      "title": "Виды медицинской помощи",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ]
+   },
+   {
+    "header": [
+     {
+      "DmsProgramType_id": {
+       "order": 0,
+       "translations": [
+        {
+         "name": "Классический",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 2,
+       "translations": [
+        {
+         "name": "Основной",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 3,
+       "translations": [
+        {
+         "name": "Оптимальный",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 4,
+       "translations": [
+        {
+         "name": "Онлайн",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "rows": [
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2><strong>Телемедицина</strong></h2>\n<p><strong>Программа может включать:</strong></p>\n<ul>\n<li>Медицинская помощь в вашем телефоне &mdash; онлайн-консультации (чат, аудио, видео) со специалистами медицинских центров Москвы.</li>\n<li>Терапевт, педиатр, консультации по COVID-19 &mdash; круглосуточно, 7 дней в неделю.</li>\n<li>Кардиолог, диетолог, гинеколог, гастроэнтеролог, отоларинголог, офтальмолог, невролог &mdash; с 9:00 до 18:00, с понедельника по пятницу</li>\n<li>Количество обращений не ограничено.</li>\n<li>Данные об обращениях, истории болезней, результаты анализов и обследований хранятся онлайн в удобной медицинской карте.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Телемедицина",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Медицинский советник</h2>\n<p>Круглосуточный чат с мед. советником &mdash; возможность получить быстрый ответ на любой вопрос по здоровью и мед. обслуживанию</p>\n<p>Медицинский советник &mdash; это квалифицированные врачи и медсестры, которые прошли профессиональный отбор для работы с застрахованными</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Медицинский советник",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 2,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Психологическая помощь</h2>\n<p>Дистанционные консультации до 60 минут по вопросам психологической поддержки и помощи.</p>\n<ul>\n<li>Карьера, трудности в коллективе;</li>\n<li>личные и семейные отношения, проживание кризиса;</li>\n<li>совладание с физическим состоянием (боли, зависимости);</li>\n<li>конфликты, неуверенность, одиночество;</li>\n<li>самоопределение, духовная жизнь.</li>\n</ul>\n<p>Количество консультаций не ограничено &mdash; запись в течение 24 часов с момента обращения.</p>\n<p>В поддержке работают только квалифицированные психологи.</p>\n<p>Ежедневно с 8:00 до 22:00.</p>\n<p>Предусматривается курсовое консультирование.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Психологическая помощь",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 3,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Организация услуг в рамках высокотехнологичной медицинской помощи</h2>\n<h3>Организация медицинских услуг в плановой форме застрахованным лицам, имеющим право на получение мед. помощи в рамках программы государственных гарантий по следующим направлениям:</h3>\n<ul>\n<li>сердечно-сосудистая хирургия</li>\n<li>травматология и ортопедия</li>\n<li>офтальмология</li>\n<li>оториноларингология</li>\n<li>гастроэнтерология</li>\n<li>гинекология.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Высокотехнологическая мед. помощь (в т.ч. квоты)",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 4,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Второе экспертное медицинское мнение</h2>\n<h3>Независимое экспертное медицинское заключение на основании предоставленных медицинских документов, включая поставленный диагноз.</h3>\n<p>Доступно на базе медицинских организаций на территории РФ и за ее пределами по следующим специальностям:</p>\n<ul>\n<li>онкология, кардиология, урология, гематология, пульмонология, неврология, нефрология, травматология и ортопедия.</li>\n</ul>\n<p>Предполагает обширное заключение от врача с рекомендациями по тактике дальнейших действий, предоставляется 1 раз в год, без очного физического обследования.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Второе экспертное медицинское мнение",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 5,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Защита интересов застрахованных</h2>\n<p>Интересы застрахованных в процессе медицинского обслуживания защищают опытные врачи и эксперты.</p>\n<p>При предъявлении застрахованным претензии по поводу качества оказанной медицинской помощи проводятся как плановые выезды в медицинские организации, так и квалифицированная целевая экспертиза.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Защита интересов Застрахованных",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 6,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Консультации по здоровому образу жизни</h2>\n<h3>Консультация эксперта по здоровому образу жизни по вопросам, связанным с сохранением и поддержанием здоровья:</h3>\n<ul>\n<li>проблемы снижения работоспособности</li>\n<li>психосоматические проблемы</li>\n<li>помощь в нормализации веса, подборе здорового питания</li>\n<li>возрастные изменения и расстройства</li>\n<li>помощь при нарушениях сна.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Консультации по здоровому образу жизни",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 7,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Корпоративная программа лояльности</h2>\n<p>Доступ к корпоративным скидкам на страховые продукты и сервисные пакеты ВСК для застрахованных сотрудников компании, а также их семей, друзей и знакомых.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Корпоративная программа лояльности",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "translations": [
+     {
+      "title": "Сервисы дистанционной помощи",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ]
+   },
+   {
+    "header": [
+     {
+      "DmsProgramType_id": {
+       "order": 0,
+       "translations": [
+        {
+         "name": "Классический",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 1,
+       "translations": [
+        {
+         "name": "Основной",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 2,
+       "translations": [
+        {
+         "name": "Оптимальный",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 3,
+       "translations": [
+        {
+         "name": "Онлайн",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "rows": [
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Диспансерное наблюдение</h2>\n<p>Проведение периодического обследования пациентов, страдающих хроническими заболеваниями или находящихся в восстановительном периоде.</p>\n<p>Первичная медико-санитарная помощь осуществляется врачом-терапевтом и врачами-специалистами по профилю заболевания застрахованного.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Диспансерное наблюдение",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Экстренная мед. помощь на всей территории РФ</h2>\n<p>Организация экстренной медицинской помощи на всей территории РФ, в том числе возможно оказание стоматологической и травматологической помощи (в зависимости от региона и численности застрахованных в компании)</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Экстренная мед. помощь на всей территории РФ",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 2,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Реабилитационно-восстановительное лечение после COVID-19</h2>\n<h3>Программа реабилитации в амбулаторных условиях после перенесенной в стационаре пневмонии, вызванной коронавирусной инфекцией COVID-19</h3>\n<ul>\n<li>необходимые консультации терапевта, врача ЛФК, физиотерапевта</li>\n<li>лабораторные исследования, компьютерная томография легких</li>\n<li>физиотерапевтическое лечение, дыхательная гимнастика, сегментарный массаж</li>\n<li>контрольные исследования после реабилитации</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Реабилитационно-восстановительное лечение после COVID-19",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 3,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Вакцинация от гриппа</h2>\n<p>Проводится 1 раз в год для застрахованных сотрудников &mdash; возможна организация вакцинации как в поликлинике, так и в офисе клиента.</p>\n<p>* услуга доступна бесплатно для коллективов от 100 человек &mdash; 1 раз в год в офисе Страхователя в пределах МКАД (опция включена в программу ДМС)</p>\n<p>&nbsp;</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Вакцинация от гриппа (бесплатно для коллективов от 100 человек)",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 4,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Консультации в ведущих научных центрах Москвы и Санкт-Петербурга</h2>\n<p>Консультации проводятся на базе ведущих НИИ Москвы и Санкт-Петербурга &mdash; предполагают очное посещение специалистов и осуществляются по записи через круглосуточный диспетчерский пульт.</p>\n<p>Доступны владельцу полиса ДМС или осуществляются по направлению лечащего врача при необходимости консультации высококвалифицированным узкопрофильным специалистом.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Консультации в ведущих научных центрах Москвы и Санкт-Петербурга",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 5,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Онкозащита (не предусматривает оплату лечения)</h2>\n<p>Проверка диагноза и биологических материалов, полученных от других врачей, составление плана лечения штатными врачами ВСК, организация лечения, психологической помощи и сервисного сопровождения на территории РФ при диагностировании у Застрахованного злокачественных новообразований.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Онкозащита (сервисное сопровождение)",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 6,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Организация мед. обслуживания в равноценной мед.организации, не входящей в программу</h2>\n<p>При невозможности оказания услуги, входящей в страховую программу, в доступных по полису клиниках, или при необходимости специализированной мед. помощи, ВСК организовывает и оплачивает (в соответствии с программой страхования) оказание таких услуг на базе медицинских организаций, не входящих в программу страхования, а также на базе специализированных медицинских организаций или научных центров.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Организация мед. обслуживания в равноценной клинике, не входящей в программу",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 7,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Да",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Скидки на услуги мед. организации, входящей в программу ДМС</h2>\n<p>При оплате в клинике услуг, не входящих в перечень доступных по программе страхования, владелец полиса ДМС сможет получить на них скидку от 5 до 15%.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Скидки на услуги в клиниках, входящей в программу ДМС",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "translations": [
+     {
+      "title": "Сервисы очного мед. обслуживания",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ]
+   },
+   {
+    "header": [
+     {
+      "DmsProgramType_id": {
+       "order": 0,
+       "translations": [
+        {
+         "name": "Классический",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 1,
+       "translations": [
+        {
+         "name": "Основной",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 2,
+       "translations": [
+        {
+         "name": "Оптимальный",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     },
+     {
+      "DmsProgramType_id": {
+       "order": 3,
+       "translations": [
+        {
+         "name": "Онлайн",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ]
+      }
+     }
+    ],
+    "rows": [
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Check-up</h2>\n<p>Программа комплексного медицинского обследования для застрахованного, которая позволяет получить быстрые результаты по основным показателям здоровья и состояния организма, а также выявить возможные заболевания на ранней стадии. Обследование включает в себя полный набор необходимых анализов и исследований</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Check-up",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 0,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Страхование путешествующих</h2>\n<p>Финансовая защита в случае болезни, возникновения острых заболеваний, непредвиденных ситуаций, несчастных случаев и иных событий, повлекших за собой соответствующие расходы</p>\n<p>Организацией оказания медицинской и иной помощи за рубежом занимается сервисная компания, контакты и название которой указаны на страховом полисе</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Страхование путешествующих",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 2,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Лекарственное обеспечение</h2>\n<p>Обеспечение застрахованного лекарственными средствами и изделиями медицинского назначения при наступлении страхового случая. Производится в сети аптечных организаций &laquo;Ригла&raquo;, согласно определенному в программе перечню медикаментов.</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Лекарственное обеспечение",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 3,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Прививка без риска</h2>\n<p>Обеспечение защиты застрахованных на случай осложнений после прививок, требующих экстренных действий. Позволяет получить лечение по ДМС с контролем со стороны страховой компании. Спокойствие для тех, кто с опаской относится к прививкам</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Прививка без риска",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 4,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2>Корпоративный врач офиса</h2>\n<p>Оказание необходимой мед. помощи застрахованным в офисе клиента и в амбулаторных условиях</p>\n<p>Консультации врача и среднего мед. персонала и другие профессиональные услуги, включая экспертизу временной нетрудоспособности. Возможность консультации с врачом в оговоренном режиме по мобильной связи</p>\n<p>Необходимые манипуляции, вмешательства (забор материалов для лабораторных исследований, ЭКГ, проведение экспресс-тестов, инъекции) в офисе, при невозможности посещения медицинской организации по состоянию здоровья</p>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "Корпоративный врач офиса",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "order": 5,
+      "cells": [
+       {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Опционально",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 1,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 2,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       },
+       {
+        "order": 3,
+        "translations": [
+         {
+          "name": "—",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      ],
+      "modalCard": [
+       {
+        "DmsModalCards_id": {
+         "translations": [
+          {
+           "cardText": "<h2><strong>Корпоративный VIP-врач</strong></h2>\n<p><strong>Персональный врач, ответственный за здоровье руководителя компании.</strong></p>\n<ul>\n<li>круглосуточная связь с врачом, прием вызовов до 18:00 на выезд на дом (7 дней в неделю)</li>\n<li>сопровождение руководителя во время визитов в клиники, посещение в стационаре</li>\n<li>проверка качества предоставленной другими организациями мед. помощи.</li>\n</ul>",
+           "language": {
+            "code": "ru-RU",
+            "name": "Русский"
+           }
+          }
+         ],
+         "image": null
+        }
+       }
+      ],
+      "translations": [
+       {
+        "name": "VIP-врач",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "translations": [
+     {
+      "title": "Функциональные бонусы для программ ДМС",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ]
+   }
+  ],
+  "programs": [
+   {
+    "DmsProgram_id": {
+     "link": "/dms/programs",
+     "types": [
+      {
+       "DmsProgramType_id": {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Классический",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "translations": [
+      {
+       "name": "ДМС",
+       "hint": "за сотрудника в год",
+       "price": "от 5 000 ₽",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "DmsProgram_id": {
+     "link": "/dms/programs",
+     "types": [
+      {
+       "DmsProgramType_id": {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Основной",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Оптимальный",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 4,
+        "translations": [
+         {
+          "name": "Онлайн",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 1,
+        "translations": [
+         {
+          "name": "РЖД",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "translations": [
+      {
+       "name": "ДМС Лайт",
+       "hint": "за сотрудника в год",
+       "price": "от 2 300 ₽",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": "https://rutube.ru/video/2dd980f35cb9c2b203d2975ae879363c",
+   "translations": [
+    {
+     "title": "Программы ДМС ВСК",
+     "description": "<p><strong>&mdash; &nbsp;оптимально подобранные диагностики и методы лечения,</strong> консультации с врачами-специалистами и список лечебных учреждений. Стоимость зависит от объема мед. услуг и списка лечебных учреждений.&nbsp;</p>",
+     "sideText": "К — Клиника",
+     "videoTitle": "О ДМС Лайт",
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "d9619503-382b-4b45-aeeb-a4f27c131583"
+   }
+  }
+ }
+}

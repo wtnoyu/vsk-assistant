@@ -1,0 +1,196 @@
+{
+ "source": {
+  "id": "dms-about",
+  "name": "О ДМС",
+  "path": "/dms/about",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 58,
+  "template": "generic",
+  "collection": "DmsAbout",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/about",
+ "fetched_at": "2026-12-11",
+ "content_sha": "e73ac5413faa",
+ "payload": {
+  "translations": [
+   {
+    "sectionTitle": "Что ДМС дает компаниям",
+    "cardTitle": "Больше чем ОМС",
+    "cardDescription": "ДМС увеличивает доступность медицинской помощи по сравнению с ОМС",
+    "cardFirstContent": "<p>Короткие сроки и удобство<br />прохождения обследований и<br />лечения</p>\n<p>Комфортные условия<br />и высокий уровень сервиса</p>",
+    "cardSecondContent": "<p>Большой перечень<br />медицинских услуг, которыми<br />можно воспользоваться</p>\n<p>Лечение и консультирование<br />у врачей узких<br />специальностей</p>",
+    "cardThirdContent": "<p>Обслуживание в медицинских<br />учреждениях, не входящих<br />в состав программы ОМС</p>",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "cards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Рост привлекательности<br />HR-бренда и имиджа<br />работодателя</h3>",
+       "content": "<p><strong>повышение лояльности и мотивации</strong><br />сотрудников</p>\n<p>дополнительная возможность<br /><strong>привлечения и удержания<br /></strong>высококвалифицированных<br />специалистов</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "9e10f3d9-34be-4043-a3d4-03040e99ac36"
+     }
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Прозрачное<br />прогнозирование<br />затрат на медицинскую<br />помощь сотрудникам</h3>",
+       "content": "<p><strong>оптимизация расходов работодателя</strong> на<br />программы социальной защиты<br />работников</p>\n<p><strong>снижение расходов</strong> на оплату листков<br />нетрудоспособности.</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Повышение<br />производительности<br />труда</h3>",
+       "content": "<p><strong>сокращение количества и</strong><br /><strong>продолжительности больничных</strong></p>\n<p>улучшение общего состояния здоровья<br />сотрудников</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Налоговые льготы для<br />юридического лица</h3>",
+       "content": "<p><strong>уменьшение налогооблагаемой базы &mdash;<br /></strong>по налогу на прибыль</p>\n<p><strong>более эффективное управление<br /></strong>налогооблагаемой базой</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "pluses": [
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>Привлечение&nbsp;<br />и удержание лучших&nbsp;<br />кадров</strong></p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>Повышение&nbsp;<br />производительности&nbsp;<br />труда</strong></p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>Экономия&nbsp;</strong><br /><strong>на на</strong><strong>логах</strong></p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   }
+  ],
+  "systemCardTranslations": [
+   {
+    "cardTitle": "Система «Контроль 360»",
+    "cardDescription": "Заботимся о качестве сервиса и обслуживания",
+    "leftCardContent": "<p><strong>Наша цель &mdash; ускорить<br />выздоровление</strong></p>\n<p>чтобы путь к выздоровлению<br />был максимально быстрым<br />и комфортным</p>",
+    "rightCardContent": "<p>Объединяя и применяя высокие технологии<br />и персональный подход, мы соединяем:</p>\n<ol>\n<li>пациента и консультанта</li>\n<li>пациента и врача</li>\n<li>пациента и лабораторию</li>\n</ol>",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "Добровольное медицинское страхование (ДМС)",
+     "description": "<p><strong>&mdash; &nbsp;значимая часть социального пакета<br />и важный элемент заботы о здоровье<br />компании. </strong>&nbsp;Договор ДМС решает задачу<br />организации и оказания качественной<br />медицинской помощи работодателю<br />и сотрудникам</p>",
+     "sideText": "З — Здоровье",
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "cb435c88-cd10-4078-937b-f83208de85b2"
+   }
+  }
+ }
+}

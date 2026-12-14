@@ -1,0 +1,756 @@
+{
+ "source": {
+  "id": "dms-digital-clinic",
+  "name": "ДМС: цифровая клиника",
+  "path": "/dms/advantages/digital-clinic",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 55,
+  "template": "generic",
+  "collection": "DmsDigitalClinic",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/advantages/digital-clinic",
+ "fetched_at": "2026-12-11",
+ "content_sha": "af75089ccb19",
+ "payload": {
+  "translations": [
+   {
+    "firstSectionTitle": "Как это устроено?",
+    "firstSectionDesc": "<p>Технологии объединяются с медициной &mdash; это легло в основу нового<br />подхода к ведению каждого застрахованного по пути к выздоровлению.</p>",
+    "secondSectionTitle": "Как работает? Просто посмотрите",
+    "thirdSectionTitle": "Преимущества",
+    "withDigitalClinic": "*С Цифровой клиникой ВСК",
+    "withoutDigitalClinic": "*Без Цифровой клиники ВСК",
+    "withDigitalClinicContent": "<p><strong>1 день<br /></strong>ушел на устранение боли<strong><br /></strong></p>",
+    "withoutDigitalClinicContent": "<p><strong>4 дня</strong><br />ушло на устранение боли</p>\n<p><strong>3 дня</strong><br />на работе пришлось<br />взять за свой счет</p>",
+    "dayText": "День",
+    "withDigitalClinicImage": {
+     "id": "ebdcd25f-e457-4a2a-abaf-8995dc24dbd2"
+    },
+    "withoutDigitalClinicImage": null,
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "howItWorksCards": [
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Чат с Медицинским<br />советником 24/7</h3>",
+       "content": "<p>Единое окно для решения любых<br />медицинских вопросов, организация<br />медицинской помощи, консультация<br />по медикаментам</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "4f179af2-1620-4f4a-b998-33bc54d9d96c"
+     }
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Удобное мобильное<br />приложение<br />с Телемедициной</h3>",
+       "content": "<p>доступ во все сервисы ДМС, точка входа<br />от &laquo;просто спросить&raquo; до получения<br />медицинской помощи посредством<br />видео консультации</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Сопровождение<br />практикующим врачом</h3>",
+       "content": "<p>получение онлайн-консультаций в ходе<br />лечения, возможность вызова врача<br />медицинского центра ВСК на дом</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "41ac354b-f92c-42b9-8c7b-2fcd016dab2c"
+     }
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": "https://rutube.ru/video/c0fb5cc7441128edb46b8656a8ad5a51/",
+     "translations": [
+      {
+       "title": "<h3>Выстраивание полного<br />пути к выздоровлению</h3>",
+       "content": "<p>от записи к врачам и организации<br />помощи на дому до сдачи анализов и<br />диагностики в клинике или<br />лаборатории рядом с домом</p>",
+       "videoTitle": "О цифровой клинике",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Заказ лекарств</h3>",
+       "content": "<p>Возможность сравнить цены, заказать и получить лекарства в партнерских аптеках, а так же помощь в поиске и организации доставки редких лекарств.</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "advantagesCards": [
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 0,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Медицинская экспертиза</h3>",
+       "cardContent": "<ul>\n<li>Более 200 специалистов<br />с медицинским образованием.<br />Тщательный отбор, обучение<br />и повышение квалификации всех<br />действующих врачей.&nbsp;</li>\n<li>Грамотное проведение онлайн-<br />консультаций с учетом специфики<br />обращений, очные приемы с полным<br />погружением в проблему для<br />оказания эффективной помощи.</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "9072dd79-abd0-4f56-a5ac-6131ee9869ea"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 1,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Опыт и гарантии</h3>",
+       "cardContent": "<ul>\n<li>Более 6 лет в организации и<br />оказании медицинской помощи.</li>\n<li>Доказательная медицина,<br />исключающая лишние назначения.</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "716bc5b4-b69d-4c14-9a06-d6200b799fbb"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 2,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Удобство использования<br />услуг по полису ДМС</h3>",
+       "cardContent": "<ul>\n<li>Все услуги в едином окне<br />мобильного приложения.</li>\n<li>Выбор удобного и необходимого<br />формата общения с врачом &mdash; онлайн,<br />вызов на дом, прием в учреждении<br />или экстренное оказание помощи.</li>\n<li>Быстрая запись в доступные<br />медицинские учреждения.</li>\n<li>Лаборатории у дома &mdash; возможность<br />сдать анализы натощак быстро, без<br />поездки в клинику</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "e5e6cdaa-6aea-4a52-aa29-07cbf29e1bcd"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 3,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Поддержка на пути<br />к выздоровлению</h3>",
+       "cardContent": "<ul>\n<li>Помощь в выборе нужного врача,<br />четкий план действий и<br />рекомендаций для выздоровления,<br />контроль назначений и хода лечения.</li>\n<li>Возможность связаться со<br />специалистом по любым<br />медицинским вопросам 24/7.</li>\n<li>Быстрая реакция на любое<br />обращение. Если произошел сбой во<br />время общения &mdash; связываемся сами,<br />чтобы вернуться к пациенту<br />оперативно.</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "66cac296-d645-4d5d-8112-c804d40f9dd9"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 4,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Собственная<br />медицинская клиника<br />ВСК-Мед</h3>",
+       "cardContent": "<ul>\n<li>Собственная служба врачей, которые<br />консультируют как онлайн, так и очно,<br />и с выездом на дом.</li>\n<li>Открытие, продление и закрытие<br />больничного листа, не выходя из<br />дома*.&nbsp;</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "50ef5ed9-1f13-445c-9e4c-fc4a938791a9"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 5,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Забота с высоким<br />уровнем сервиса</h3>",
+       "cardContent": "<ul>\n<li>Прием обращений от застрахованных<br />через любые доступные каналы<br />коммуникации: по телефону, в<br />мобильном приложении, онлайн.</li>\n<li>Единая история обращений &mdash; о<br />пациенте знают любые специалисты<br />сервиса и готовы продолжить<br />разговор по предыдущей теме.</li>\n<li>Быстрое согласование необходимых<br />исследований.</li>\n</ul>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "7c7c8910-c4df-4ef9-9ddf-bf75740f9063"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 6,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Консультации психолога<br />онлайн</h3>",
+       "cardContent": "<p>Оказание помощи<br />квалифицированными психологами<br />в любой жизненной ситуации &mdash; как<br />в личных и семейных проблемах, так<br />и в проблемах на работе.</p>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "32ed7a5d-49f8-4997-a8aa-fc690389b245"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 7,
+     "cardButtonLink": null,
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Надежная партнёрская<br />сеть с 9 000+ клиниками</h3>",
+       "cardContent": "<p>Доступность<br />высококвалифицированной<br />медицинской помощи и широкое<br />региональное покрытие.</p>",
+       "cardButtonText": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "7cd83a54-819d-4ae1-9e4b-3542d91a8de6"
+     }
+    }
+   }
+  ],
+  "infoCards": [
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>24/7 оберегаем здоровье сотрудников<br />и бюджет компаний</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "60fddde8-b553-42ea-9a26-eb2fd79958f0"
+     }
+    }
+   },
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>в 2 раза сокращаем путь от первых<br />симптомов до начала лечения</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "ac6bc7c7-3289-4949-baf8-17fb769a2b29"
+     }
+    }
+   },
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>собственная служба<br />высококвалифицированных врачей</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "eacb4d7b-b23d-4e82-bc46-9afa420ff3ab"
+     }
+    }
+   },
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>современный и комплексный подход<br />к принятию решений в медицине</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "180c82d9-d197-4abd-acb2-d116613bd00a"
+     }
+    }
+   }
+  ],
+  "exampleCards": [
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>Утром Иван проснулся<br />от резкой боли в ноге</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "92dc8f8c-7f12-4f98-b924-358f1da09487"
+     }
+    }
+   },
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>Ходить было невозможно,<br />раньше такого не случалось</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "294ff0da-a82a-4a7a-bff6-625433ee7491"
+     }
+    }
+   },
+   {
+    "DmsExampleCard_id": {
+     "translations": [
+      {
+       "text": "<p>Что же делать?</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "abd9c922-60f2-4fd7-a0f9-8eed680280bd"
+     }
+    }
+   }
+  ],
+  "messagesCards": [
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 1,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p><strong>Определенно нужен врач, но какой?<br /></strong>Спрошу у медицинского советника<br />в приложении ВСК</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": true,
+    "day": 1,
+    "order": 1,
+    "translations": [
+     {
+      "text": "<p>Прошло 5 минут ...</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 1,
+    "order": 2,
+    "translations": [
+     {
+      "text": "<p><strong>Медсоветник организовал онлайн-<br />консультацию</strong> с дежурным терапевтом</p>\n<p>Доктор порекомендовал план<br />обследования: нужно было сделать<br />рентген и сдать анализы, чтобы найти<br />причину боли</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 1,
+    "order": 3,
+    "translations": [
+     {
+      "text": "<p><strong>Записали после работы на рентген<br /></strong>и потом сразу к врачу в клинику<br />на соседней улице</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 1,
+    "order": 4,
+    "translations": [
+     {
+      "text": "<p><strong>Посетил травматолога-ортопеда,<br /></strong>подтвердили диагноз и дали<br />назначение. Купил все в аптеке, начал<br />лечение</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 2,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p>Уже могу свободно двигаться, утром<br />перед работой <strong>сдал анализы</strong><br /><strong>в лаборатории рядом с домом за 15</strong><br /><strong>минут</strong></p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 2,
+    "order": 1,
+    "translations": [
+     {
+      "text": "<p><strong>Вечером на почту уже получил<br />результаты. </strong>Отклонений не было,<br />а значит диагноз верный. Сейчас нога<br />почти не болит, но предписания доктора<br />буду выполнять и завершать курс<br />лечения...</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 2,
+    "order": 2,
+    "translations": [
+     {
+      "text": null,
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "6da51517-3d22-4df9-8f2b-647a2fb11fe3"
+    }
+   },
+   {
+    "withClinic": true,
+    "isTime": false,
+    "day": 2,
+    "order": 3,
+    "translations": [
+     {
+      "text": null,
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "39639de5-71a0-4887-9bd2-ecdd0420be67"
+    }
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 1,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p><strong>Определенно нужен врач, но какой?</strong><br />Боль резкая, наверное к неврологу! Так,<br />я могу только вечером, но не факт, что<br />в клинике будет свободный врач&hellip;&nbsp;</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": true,
+    "day": 1,
+    "order": 1,
+    "translations": [
+     {
+      "text": "<p>Прошло 9 часов ...</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 1,
+    "order": 2,
+    "translations": [
+     {
+      "text": "<p><strong>Удалось записаться на вечер</strong></p>\n<p>Зашел в кабинет. На приеме врач<br />определил, что это не по его профилю,<br />нужно обратиться к травматологу-<br />ортопеду</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 1,
+    "order": 3,
+    "translations": [
+     {
+      "text": "<p><strong>Пошел в регистратуру</strong> для записи<br />к травматологу, но <strong>прием только завтра<br /></strong>на 17:00, придется отпрашиваться<br />с работы</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 2,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p><strong>На работу снова не дошел, нога все еще<br />болит</strong></p>\n<p>Вечером попал на осмотр к травматологу</p>\n<p>Врач отправил на рентген, но нужно<br />самому найти, где его сделать, так как<br />оборудования в клинике нет</p>\n<p>Потом с результатами нужно записаться<br />на повторный приём</p>\n<p>Эх...</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": true,
+    "day": 2,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p>Прошёл час ...</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 2,
+    "order": 1,
+    "translations": [
+     {
+      "text": "<p>Обзвонил несколько центров рядом<br />с домом, попасть невозможно</p>\n<p><strong>Пришлось записаться в клинику в</strong><br /><strong>другом районе запись</strong><br /><strong>и то на следующий день!!</strong></p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 3,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p><strong>Еду на рентген. Нога все еще болит,<br />работу снова пропускаю. Рентген<br />сделал.</strong> Повезло, что удалось повторно<br />записаться на завтра к врачу</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   },
+   {
+    "withClinic": false,
+    "isTime": false,
+    "day": 4,
+    "order": 0,
+    "translations": [
+     {
+      "text": "<p>На приеме у травматолога-ортопеда<br />наконец получил долгожданный рецепт<br />и план лечения. <strong>Надеюсь, поможет! </strong></p>\n<p>Снова отпрашиваться с работы совсем<br />не хочется (((</p>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": null
+   }
+  ],
+  "messagesAuthor": {
+   "id": "d359bb7a-d165-4e83-9000-91ee99d696d5"
+  },
+  "backgroundMessages": {
+   "id": "1ffb6e19-ea22-41c7-8762-e4e0dc720e15"
+  },
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "Цифровая клиника",
+     "description": "<p><strong>&mdash; &nbsp;современный и комфортный путь<br />к выздоровлению,</strong> сервис онлайн-<br />консультаций и полного медицинского<br />сопровождения</p>",
+     "sideText": null,
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "69f8fa24-0162-41e7-9490-e41e6d3ce32f"
+   }
+  }
+ }
+}

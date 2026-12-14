@@ -1,0 +1,135 @@
+{
+ "id": "igor_klassika",
+ "has_profile": true,
+ "description": "Клиент с действующим КАСКО Классика и франшизой",
+ "profile": {
+  "name": "Игорь (вымышленный клиент)",
+  "age": 41,
+  "city": "Новосибирск",
+  "driving_experience_years": 18,
+  "car": {
+   "model": "Skoda Octavia",
+   "year": 2022,
+   "financing": "куплена за свои"
+  },
+  "policies": [
+   "КАСКО Классика в ВСК",
+   "ОСАГО в ВСК"
+  ],
+  "notes": "Пользуется личным кабинетом ВСК"
+ },
+ "record": {
+  "client_id": "TEST-1006",
+  "policies": [
+   {
+    "product": "КАСКО",
+    "program": "КАСКО Классика",
+    "number": "ТЕСТ-КАСКО-0006",
+    "status": "действует",
+    "start": "2026-03-01",
+    "end": "2027-02-28",
+    "car": "Skoda Octavia 2022",
+    "sum_insured": "1 800 000 ₽",
+    "deductible": "безусловная франшиза 15 000 ₽ по риску «Дорожное происшествие по вине Страхователя, лица, преимущественно управляющего ТС, или третьих лиц»",
+    "risks": "Дорожное происшествие по вине Страхователя, лица, преимущественно управляющего ТС, или третьих лиц; Дорожное происшествие по вине установленных третьих лиц; Природные и техногенные факторы; Противоправные действия третьих лиц; Хищение ТС; Повреждение, не подтверждённое справками (ПНПС 1 и ПНПС 2, включая стеклянные элементы); Юридическая консультация (СНПР)",
+    "territory": "Российская Федерация",
+    "drivers": [
+     "Игорь (страхователь)",
+     "Марина (жена)"
+    ],
+    "payment_form": "ремонт на СТОА по направлению страховщика",
+    "credit": "нет"
+   },
+   {
+    "product": "ОСАГО",
+    "number": "ТЕСТ-ОСАГО-0006",
+    "status": "действует",
+    "start": "2026-03-01",
+    "end": "2027-02-28",
+    "drivers": [
+     "Игорь (страхователь)",
+     "Марина (жена)"
+    ]
+   }
+  ],
+  "claims": [
+   {
+    "date": "2026-06-10",
+    "policy": "ТЕСТ-КАСКО-0006",
+    "event": "скол и трещина лобового стекла",
+    "status": "урегулирован ремонтом"
+   }
+  ]
+ },
+ "typed": {
+  "client_id": "TEST-1006",
+  "contracts": [
+   {
+    "product": "kasko",
+    "program": "kasko-klassika",
+    "number": "ТЕСТ-КАСКО-0006",
+    "status": "active",
+    "concluded_at": "2026-03-01",
+    "start": "2026-03-01",
+    "end": "2027-02-28",
+    "rules": "171.6",
+    "sum_insured": 1800000,
+    "deductible": {
+     "kind": "unconditional",
+     "amount": 15000,
+     "risk": "own_fault"
+    },
+    "risks": [
+     "own_fault",
+     "third_party_fault",
+     "nature",
+     "unlawful_acts",
+     "theft",
+     "pnps"
+    ],
+    "territory": "RU",
+    "drivers": [
+     "Игорь (страхователь)",
+     "Марина (жена)"
+    ],
+    "payment_form": "repair_by_referral",
+    "credit": false,
+    "beneficiary": null,
+    "car": {
+     "model": "Skoda Octavia",
+     "year": 2022
+    }
+   },
+   {
+    "product": "osago",
+    "program": null,
+    "number": "ТЕСТ-ОСАГО-0006",
+    "status": "active",
+    "concluded_at": "2026-03-01",
+    "start": "2026-03-01",
+    "end": "2027-02-28",
+    "rules": null,
+    "sum_insured": null,
+    "deductible": null,
+    "risks": null,
+    "territory": "RU",
+    "drivers": [
+     "Игорь (страхователь)",
+     "Марина (жена)"
+    ],
+    "payment_form": null,
+    "credit": null,
+    "beneficiary": null,
+    "car": null
+   }
+  ],
+  "claims": [
+   {
+    "date": "2026-06-10",
+    "contract": "ТЕСТ-КАСКО-0006",
+    "event": "скол и трещина лобового стекла",
+    "status": "settled_repair"
+   }
+  ]
+ }
+}

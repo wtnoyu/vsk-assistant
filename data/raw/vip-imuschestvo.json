@@ -1,0 +1,254 @@
+{
+ "source": {
+  "id": "vip-imuschestvo",
+  "name": "Привилегия Имущество",
+  "path": "/vip/imuschestvo",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 125,
+  "template": "generic",
+  "collection": "VipProductPages",
+  "route_filter_field": "routeFragment",
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/vip/imuschestvo",
+ "fetched_at": "2026-12-11",
+ "content_sha": "5d46022dee1d",
+ "payload": [
+  {
+   "isSingleTab": false,
+   "tabs": [
+    {
+     "order": 1,
+     "tabName": "Недвижимость",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": "Недвижимость",
+       "textBlockContent": "<p>Ваш дом &ndash; самое дорогое, что у вас есть, место, где происходят самые лучшие события и куда вы возвращаетесь каждый день. Мы будем рады защитить все составляющие уникальной атмосферы вашего дома или квартиры, а также ландшафтного дизайна, при страховании загородной недвижимости</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "f784b057-6711-4197-b41a-27d8ad7692fe"
+       },
+       "image": {
+        "id": "44226829-9283-4d35-acea-cbb3e244a8b0"
+       }
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Страхование имущества",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Широкий спектр рисков и индивидуальный подход",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Сохранение дохода и уровня жизни",
+         "text": "<p>в случае утраты или повреждения имущества, в том числе особо ценного, произошедших в результате воздействия внешних факторов риска и умышленных действий третьих лиц</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Гражданская ответственность",
+         "text": "<p>Возмещение ущерба третьим лицам (соседям), включая период проведения ремонтных работ и перепланировки</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Ваше имущество под защитой",
+       "secondaryTitle": "Объекты страхования",
+       "backgroundColor": null,
+       "titleColor": "#FFFFFF",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Конструктивные элементы",
+         "text": "<ul>\n<li>Стены, перегородки, фундамент и крыша</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Особо ценное имущество",
+         "text": "<ul>\n<li>Драгоценные и полудрагоценные металлы и камни и изделия из них</li>\n<li>Произведения искусства, антиквариат, предметы, имеющие историческую и культурную ценность</li>\n<li>Огнестрельное и пневматическое оружие</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Отделка и оборудование",
+         "text": "<ul>\n<li>Внешняя и внутренняя отделка стен, полов, потолков</li>\n<li>Сантехника</li>\n<li>Электрооборудование</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Гражданская ответственность",
+         "text": "<ul>\n<li>Компенсация расходов, связанных с возмещением ущерба, нанесенного имуществу, жизни и здоровью третьих лиц (соседей)</li>\n<li>Дополнительно: <br>Ландшафтные работы и сооружения: беседки, мостики, дорожки, клумбы, фонтаны и пр.</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Домашнее имущество",
+         "text": "<ul>\n<li>Мебель и предметы обихода (ковры, одежда, посуда)</li>\n<li>Аппаратура теле-, аудио-, видео-, компьютерная и бытовая техника</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        }
+       ],
+       "backgroundImage": {
+        "id": "3c48ac33-061d-49bf-a575-4bc565c0bcba"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Особые условия",
+       "secondaryTitle": "для привилегированных клиентов",
+       "backgroundColor": null,
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Расширение территории страхового покрытия по движимому домашнему имуществу на всю территорию РФ",
+         "text": "<p>Видеокамеры, фотоаппараты, ноутбуки, верхняя одежда (шубы, дубленки, пальто, куртки), принадлежащие ВИП-клиентам, страхуются без ограничения местом нахождения имущества, но только в дополнение к другим группам имущества. При этом страховая защита будет действовать на всей территории РФ (на улице, на работе и т.д.)</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Покрытие расходов по уборке территории",
+         "text": "<p>Объектов недвижимости, слому (демонтажу, разборке) оставшихся стоять частей застрахованных объектов недвижимого имущества, по транспортировке мусора на ближайшее место складирования и по его уничтожению в пределах 5% от страховой суммы по недвижимому имуществу</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Упрощенная форма возмещения незначительных убытков ",
+         "text": "<p>При ущербе в пределах 5% от страховой суммы выплата производится без справки из компетентных органов (при условии, если по факту происшествия не заведено уголовное дело)</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Упрощенный документооборот",
+         "text": "<p>Для произведения страховой выплаты по движимому домашнему имуществу не требуется документов, подтверждающих имущественный интерес Страхователя (Выгодоприобретателя). Страхователю достаточно предоставить документ, подтверждающий право собственности на недвижимое имущество, в котором находится принимаемое на страхование домашнее имущество</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 2,
+     "tabName": "Ценное имущество",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>Мы предлагаем надежную страховую защиту от неблагоприятных событий</p>",
+       "cardTitle": "Защита ваших увлечений",
+       "textBlockTitle": "Ценное имущество",
+       "textBlockContent": "<p>Обладание предметами роскоши, коллекцией раритетов подчеркивает солидность и высокий статус владельца независимо от предмета коллекционирования: монеты, картины, украшения, предметы старины... При этом сами предметы коллекционирования могут быть повреждены стихией или человеком.</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "eb4a4b09-9865-4e67-a9ab-2affe7d7e86a"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Ваши увлечения",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": null,
+         "text": "<p>Яхта, мотоцикл , квадроцикл, снегоход - это незабываемые ощущения и масса положительных эмоций.<br>Мы позаботимся о вашем транспорте в период использования и хранения, а вам останется только выбрать новое направление для активного отдыха.</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": null,
+         "text": "<p>Собственный самолёт дарит свободу передвижения.<br>Мы готовы предложить вам индивидуальные программы страхования для вашего воздушного судна.</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    }
+   ],
+   "routeFragment": {
+    "id": 125
+   },
+   "banner": {
+    "title": "Имущество",
+    "secondaryTitle": "Страховые программы",
+    "text": "<p>Ваш дом - ваша крепость и место силы. Страхование имущества - возможность уберечь себя и своих близких от непредвиденных финансовых потерь, если в результате чрезвычайных ситуаций пострадают ваш дом, квартира или домашнее имущество.</p>",
+    "image": {
+     "id": "a352dd2f-165c-495a-bf6d-e077bca1baa1"
+    }
+   },
+   "commonInfoCard": {
+    "title": "Эксклюзивная страховая защита",
+    "text": "<p>Персональный менеджер подберёт расширенное страховое покрытие с учётом ваших пожеланий</p>",
+    "buttonText": "Персональная консультация"
+   },
+   "customAdvantagesBlock": null
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+intent: osago.documents.buy
+applies:
+  product: osago
+blocks:
+- ref: page/osago/faq#kakie-dokumenty-nuzhny-dlya-pokupki-polisa-osago-o
+  quote: 'Для покупки онлайн понадобятся данные из следующих документов:
+
+    - Удостоверение личности страхователя и собственника ТС
+
+    - Свидетельство о регистрации транспортного средства (СТС) или паспорт транспортного средства (ПТС), если ТС не состоит на учете в ГИБДД
+
+    - Водительские удостоверения всех водителей, допущенных к управлению
+
+    Для покупки в офисе – оригиналы этих же документов.'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/osago/faq: 4605673d
+checked:
+  page/osago/faq#kakie-dokumenty-nuzhny-dlya-pokupki-polisa-osago-o: file

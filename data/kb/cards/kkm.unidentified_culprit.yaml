@@ -1,0 +1,16 @@
+intent: kkm.unidentified_culprit
+applies:
+  product: kkm
+blocks:
+- ref: page/kasko-kompakt-minimum/faq#a-esli-peshehod-voditel-samokata-velosipeda-i-pr-s
+  quote: А если пешеход, водитель самоката, велосипеда и пр. скрылся? Если сотрудники ГИБДД все же установят виновника – выплата будет. Если виновник ДТП не установлен, случай не будет считаться страховым, и выплаты не будет.
+- ref: page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche
+  quote: Нужно ли вызывать ГИБДД для получения возмещения по полису ККМ? Да, обязательно. Страховым случаем считается ДТП по вине установленных лиц без ОСАГО. Для установления виновных обязателен вызов ГИБДД и оформление соответствующих документов.
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko-kompakt-minimum/faq: de1ec7a5
+checked:
+  page/kasko-kompakt-minimum/faq#a-esli-peshehod-voditel-samokata-velosipeda-i-pr-s: file
+  page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche: file

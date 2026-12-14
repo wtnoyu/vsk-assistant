@@ -1,0 +1,127 @@
+{
+ "source": {
+  "id": "dms-digital-solutions",
+  "name": "ДМС: цифровые решения",
+  "path": "/dms/advantages/digital-solutions",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 53,
+  "template": "generic",
+  "collection": "DmsDigitalSolutions",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/advantages/digital-solutions",
+ "fetched_at": "2026-12-11",
+ "content_sha": "7884e81e6007",
+ "payload": {
+  "translations": [
+   {
+    "firstSectionTitle": "Как это устроено?",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "cards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Единый личный<br />кабинет</h3>",
+       "content": "<p>на сайте и в мобильном приложении<br />с доступом к услугам ДМС 24/7</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Искусственный<br />интеллект</h3>",
+       "content": "<p><strong>при анализе тендерной документации<br />и расчете страхового тарифа</strong></p>\n<p>Позволяет предложить наиболее<br />справедливую и выгодную стоимость<br />страхового полиса</p>\n<p>Сокращение срока расчета<br />коммерческого предложения более чем<br />в 2 раза</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": "https://rutube.ru/video/private/2033210974385532dbed2c88e4bbbb47/?p=oIho_CdodL2k3WfPfrWsPA",
+     "translations": [
+      {
+       "title": "<h3>HR-кабинет. Удобное<br />управление договором</h3>",
+       "content": "<p>все необходимые функции для<br />оперативной работы с договором ДМС в<br />одном окне</p>\n<p>Портал &mdash; личный ассистент HR,<br />который знает все о текущем договоре.<br />В одном месте можно добавлять и<br />исключать сотрудников, скачивать счета,<br />а также смотреть статистику по договору</p>",
+       "videoTitle": "О HR-кабинете",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": "https://rutube.ru/video/21c738f39ec53bd16d4e945e0efa814f",
+     "translations": [
+      {
+       "title": "<h3>Франшиза</h3>",
+       "content": "<p>участие застрахованного в оплате<br />услуг для расширения возможностей<br />ДМС</p>\n<p>Благодаря участию застрахованного в<br />оплате услуг, работодатель может гибко<br />управлять ценой контракта, а<br />застрахованный повысит уровень<br />защиты&nbsp;</p>",
+       "videoTitle": "О Франшизе",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "Цифровые решения",
+     "description": "<p><strong>&mdash; наша технологическая основа</strong><br />позволяет предоставлять мгновенный<br />эффективный бесперебойный сервис<br />нашим клиентам</p>",
+     "sideText": null,
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "64a7e8cf-533a-4de6-9dc4-0ff8a1ff69fd"
+   }
+  }
+ }
+}

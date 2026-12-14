@@ -1,0 +1,430 @@
+{
+ "source": {
+  "id": "vip-investicii",
+  "name": "Привилегия Инвестиции",
+  "path": "/vip/investicii",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 127,
+  "template": "generic",
+  "collection": "VipProductPages",
+  "route_filter_field": "routeFragment",
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/vip/investicii",
+ "fetched_at": "2026-12-11",
+ "content_sha": "e6dab2bceacc",
+ "payload": [
+  {
+   "isSingleTab": false,
+   "tabs": [
+    {
+     "order": 1,
+     "tabName": "Безопасные инвестиции",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>Защищена не только жизнь, но и капитал. Средства размещаются в российские активы, что в будущем исключает риски валютных ограничений, задержки получения инвестиционного дохода и блокировки активов иностранными финансовыми институтами</p>",
+       "cardTitle": "Эксклюзивная защита",
+       "textBlockTitle": "Флагман бизнеса",
+       "textBlockContent": "<p>Откройте для себя мир безопасных инвестиций с программой инвестиционного страхования жизни, ориентированной на лидера отрасли</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "38b90cd8-4604-4914-b96f-1bb392dd4be6"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Потенциальный доход в рублях может быть выше, чем в иных финансовых инструментах",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Защищена вся сумма вложенного капитала. Динамика акций не влияет на возврат ранее вложенных средств",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Не требуется статус квалифицированного инвестора",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Отсутствует комиссия за совершение сделок с активами",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Юридически капитал защищён от притязания третьих лиц, а также не является предметом раздела при расторжении брака",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Особый налоговый статус. Налог удерживается, только если фактическая ставка дополнительного дохода превышает среднюю ключевую ставку ЦБ РФ",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Страховое покрытие",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#FFFFFF",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Уход из жизни по любой причине (немедленная выплата)",
+         "text": null,
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Уход из жизни  в результате несчастного случая",
+         "text": null,
+         "isWhiteText": true,
+         "tab": null
+        }
+       ],
+       "backgroundImage": {
+        "id": "4e049e9a-6f5f-4eef-b2de-cea9b9e35e2d"
+       },
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 3,
+     "tabName": "Защита от рисков",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>На весь&nbsp; срок действия программы фиксируется выгодный тариф. Даже в случае изменения состояния здоровья тариф не изменится</p>",
+       "cardTitle": "Эксклюзивная защита",
+       "textBlockTitle": "Линия защиты",
+       "textBlockContent": "<p>Программа даёт возможность защитить себя и близких от различных потрясений, связанных с жизнью и здоровьем, которые могут повлиять на финансовое благополучие в будущем</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "8fcb26ef-e479-41e3-93d4-219ba817dbdb"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Большой перечень рисков",
+         "text": "<p>При которой Страхователь может назначить или изменить получателя выплаты (Выгодоприобретателя)</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Страховая сумма выплачивается по каждому риску, включённому в Договор",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Гибкость программы",
+         "text": "<p>В течение срока действия Договора клиент может адаптировать программу под текущую ситуацию</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Социальный налоговый вычет",
+         "text": "<p>Для договоров страхования жизни сроком от 5 лет</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "О программе",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#FFFFFF",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Страховое покрытие",
+         "text": "<ul>\n<li>Уход из жизни по любой причине</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": "Дополнительные программы",
+         "text": "<ul>\n<li>Уход из жизни в результате несчастного случая</li>\n<li>Инвалидность I, II группы по любой причине</li>\n<li>Инвалидность I, II группы в результате несчастного случая</li>\n<li>Первичное диагностирование критических заболеваний*</li>\n<li>Временная нетрудоспособность в результате несчастного случая**</li>\n<li>Телесные повреждения</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        }
+       ],
+       "backgroundImage": {
+        "id": "9064b22d-a247-4e4b-a2f9-0cbfdd54940d"
+       },
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 4,
+     "tabName": "Детские накопления",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>Адресность передачи средств, при которой Страхователь может назначить или изменить получателя выплаты (Выгодоприобретателя)</p>",
+       "cardTitle": "Эксклюзивная защита",
+       "textBlockTitle": "Здоровое детство",
+       "textBlockContent": "<p>Программа позволяет сформировать будущий детский капитал. Надёжные финансовые инструменты обеспечат достижение цели даже в случае непредвиденных ситуаций, связанных с жизнью или притязанием третьих лиц</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "7200acfc-10fb-49d8-aa4c-cba6bb9ac3fb"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Оптимальный выбор дополнительных Программ",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Возможность получения дополнительного инвестиционного дохода",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Юридически капитал защищён от притязания третьих лиц, а также не является предметом раздела при расторжении брака",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Для договоров страхования жизни сроком от 5 лет доступен социальный налоговый вычет",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Страховое покрытие",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Широкий набор страхового покрытия",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 5,
+     "tabName": "Корпоративные программы",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>Программа обеспечивает сотруднику и его близким финансовую защиту при потере трудоспособности в результате несчастных случаев (травма, болезнь, инвалидность, уход из жизни)</p>",
+       "cardTitle": "Эксклюзивная защита",
+       "textBlockTitle": "Страхование жизни для ЮЛ",
+       "textBlockContent": "<p>Возможность сформировать индивидуальный премиальный фонд для высококвалифицированного персонала</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "0ce82e23-bf05-41d0-999c-b805e4ac4da1"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122067",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Возможность максимально быстро вернуться к должностным обязанностям за счёт получения своевременной финансовой поддержки",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Создание индивидуальных накоплений",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Повышение привлекательности социального пакета",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Страховое покрытие",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Программа настраивается под индивидуальные потребности программы",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    }
+   ],
+   "routeFragment": {
+    "id": 127
+   },
+   "banner": {
+    "title": "Жизнь",
+    "secondaryTitle": "Страховые программы",
+    "text": "<p>Ежедневно мы работаем для того, чтобы страхование и инвестиции были простыми и понятными, позволяя планировать своё будущее и жить полной жизнью.</p>\n<p>Инвестиционное и накопительное страхование жизни: программы со 100% защитой капитала и гарантированным доходом.</p>",
+    "image": {
+     "id": "1e0e6056-1397-425a-bb37-153b78cd7e21"
+    }
+   },
+   "commonInfoCard": {
+    "title": "Эксклюзивная страховая защита вашей жизни",
+    "text": "<p>Персональный менеджер подберёт страховую программу с учётом вашим пожеланий</p>",
+    "buttonText": "Персональная консультация"
+   },
+   "customAdvantagesBlock": null
+  }
+ ]
+}

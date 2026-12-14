@@ -1,0 +1,170 @@
+{
+ "source": {
+  "id": "vip-puteshestviya",
+  "name": "Привилегия Путешествия",
+  "path": "/vip/puteshestviya",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 128,
+  "template": "generic",
+  "collection": "VipProductPages",
+  "route_filter_field": "routeFragment",
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/vip/puteshestviya",
+ "fetched_at": "2026-12-11",
+ "content_sha": "e5d58ce81490",
+ "payload": [
+  {
+   "isSingleTab": true,
+   "tabs": [
+    {
+     "order": 1,
+     "tabName": null,
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": "Активный отдых или экстремальный туризм?",
+       "textBlockContent": "<p>Страховая защита обезопасит вас от траты времени, нервов и денежных средств при получении травмы или болезни, потери багажа или документов, а также в других непредвиденных ситуациях.</p>",
+       "buttonText": null,
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "1a3c274b-adca-4fa6-8fd2-b01b7b4c7692"
+       },
+       "image": {
+        "id": "dee951b2-add3-402d-9103-865d2c50c97c"
+       }
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Страхование на время путешествий и командировок",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Поездки за границу",
+         "text": "<p>Полис принимается консульствами всех стран мира</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Медицинские расходы",
+         "text": "<p>Полис покроет расходы на лечение заболеваний и травм в отпуске или командировке</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Дополнительные опции",
+         "text": "<p>Страхование медицинских и иных непредвиденных расходов (например, потеря багажа или документов) - защита имущественных интересов, решение организационных вопросов и получение необходимой помощи в любой стране мира</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Имущественные интересы",
+         "text": "<p>Защита имущественных интересов в части расходов на случай внезапного заболевания, несчастного случая или смерти, а также иных непредвиденных обстоятельств, возникших в ходе поездки</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": "Ваш отдых под защитой",
+       "textBlockContent": "<p>Риски и покрытия</p>\n<p>Вы можете не беспокоиться за свой отдых даже в самых экстремальных ситуациях, например, во время занятий спортом и активными видами отдыха</p>",
+       "buttonText": null,
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "ff4299bb-5b9d-4d31-83f1-6942631c222f"
+       },
+       "image": {
+        "id": "9b606777-377f-4214-8dd5-0dcee172d63f"
+       }
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": null,
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Медицина",
+         "text": "<ul>\n<li>Медицинская помощь и возмещение медицинских расходов</li>\n<li>Стоматологическая помощь</li>\n<li>Медицинская транспортировка</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Другая помощь",
+         "text": "<ul>\n<li>Юридическая помощь</li>\n<li>Помощь при потере документов</li>\n<li>Помощь в случае неприятностей, произошедших с багажом и рейсом</li>\n<li>Административная помощь: передача экстренных сообщений при страховом случае, предоставление медицинской информации</li>\n<li>Визит третьего лица в чрезвычайной ситуации</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Возвращение",
+         "text": "<ul>\n<li>Досрочное возвращение в экстренной ситуации</li>\n<li>Эвакуация детей, сопровождающих Застрахованного</li>\n<li>Репатриация тела в случае смерти</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    }
+   ],
+   "routeFragment": {
+    "id": 128
+   },
+   "banner": {
+    "title": "Активный отдых",
+    "secondaryTitle": "Путешествия и командировки",
+    "text": "<p>Страховая защита от ВСК &mdash; гарантия спокойного отдыха.</p>\n<p>Семейное путешествие, активный отдых или экстремальный туризм - мы защитим ваши финансовые интересы и окажем высококвалифицированную помощь в любой ситуации.</p>",
+    "image": {
+     "id": "a881711a-42ab-4602-a137-e58c377ce421"
+    }
+   },
+   "commonInfoCard": {
+    "title": "Эксклюзивная страховая защита",
+    "text": "<p>Персональный менеджер подберёт расширенное страховое покрытие с учётом особенностей вашего отдыха</p>",
+    "buttonText": "Персональная консультация"
+   },
+   "customAdvantagesBlock": null
+  }
+ ]
+}

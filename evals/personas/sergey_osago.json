@@ -1,0 +1,108 @@
+{
+ "id": "sergey_osago",
+ "has_profile": true,
+ "description": "Опытный водитель, только ОСАГО",
+ "profile": {
+  "name": "Сергей (вымышленный клиент)",
+  "age": 45,
+  "city": "Казань",
+  "driving_experience_years": 20,
+  "car": {
+   "model": "Lada Vesta",
+   "year": 2019,
+   "financing": "куплена за свои"
+  },
+  "policies": [
+   "ОСАГО в ВСК"
+  ],
+  "notes": "КАСКО никогда не оформлял"
+ },
+ "record": {
+  "client_id": "TEST-1004",
+  "policies": [
+   {
+    "product": "ОСАГО",
+    "number": "ТЕСТ-ОСАГО-0004",
+    "status": "действует",
+    "start": "2026-05-20",
+    "end": "2027-05-19",
+    "drivers": [
+     "Сергей (страхователь)"
+    ]
+   },
+   {
+    "product": "ОСАГО",
+    "number": "ТЕСТ-ОСАГО-0014",
+    "status": "закончился",
+    "start": "2025-05-20",
+    "end": "2026-05-19",
+    "drivers": [
+     "Сергей (страхователь)"
+    ]
+   }
+  ],
+  "claims": [
+   {
+    "date": "2025-09-03",
+    "policy": "ТЕСТ-ОСАГО-0014",
+    "event": "ДТП по европротоколу, виновник — Сергей",
+    "status": "урегулирован, выплата потерпевшему"
+   }
+  ]
+ },
+ "typed": {
+  "client_id": "TEST-1004",
+  "contracts": [
+   {
+    "product": "osago",
+    "program": null,
+    "number": "ТЕСТ-ОСАГО-0004",
+    "status": "active",
+    "concluded_at": "2026-05-20",
+    "start": "2026-05-20",
+    "end": "2027-05-19",
+    "rules": null,
+    "sum_insured": null,
+    "deductible": null,
+    "risks": null,
+    "territory": "RU",
+    "drivers": [
+     "Сергей (страхователь)"
+    ],
+    "payment_form": null,
+    "credit": null,
+    "beneficiary": null,
+    "car": null
+   },
+   {
+    "product": "osago",
+    "program": null,
+    "number": "ТЕСТ-ОСАГО-0014",
+    "status": "expired",
+    "concluded_at": "2025-05-20",
+    "start": "2025-05-20",
+    "end": "2026-05-19",
+    "rules": null,
+    "sum_insured": null,
+    "deductible": null,
+    "risks": null,
+    "territory": "RU",
+    "drivers": [
+     "Сергей (страхователь)"
+    ],
+    "payment_form": null,
+    "credit": null,
+    "beneficiary": null,
+    "car": null
+   }
+  ],
+  "claims": [
+   {
+    "date": "2025-09-03",
+    "contract": "ТЕСТ-ОСАГО-0014",
+    "event": "ДТП по европротоколу, виновник — Сергей",
+    "status": "settled_payment_to_victim"
+   }
+  ]
+ }
+}

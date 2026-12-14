@@ -1,0 +1,464 @@
+# Индекс понятий для агента: слова клиента → где об этом написано в документах.
+# Составлен вручную по прочитанным правилам 171.6 (data/kb/rules/171.6.yaml), КИД «КАСКО Компакт» и «КАСКО Классика»,
+# страницам сайта, Закону об ОСАГО (law/40-fz) и Положению 837-П. Темы покрывают риски, исключения и процедуры правил целиком,
+# а не вопросы из evals: по holdout-кейсам индекс не правится.
+#
+# words — начала слов в разговорной речи клиента (сравниваются с началами слов вопроса, без учёта регистра и ё/е);
+#   «$» в конце — слово целиком («скол$» не совпадёт со «сколько»). requires — тема срабатывает, только если есть одно из этих слов.
+# refs — пункты по ролям: что агенту стоит прочитать. Ссылки проверяются тестом evals/test_corpus_agent.py.
+
+concepts:
+  - id: theft
+    title: Угон, кража, хищение машины
+    words: [угн, угон, укра, краж, хищен, похищ, похит, увели машин]
+    refs:
+      риск: [rules/171.6#4.1.9, rules/171.6#4.1.10]
+      исключения: [rules/171.6#4.2.27, rules/171.6#4.2.28, rules/171.6#4.2.29, rules/171.6#4.2.30, rules/171.6#7.2.7]
+      документы: [rules/171.6#8.1.17, rules/171.6#8.1.11]
+      выплата: [rules/171.6#9.28]
+      на сайте: [page/kasko/cases/ugon-ili-hischenie#chto-delat, page/kasko/cases/ugon-ili-hischenie#vazhno]
+
+  - id: keys
+    title: Ключи и документы на машину остались в салоне или утеряны
+    words: [ключ, брелок, брелк, стс, птс, документы в машин, бардачк]
+    refs:
+      исключения: [rules/171.6#4.2.28, rules/171.6#7.2.7]
+      документы: [rules/171.6#8.1.17]
+    note: "Хищение с ключами или документами, оставленными в машине, — исключение 4.2.28, кроме грабежа и разбоя."
+
+  - id: found_car
+    title: Угнанную машину нашли
+    words: [нашл, найд, обнаруж, вернули машин]
+    refs:
+      обязанности: [rules/171.6#8.1.15, rules/171.6#7.2.15]
+      выплата: [rules/171.6#9.28]
+
+  - id: own_fault
+    title: ДТП по своей вине, наезд на препятствие
+    words: [сам въех, въехал, въехала, сам винов, по своей вин, моей вин, врезал, столб, отбойник, бордюр, сам разбил]
+    refs:
+      риск: [rules/171.6#4.1.1]
+      КИД: [kid/kasko-klassika#I, kid/kasko-kompakt#I]
+      франшиза: [rules/171.6#2.1.49, rules/171.6#2.1.50]
+    note: "Риск 4.1.1 есть не во всех программах: в Классике есть, в Компакте нет."
+
+  - id: other_fault
+    title: ДТП по вине другого водителя
+    words: [виноват друг, не по моей вин, не я винов, врезались в меня, въехали в меня, в меня врез, виновник]
+    refs:
+      риск: [rules/171.6#4.1.2]
+      КИД: [kid/kasko-kompakt#I, kid/kasko-klassika#I]
+      на сайте: [page/kasko/faq#dolzhen-li-klient-oplachivat-franshizu-esli-v-dtp-, page/kasko/faq#u-menya-est-i-osago-i-kasko-vsk-ya-ne-vinovat-v-dt]
+
+  - id: off_road
+    title: Происшествие вне дорог
+    words: [вне дорог, бездорож, съехал с дорог, в кювет]
+    refs:
+      риск: [rules/171.6#4.1.3]
+      термины: [rules/171.6#2.1.11, rules/171.6#2.1.32]
+
+  - id: nature
+    title: Стихия и природные факторы — град, наводнение, упавшее дерево, снег с крыши, животные
+    words: [град, ураган, буря, ветер, наводнен, затоп, ливен, дерев, ветк, снег, сосульк, лед, лёд, молни, пожар, сгорел, взрыв, животн, лось, собак, кошк, птиц, камень с крыш]
+    refs:
+      риск: [rules/171.6#4.1.4]
+      исключения: [rules/171.6#4.2.12, rules/171.6#4.2.10]
+      КИД: [kid/kasko-klassika#I, kid/kasko-kompakt#I]
+      термины: [rules/171.6#2.1.32]
+      документы: [rules/171.6#8.1.11]
+      на сайте: [page/kasko/cases/stihiynoe-bedstvie#chto-delat, page/kasko/cases/padenie-inorodnyh-predmetov#chto-delat]
+
+  - id: vandalism
+    title: Повреждение машины другими людьми — поцарапали, разбили, подожгли
+    words: [поцарап, царапин, процарап, ключом, разбил стекл, разбили, вандал, хулиган, пробили колес, порезал, поджог, подожгл, сосед, нацарап]
+    refs:
+      риск: [rules/171.6#4.1.5]
+      КИД: [kid/kasko-klassika#I, kid/kasko-kompakt#I]
+      документы: [rules/171.6#8.1.11, rules/171.6#8.1.11.6]
+      на сайте: [page/kasko/cases/protivopravnye-deystviya-tretih-lits#chto-delat]
+    note: "Отказ полиции в возбуждении уголовного дела — тоже подходящий документ (8.1.11.6)."
+
+  - id: hydro
+    title: Гидроудар двигателя
+    words: [гидроудар, лужа, луж, вода в двигател, брод, залил двигател]
+    refs:
+      риск: [rules/171.6#4.1.6]
+      КИД: [kid/kasko-klassika#I]
+      обязанности: [rules/171.6#8.1.4, rules/171.6#8.1.12]
+    note: "Отдельный риск; проверь, есть ли он в программе (КИД, раздел I)."
+
+  - id: bad_fuel
+    title: Поломка двигателя из-за некачественного топлива
+    words: [топлив, бензин, заправ, солярк, дизел]
+    refs:
+      риск: [rules/171.6#4.1.7]
+      обязанности: [rules/171.6#8.1.5, rules/171.6#8.1.13]
+      исключения: [rules/171.6#4.2.13]
+
+  - id: breakdown
+    title: Поломка без ДТП, износ, заводской брак
+    words: [слома, полом, сломал, отказал, вышел из стро, неисправ, брак, износ, ржав, коррози, двигатель сломал, коробк]
+    refs:
+      исключения: [rules/171.6#4.2.20, rules/171.6#4.2.17, rules/171.6#4.2.18, rules/171.6#4.2.33]
+      КИД: [kid/kasko-klassika#II]
+      на сайте: [page/kasko/faq#u-menya-slomalsya-avtomobil-v-doroge-poluchu-li-ya]
+      опции: [rules/172.3#4]
+
+  - id: no_documents
+    title: Без справок из ГИБДД и полиции (ПНПС)
+    words: [без справ, без гибдд, без полиц, не обращал, не вызывал, справк, пнпс]
+    refs:
+      риск: [rules/171.6#4.1.8]
+      КИД: [kid/kasko-klassika#I]
+      на сайте: [page/kasko/faq#mozhno-li-oformit-dtp-ili-povrezhdenie-po-drugoy-p, page/kasko/cases/povrezhdenie-ne-podtverzhdennoe-spravkami#chto-delat]
+      заявить: [rules/171.6#8.1.3]
+
+  - id: glass
+    title: Стёкла — лобовое, боковые, заднее, скол, трещина
+    words: [стекл, лобов, скол$, скола, сколы, сколом, трещин]
+    refs:
+      ремонт: [rules/171.6#10.1]
+      исключения: [rules/171.6#4.2.22, rules/171.6#4.2.23]
+      риск: [rules/171.6#4.1.8]
+      на сайте: [page/kasko/faq#mozhno-li-oformit-dtp-ili-povrezhdenie-po-drugoy-p]
+    note: "Стёкла ремонтируют только по направлению на мультисервисную СТОА, независимо от формы выплаты (10.1); сколы менее 5 мм без трещин не покрываются (4.2.22)."
+
+  - id: wheels
+    title: Колёса, диски, шины
+    words: [диск, колес, шин, покрыш, прокол]
+    refs:
+      исключения: [rules/171.6#4.2.24]
+      ремонт: [rules/171.6#10.2]
+
+  - id: lights
+    title: Фары и фонари
+    words: [фар, фонар, оптик]
+    refs:
+      ремонт: [rules/171.6#10.3]
+      исключения: [rules/171.6#4.2.22]
+
+  - id: paint
+    title: Сколы краски, мелкие повреждения ЛКП
+    words: [краск, лкп, лакокрас, сколы на кузов]
+    refs:
+      исключения: [rules/171.6#4.2.21, rules/171.6#4.2.26]
+
+  - id: driver
+    title: Кто за рулём — водитель не вписан, нет прав, другой водитель
+    words: [не вписан, не указан, нет в полис, вписан, за рул, друг ездил, брат, жена, муж, сын, дочь, отец, без прав, лишен прав]
+    refs:
+      исключения: [rules/171.6#4.2.1, rules/171.6#4.2.31]
+      термины: [rules/171.6#2.1.6, rules/171.6#2.1.21]
+      на сайте: [page/kasko/faq#polozhena-li-strahovaya-vyplata-esli-za-rulem-avto]
+    note: "Правила (4.2.1) и страница FAQ про невписанного водителя расходятся — найди оба."
+
+  - id: drunk
+    title: Опьянение, отказ от освидетельствования, уехал с места ДТП
+    words: [пьян, выпи, алкогол, опьян, нетрезв, наркот, освидетельств, уехал с мест, скрылся, покинул мест, уехала с мест]
+    refs:
+      исключения: [rules/171.6#4.2.1]
+
+  - id: commercial
+    title: Такси, каршеринг, аренда, обучение вождению
+    words: [такси, яндекс го, каршеринг, аренд, сдаю, прокат, учебн, курьер, достав]
+    refs:
+      исключения: [rules/171.6#4.7.9, rules/171.6#4.2.30]
+      термины: [rules/171.6#2.1.45]
+
+  - id: territory
+    title: Территория страхования, поездка за границу
+    words: [границ, заграниц, за рубеж, казахстан, беларус, белорус, абхаз, грузи, армени, европ, турци, территор, новые регион, днр, лнр, херсон, запорож]
+    refs:
+      термины: [rules/171.6#2.1.46]
+      исключения: [rules/171.6#4.7.6]
+      КИД: [kid/kasko-klassika#III, kid/kasko-kompakt#III]
+      за рубежом: [rules/171.6#15.1, rules/171.6#15.3, rules/171.6#15.3.3]
+
+  - id: evacuation
+    title: Эвакуация и техпомощь
+    words: [эвакуат, эвакуац, буксир, техпомощ, не на ходу, не завод]
+    refs:
+      выплата: [rules/171.6#9.21.1, rules/171.6#9.21.1.4]
+      за рубежом: [rules/171.6#15.3.3]
+      опции: [rules/172.3#4]
+    note: "По КАСКО эвакуация с места страхового случая — 9.21.1 правил 171.6; отдельный риск «Эвакуация» — опция по правилам 172.3."
+
+  - id: expertise
+    title: Независимая экспертиза
+    words: [экспертиз, оценщик, оценк ущерб, независим]
+    refs:
+      выплата: [rules/171.6#9.21.2]
+      споры: [rules/171.6#13.4]
+
+  - id: notify
+    title: Куда и в какой срок сообщить о случае и подать заявление по КАСКО
+    words: [сообщ, заяв, обрат, срок подач, позвон, известит, уведом, забыл сообщ, опоздал]
+    refs:
+      сроки: [rules/171.6#8.1.3, rules/171.6#8.1.7, rules/171.6#7.2.6]
+      КИД: [kid/kasko-klassika#IV, kid/kasko-kompakt#IV]
+      последствия опоздания: [rules/171.6#12.1.5]
+      на сайте: [page/kasko/cases/dtp#zayavit]
+
+  - id: claim_documents
+    title: Документы для выплаты по КАСКО
+    words: [документ, справк, постановлен, протокол, извещен]
+    refs:
+      документы: [rules/171.6#8.1.10, rules/171.6#8.1.11, rules/171.6#8.1.14, rules/171.6#8.1.17]
+      на сайте: [page/kasko/cases/dtp#dokumenty]
+
+  - id: inspection
+    title: Осмотр машины страховщиком
+    words: [осмотр, осмотрщ, пригнат, привез]
+    refs:
+      обязанности: [rules/171.6#8.1.18, rules/171.6#8.1.18.1, rules/171.6#8.1.18.2]
+
+  - id: hidden_damage
+    title: Скрытые повреждения, найденные при ремонте
+    words: [скрыт, нашли ещ, дополнительн поврежд]
+    refs:
+      обязанности: [rules/171.6#8.1.22]
+
+  - id: payout_terms
+    title: Сроки решения и выплаты по КАСКО
+    words: [сколько ждать, когда выплат, срок выплат, как быстро, сколько рассматр, сколько дней]
+    refs:
+      сроки: [rules/171.6#11.1, rules/171.6#11.2, rules/171.6#11.5, rules/171.6#11.8]
+      КИД: [kid/kasko-klassika#IV, kid/kasko-kompakt#IV]
+
+  - id: repair
+    title: Ремонт на СТОА по направлению, сроки ремонта, дилер
+    words: [ремонт, стоа, сервис, дилер, направлен, гаранти]
+    refs:
+      сроки: [rules/171.6#11.3.1, rules/171.6#11.3.2]
+      форма выплаты: [rules/171.6#9.2.1, rules/171.6#9.4, rules/171.6#9.5, rules/171.6#9.14]
+      КИД: [kid/kasko-klassika#IV]
+      термины: [rules/171.6#2.1.23, rules/171.6#2.1.38]
+    note: "В КИД срок ремонта до 180 рабочих дней, в правилах 11.3.2 — 60 рабочих дней."
+
+  - id: payment_form
+    title: Деньги или ремонт, форма возмещения, износ
+    words: [деньг, деньгами, наличн, на карт, выплат деньг, вместо ремонт, форма выплат, износ, калькуляц]
+    refs:
+      форма выплаты: [rules/171.6#9.1, rules/171.6#9.2, rules/171.6#9.4, rules/171.6#9.6, rules/171.6#6.10.6]
+      расчёт: [rules/171.6#9.2.3.1, rules/171.6#9.2.3.2, rules/171.6#9.14, rules/171.6#9.15, rules/171.6#9.16]
+
+  - id: total_loss
+    title: Полная гибель (тотал), годные остатки, отказ от машины
+    words: [тотал, полностью погиб, полн гибел, полная гибел, восстановлен нельз, не подлежит восстан, годн остат, оставить машин, абандон, отдать машин]
+    refs:
+      термины: [rules/171.6#2.1.31, rules/171.6#2.1.1]
+      выплата: [rules/171.6#9.7, rules/171.6#9.17, rules/171.6#9.24, rules/171.6#9.26, rules/171.6#9.27]
+      сроки: [rules/171.6#7.1.4, rules/171.6#7.2.20]
+
+  - id: deductible
+    title: Франшиза
+    words: [франшиз]
+    refs:
+      термины: [rules/171.6#2.1.49, rules/171.6#2.1.50]
+      на сайте: [page/kasko/faq#kak-rabotayut-franshizy, page/kasko/faq#dolzhen-li-klient-oplachivat-franshizu-esli-v-dtp-, page/kasko/faq#kakie-vidy-franshiz-po-polisam-kasko-vozmozhny-v-v]
+    note: "Размер франшизы конкретного клиента — только в его полисе (тул client)."
+
+  - id: sum_insured
+    title: Страховая сумма, неполное страхование, увеличение суммы
+    words: [страхов сумм, сумма страхов, застраховал на, стоимост машин, неполн, пропорцион, увелич сумм, gap, снижа]
+    refs:
+      сумма: [rules/171.6#5.1, rules/171.6#5.3, rules/171.6#5.6, rules/171.6#5.7, rules/171.6#5.8, rules/171.6#5.9]
+      на сайте: [page/kasko/faq#umenshaetsya-li-strahovaya-summa-so-vremenem-v-svy]
+
+  - id: indirect_losses
+    title: Косвенные убытки — УТС, простой, аренда другой машины, упущенная выгода
+    words: [утс, утрат товарн, простой, аренд друг, подменн, упущенн, моральн, штраф]
+    refs:
+      исключения: [rules/171.6#4.8]
+      КИД: [kid/kasko-klassika#II]
+      на сайте: [page/kasko/faq#moe-avto-trebuet-dlitelnogo-remonta-polozhen-li-mn]
+
+  - id: refund
+    title: Отказ от договора, расторжение, возврат премии, период охлаждения
+    words: [вернуть деньг, возврат, верну, отказ от договор, отказаться, расторг, передумал, передумала, охлажден, досрочн]
+    refs:
+      возврат: [rules/171.6#6.20, rules/171.6#6.20.12, rules/171.6#6.22, rules/171.6#6.25, rules/171.6#6.26, rules/171.6#6.27]
+      КИД: [kid/kasko-klassika#V, kid/kasko-kompakt#V]
+      на сайте: [page/rastorzhenie/period-ohlazhdeniya#informatsiya-dlya-poluchateley-finansovyh-uslug, page/rastorzhenie/kak-podat-zayavlenie#podacha-zayavleniya]
+
+  - id: credit
+    title: КАСКО в кредит, автокредит, банк-выгодоприобретатель
+    words: [кредит, банк, заем, займ, ипотек, выгодоприобрет]
+    refs:
+      возврат: [rules/171.6#6.20.10, rules/171.6#6.20.11, rules/171.6#6.26]
+      КИД: [kid/kasko-klassika#V, kid/kasko-kompakt#V]
+      на сайте: [page/rastorzhenie/credit#rastorzhenie-dogovorov-strahovaniya-pri-potrebitel, page/kasko/faq#ya-pokupayu-mashinu-v-kredit-kakoy-tip-strahovki-k]
+
+  - id: duplicate
+    title: Потерял полис, дубликат
+    words: [дубликат, потерял полис, утерял, потеря полис]
+    refs:
+      дубликат: [rules/171.6#6.32, rules/171.6#7.4.3]
+
+  - id: contract_change
+    title: Изменение договора, продажа машины, смена владельца
+    words: [измен, добав водител, вписать, продал, продаю, продаж, нов владел]
+    refs:
+      договор: [rules/171.6#6.30, rules/171.6#6.31, rules/171.6#7.2.8]
+      на сайте: [page/osago/faq#kak-vnesti-izmenenie-v-polis-osago]
+
+  - id: installments
+    title: Рассрочка и неуплата взноса
+    words: [рассроч, взнос, частями]
+    refs:
+      оплата: [rules/171.6#5.15, rules/171.6#5.16, rules/171.6#5.17, rules/171.6#6.19]
+      на сайте: [page/kasko/faq#mozhno-li-kupit-polis-kasko-v-rassrochku]
+
+  - id: accident_injury
+    title: Несчастный случай с водителем и пассажирами по КАСКО
+    words: [несчаст, травм, пострада, инвалид, погиб, смерт, больниц, здоров]
+    refs:
+      риск: [rules/171.6#4.4.1]
+      исключения: [rules/171.6#4.4.2]
+      сроки: [rules/171.6#7.2.6, rules/171.6#8.1.6]
+      выплата: [rules/171.6#9.35]
+
+  - id: liability
+    title: Гражданская ответственность по КАСКО (ДСАГО)
+    words: [дсаго, ответствен, ущерб другим, чужой машин, пострадавш]
+    refs:
+      риск: [rules/171.6#4.3]
+      исключения: [rules/171.6#4.3.3]
+      выплата: [rules/171.6#9.29, rules/171.6#9.32]
+      обязанности: [rules/171.6#8.1.23]
+
+  - id: refusal_disputes
+    title: Отказ в выплате, претензия, финансовый уполномоченный, суд
+    words: [отказал, отказ в выплат, претензи, жалоб, пожалов, спор, суд, омбудсмен, уполномочен, не соглас]
+    refs:
+      основания отказа: [rules/171.6#12.1, rules/171.6#12.1.5]
+      споры: [rules/171.6#13.2, rules/171.6#13.4]
+      КИД: [kid/kasko-klassika#VI, kid/kasko-kompakt#VI]
+      на сайте: [page/prava-potrebitelya/finansovyi-upolnomochennyi#finansovyy-upolnomochennyy, page/prava-potrebitelya/kak-pozhalovatysia-na-vsk#0]
+
+  - id: kasko_price
+    title: Цена КАСКО и программы
+    words: [стоит каско, цена каско, стоимость каско, сколько стоит, тариф, скидк, программ, пакет]
+    refs:
+      на сайте: [page/kasko/overview#0, page/kasko/faq#u-vsk-est-4-produkta-kasko-klassika-uverennyy-komp, page/kasko/faq#polozheny-li-skidki-za-bezavariynoe-vozhdenie-i-ka]
+    note: "Персональная цена в документах не указана: на сайте «от …», точная — в калькуляторе."
+
+  # --- ОСАГО ---
+
+  - requires: [осаго, европротокол]
+    id: osago_limits
+    title: Лимиты ОСАГО
+    words: [лимит осаго, на какую сумм, сколько покрыва, максимальн, "400", "500"]
+    refs:
+      на сайте: [page/osago/overview#summy-i-sroki]
+      закон: [law/40-fz#st7/title]
+
+  - requires: [осаго, европротокол]
+    id: osago_term_price
+    title: Срок и цена полиса ОСАГО
+    words: [на какой срок, сколько стоит, стоит полис, цена, стоимост, кбм, бонус малус, коэффициент]
+    refs:
+      на сайте: [page/osago/overview#0, page/osago/overview#summy-i-sroki, page/osago/faq#chto-vliyaet-na-stoimost-polisa-osago, page/osago/faq#kak-opredelyaetsya-koeffitsient-bezavariynoy-ezdy-]
+      закон: [law/40-fz#st10/1]
+
+  - requires: [осаго, европротокол, без гибдд, без полиц]
+    id: europrotocol
+    title: Европротокол — оформление ДТП без ГИБДД по ОСАГО
+    words: [европротокол, без гибдд, без полиц, извещен, бланк, госуслуг, приложени]
+    refs:
+      на сайте: [page/osago/cases/nebolshoe-dtp-s-neznachitelnym-uscherbom#posle-dtp, page/osago/cases/nebolshoe-dtp-s-neznachitelnym-uscherbom#vazhno]
+      закон: [law/40-fz#st11.1/1, law/40-fz#st11.1/4, law/40-fz#st11.1/6]
+      сроки: [regulation/837-p#7.9]
+
+  - requires: [осаго, европротокол]
+    id: osago_where
+    title: Куда обращаться по ОСАГО — к своему страховщику или к страховщику виновника
+    words: [куда обращ, в какую страхов, к своему страхов, свою страхов, прямое возмещ, страховая виновник]
+    refs:
+      закон: [law/40-fz#st14.1/1, law/40-fz#st12/1]
+      на сайте: [page/osago/faq#kuda-obraschatsya-v-sluchae-dtp-esli-polis-poluche, page/osago/cases/prochie-dtp-a-takzhe-v-sluchae-somneniy#zayavit]
+
+  - requires: [осаго, европротокол]
+    id: osago_claim_terms
+    title: Сроки по ОСАГО — заявление, извещение, выплата, ремонт
+    words: [срок, сколько дней, когда выплат, сколько ждать, за сколько]
+    refs:
+      сроки: [regulation/837-p#7.9, regulation/837-p#7.13, law/40-fz#st12/21, law/40-fz#st12/15.2]
+      на сайте: [page/osago/faq#v-kakoy-srok-nado-obratitsya-v-strahovuyu-kompaniy, page/osago/cases/prochie-dtp-a-takzhe-v-sluchae-somneniy#chto-dalshe]
+
+  - requires: [осаго, европротокол]
+    id: osago_repair
+    title: Ремонт по ОСАГО, новая машина, гарантия дилера
+    words: [ремонт по осаго, дилер, гаранти, новая машин, нова машин, год машин, стоа]
+    refs:
+      закон: [law/40-fz#st12/15.1, law/40-fz#st12/15.2, law/40-fz#st12/16.1]
+
+  - requires: [осаго, европротокол]
+    id: osago_death_injury
+    title: Вред жизни и здоровью по ОСАГО
+    words: [погиб, смерт, гибел, погребен, здоров, травм, лечен]
+    refs:
+      закон: [law/40-fz#st12/7, law/40-fz#st12/2]
+      на сайте: [page/osago/overview#summy-i-sroki]
+
+  - requires: [осаго, европротокол]
+    id: osago_refund
+    title: Расторжение ОСАГО и возврат премии
+    words: [расторг осаго, продал машин, продаю машин, вернут деньг, возврат прем, верну]
+    refs:
+      на сайте: [page/osago/faq#vernut-li-mne-uplachennuyu-premiyu-v-sluchae-rasto, page/osago/faq#kak-rastorgnut-dogovor-osago, page/rastorzhenie/osago#osago]
+      закон: [law/40-fz#st10/4]
+
+  - requires: [осаго, европротокол]
+    id: osago_benefits
+    title: Льготы по ОСАГО для людей с инвалидностью
+    words: [инвалид, льгот, медпоказан, медицинск показан, компенсац 50]
+    refs:
+      на сайте: [page/osago/faq#kakie-lgoty-polagayutsya-po-osago-grazhdanam-s-ogr]
+      закон: [law/40-fz#st17/1]
+
+  - id: kasko_vs_osago
+    title: КАСКО или ОСАГО — по какому полису обращаться
+    words: [по какому полис, какой полис, каско или осаго]
+    refs:
+      на сайте: [page/kasko/faq#u-menya-est-i-osago-i-kasko-vsk-ya-ne-vinovat-v-dt]
+
+  - id: about_vsk
+    title: О компании ВСК — почему выбрать ВСК
+    words: [почему вск, чем вск, вск лучше, выбрать вск, преимуществ, надежн, почему именно]
+    refs:
+      на сайте: [page/kasko/overview#pochemu-vsk, page/kasko/overview#preimuschestva, page/osago/overview#pochemu-vsk, page/osago/overview#preimuschestva]
+    note: "Для вопросов о компании есть тул about_vsk."
+
+  # --- остальные исключения 4.2 и 4.7: индекс покрывает все исключения правил 171.6 ---
+
+  - id: war_terror
+    title: Теракт, диверсия, военные действия, беспорядки
+    words: [теракт, террор, диверси, воен, обстрел, беспилотн, дрон, взрыв бомб, беспоряд, митинг]
+    refs:
+      исключения: [rules/171.6#4.2.2, rules/171.6#4.2.3, rules/171.6#4.2.4, rules/171.6#4.2.5]
+      основания отказа: [rules/171.6#12.1.2, rules/171.6#12.1.3]
+
+  - id: transport_cargo
+    title: Перевозка машины (эвакуатор, паром, поезд), буксировка, груз, перегруз
+    words: [на эвакуатор, эвакуатором, паром, поезд, перевоз, буксир, прицеп, груз, погрузк, выгрузк, багаж, перегруз, опасн груз]
+    refs:
+      исключения: [rules/171.6#4.2.6, rules/171.6#4.2.7, rules/171.6#4.2.8, rules/171.6#4.2.9, rules/171.6#4.2.14]
+
+  - id: service_care
+    title: Повреждения при обслуживании, ремонте, мойке, курении в салоне
+    words: [мойк, автомойк, химчистк, чистк, техобслуж, то$, обслуживан, шиномонтаж, курил, курени, сигарет]
+    refs:
+      исключения: [rules/171.6#4.2.15, rules/171.6#4.2.16, rules/171.6#4.2.11, rules/171.6#4.2.17]
+
+  - id: wear_damage
+    title: Накопительные и эксплуатационные повреждения, выхлопная система, нарушение правил эксплуатации
+    words: [накопит, со временем, постепенн, выхлоп, глушител, катализатор, эксплуатац]
+    refs:
+      исключения: [rules/171.6#4.2.19, rules/171.6#4.2.25, rules/171.6#4.2.32, rules/171.6#4.2.34]
+
+  - id: event_circumstances
+    title: Когда случилось — до начала или после окончания договора, умысел, неизвестные время, место и причина, неправда в заявлении
+    words: [до начала, после окончан, истек, закончил, умышлен, специальн, сам повредил, неизвестн, не знаю когда, не помню, скрыл, соврал, ложн]
+    refs:
+      исключения: [rules/171.6#4.7.1, rules/171.6#4.7.2, rules/171.6#4.7.3, rules/171.6#4.7.4, rules/171.6#4.7.5, rules/171.6#4.7.7, rules/171.6#4.7.8, rules/171.6#4.7.10]

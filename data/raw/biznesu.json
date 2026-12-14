@@ -1,0 +1,357 @@
+{
+ "source": {
+  "id": "biznesu",
+  "name": "Страхование для юридических лиц",
+  "path": "/biznesu",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 69,
+  "template": "generic",
+  "collection": "BusinessPage",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/biznesu",
+ "fetched_at": "2026-12-11",
+ "content_sha": "8e21ef9aff71",
+ "payload": {
+  "translations": [
+   {
+    "insuranceSectionTitle": "Страхование корпоративных клиентов",
+    "partnersSectionTitle": "Больше чем страхование",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "banners": [
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p>Оставьте заявку на сайте для контакта с менеджером. Опишите объекты, которые планируете застраховать</p>",
+      "title": "Заполнение заявки",
+      "stepText": "Шаг 1",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "3f12a268-c53d-4cc7-9e73-ac9864877329"
+    }
+   },
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p>Заполните анкету при помощи менеджера. Мы оценим потенциальные риски</p>",
+      "title": "Оценка рисков",
+      "stepText": "Шаг 2",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "19b5aaf2-e1a3-4a80-8bc7-44009e861a7f"
+    }
+   },
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p><strong>Предварительно </strong>рассчитаем премию и вышлем коммерческое предложение</p>",
+      "title": "Подготовка КП",
+      "stepText": "Шаг 3",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "129857fe-6e7f-44fe-84b0-7d11ff49514d"
+    }
+   },
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p>После осмотра подготовим финальный расчет и договор страхования</p>",
+      "title": "Предстраховой осмотр",
+      "stepText": "Шаг 4",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "88a3864f-8b5b-43fd-a3b1-b372d709ef3b"
+    }
+   },
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p>На основании произведенного осмотра формируется финальная цена и подписывается договор страхования</p>",
+      "title": "Заключение договора",
+      "stepText": "Шаг 5",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "3ec08947-1bd8-4f55-99ec-138c3b9b008b"
+    }
+   },
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": "<p>После оформления договора за вами закрепляется менеджер, который проконсультирует вас по любому вопросу</p>",
+      "title": "Закрепление менеджера",
+      "stepText": "Шаг 6",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "50b919a1-a26d-41f2-a3ff-f423fea91669"
+    }
+   }
+  ],
+  "businessCards": [
+   {
+    "link": "https://www.vsk.ru/biznesu/corp/",
+    "isTargetBlank": true,
+    "order": 1,
+    "cardId": "Продукты для малого и среднего бизнеса",
+    "translations": [
+     {
+      "title": "Продукты для малого и среднего бизнеса",
+      "linkTitle": "Продукты для бизнеса",
+      "list": "<ul>\n<li>Защита бизнеса: комплексное страхование имущества</li>\n<li>Гражданская ответственность юридических лиц</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "7314626c-ad6c-4c21-b7dd-b1c338a83cad"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 2,
+    "cardId": "Юридические лица",
+    "translations": [
+     {
+      "title": "Имущество юридических лиц",
+      "linkTitle": null,
+      "list": "<ul>\n<li>Страхование имущества предприятий</li>\n<li>Страхование специализированной техники (передвижного оборудования)</li>\n<li>Страхование средств железнодорожного транспорта</li>\n<li>Страхование строительно-монтажных рисков</li>\n<li>Страхование от несчастных случаев и болезней</li>\n<li>Страхование киберрисков</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "e5bde33d-2e2d-4d94-8dce-c17cabb12ffe"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 3,
+    "cardId": "Ответственность",
+    "translations": [
+     {
+      "title": "Ответственность",
+      "linkTitle": null,
+      "list": "<ul>\n<li>Гражданская ответственность</li>\n<li>Ответственность производителя за качество продукции</li>\n<li>Профессиональная ответственность</li>\n<li>Обязательное страхование опасных производственных объектов (ОС ОПО)</li>\n<li>Ответственность перевозчика (ОСГОП)</li>\n<li>Ответственность владельца средства железнодорожного транспорта</li>\n<li>Ответственность директоров и должностных лиц (D&amp;O)</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "5fac897c-0f39-4bc0-8fdf-0fe879719ddc"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 4,
+    "cardId": "Специальные риски",
+    "translations": [
+     {
+      "title": "Специальные риски",
+      "linkTitle": null,
+      "list": "<ul>\n<li>Страхование воздушных судов и ответственности владельцев воздушных судов и авиаперевозчиков</li>\n<li>Страхование водных судов и ответственности судовладельцев</li>\n<li><a title=\"Калькуляторы страхования на сайте НСА\" href=\"https://calculator.naai.ru/\" target=\"_blank\" rel=\"noopener\">Страхование сельскохозяйственных рисков</a></li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "654f144e-03c3-492b-aafc-559fefd50238"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 5,
+    "cardId": "Финансовые риски",
+    "translations": [
+     {
+      "title": "Финансовые риски",
+      "linkTitle": null,
+      "list": "<ul>\n<li>Страхование расходов по локализации и ликвидации ЧС</li>\n<li>Страхование торговых кредитов</li>\n<li>Страхование банковской гарантии</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "c5b7e394-432a-44e8-ae71-bb6b630ba963"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 6,
+    "cardId": "Транспорт",
+    "translations": [
+     {
+      "title": "Транспорт",
+      "linkTitle": null,
+      "list": "<ul>\n<li>\n<p>Страхование корпоративных парков</p>\n</li>\n<li>\n<p>Автострахование</p>\n</li>\n<ul>\n<li>\n<p>КАСКО</p>\n</li>\n<li>\n<p>Страхование жизни, здоровья пассажиров и водителя от несчастного случая (НС)</p>\n</li>\n</ul>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "8f84a4ad-7169-48d4-a14f-377a2600607e"
+    }
+   },
+   {
+    "link": null,
+    "isTargetBlank": null,
+    "order": 7,
+    "cardId": "Грузы",
+    "translations": [
+     {
+      "title": "Грузы",
+      "linkTitle": null,
+      "list": "<ul>\n<li>Страхование грузов перевозимых автомобильным, ж/д, авиа, морским и другими видами транспорта</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "a2a8a830-b921-4121-bfd0-73dac4d4850e"
+    }
+   },
+   {
+    "link": "dms",
+    "isTargetBlank": null,
+    "order": 8,
+    "cardId": "ДМС",
+    "translations": [
+     {
+      "title": "ДМС",
+      "linkTitle": "Корпоративный ДМС",
+      "list": "<ul>\n<li>Корпоративное медицинское страхование</li>\n</ul>",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "59f9c53e-201c-4836-b6f3-1a1df08bc1ae"
+    }
+   }
+  ],
+  "partnersCards": [
+   {
+    "link": "http://interi-sk.ru/",
+    "translations": [
+     {
+      "title": "Лизинговое страхование",
+      "text": "Высокие стандарты обслуживания юридическим лицам по страхованию автотранспортных средств",
+      "link": "Перейти",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "02cffb34-2f0b-4cbd-80b6-46603af46501"
+    },
+    "partnerLogo": {
+     "id": "9de13f1d-9964-4b6c-8da1-4faa80ad9580"
+    }
+   },
+   {
+    "link": "https://svoi.club/",
+    "translations": [
+     {
+      "title": "Система лояльности",
+      "text": "Пространство, где можно покупать товары и пользоваться услугами со скидкой до 25%",
+      "link": "Перейти",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "2f4c30c9-1196-4837-b412-32a57afb2819"
+    },
+    "partnerLogo": {
+     "id": "4a86a864-9d0e-4177-9d29-55b79cd89e9f"
+    }
+   }
+  ],
+  "offerForm": [
+   {
+    "title": "Получить предложение",
+    "text": "Пожалуйста, заполните форму для получения предложения. Мы свяжемся с вами в ближайшее время.",
+    "namePlaceholder": "ФИО",
+    "phonePlaceholder": "Телефон",
+    "emailPlaceholder": "Электронная почта",
+    "innPlaceholder": "ИНН компании",
+    "companyNamePlaceholder": "Наименование юридического лица",
+    "descriptionPlaceholder": "Какие объекты вы хотели бы застраховать?",
+    "buttonText": "Отправить",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ]
+ }
+}

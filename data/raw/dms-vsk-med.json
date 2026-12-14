@@ -1,0 +1,265 @@
+{
+ "source": {
+  "id": "dms-vsk-med",
+  "name": "ДМС: клиника «Медицина труда»",
+  "path": "/dms/advantages/vsk-med",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 56,
+  "template": "generic",
+  "collection": "DmsClinicSphere",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/advantages/vsk-med",
+ "fetched_at": "2026-12-11",
+ "content_sha": "6d35f3b82b7a",
+ "payload": {
+  "translations": [
+   {
+    "firstSectionTitle": "Ключевые услуги",
+    "secondSectionTitle": "Преимущества",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "firstSectionCards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Предрейсовые и послерейсовые<br>медосмотры водителей</h3>",
+       "content": "<ul>\n<li>Автоматизированные осмотры с использованием программно-аппаратных комплексов</li>\n<li>Химико-токсикологические исследования</li>\n</ul>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "551d1824-a93a-4cbc-8669-a34216763f36"
+     }
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Предварительные и периодические<br>медосмотры сотрудников</h3>",
+       "content": "<ul>\n<li>Организация всего цикла</li>\n<li>Удобные локации или выезд в офис</li>\n<li>Помощь с подготовкой документации</li>\n</ul>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Офисная медицина</h3>",
+       "content": "<ul>\n<li>Врач офиса</li>\n<li>Организация медкабинета</li>\n<li>Лабораторные исследования, вакцинация</li>\n<li>Дни здоровья, вебинары</li>\n</ul>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Чекап-диагностика</h3>",
+       "content": "<ul>\n<li>Комплексные лабораторные исследования</li>\n<li>Паспорт здоровья коллектива</li>\n<li>Индивидуальный чекап под ваш запрос или по готовым актуальным составам&nbsp;</li>\n</ul>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Психологическая поддержка<br>сотрудников&nbsp;</h3>",
+       "content": "<ul>\n<li>Управление стрессом сотрудников</li>\n<li>Психолог офиса</li>\n<li>Индивидуальные онлайн-консультации</li>\n<li>Групповые вебинары&nbsp;</li>\n</ul>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "secondSectionCards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Единый провайдер<br>на всей территории РФ</h3>",
+       "content": "<p>Конкурентная цена,<br>комплексный набор услуг</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Квалифицированная<br>оценка данных</h3>",
+       "content": "<p>Только настоящие квалифицированные медицинские работники определяют состояние работника</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Экономия бюджета<br>и административных ресурсов</h3>",
+       "content": "<p>Организация документооборота и качественное сопровождение</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Оптимальный бюджет</h3>",
+       "content": "<p>Оптимизируем бюджет<br />и согласовываем лучшие условия<br />оказания медицинских услуг</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 4,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Доступные услуги</h3>",
+       "content": "<p>Делаем доступ к медицинской услуге<br />простым и удобным</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 2,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Индивидуальный подход</h3>",
+       "content": "<p>Адаптируем сервис предоставления<br />медицинских услуг под каждого<br />клиента</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "Клиника «Медицина труда»",
+     "description": "<p><strong>Комплексно заботимся о здоровье<br>сотрудников и вашем бизнесе</strong></p>",
+     "sideText": null,
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "bb105fae-372c-4b78-bd9c-5a72e1018524"
+   }
+  }
+ }
+}

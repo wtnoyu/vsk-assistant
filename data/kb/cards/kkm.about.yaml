@@ -1,0 +1,40 @@
+intent: kkm.about
+applies:
+  product: kkm
+blocks:
+- ref: page/kasko-kompakt-minimum/overview#0
+  quote: Защита от расходов на ремонт вашего ТС, пострадавшего в ДТП по вине водителей без ОСАГО
+- ref: page/kasko-kompakt-minimum/overview#zachem-nuzhen-kasko-kompakt-minimum
+  quote: 'Компенсация за ущерб, причиненный вашему авто:
+
+    - по вине водителей, которые не имеют ОСАГО или полис фальшивый
+
+    - по вине водителей самоходных машин, снегоходов и др. ТС, для которых ОСАГО не предусмотрено
+
+    - по вине самокатчиков, велосипедистов или пешеходов'
+- ref: page/kasko-kompakt-minimum/overview#chto-strahuem
+  quote: 'Что страхуем?
+
+    - Транспортное средство (ТС) не старше 35 лет включительно'
+- ref: page/kasko-kompakt-minimum/faq#chem-dannyy-polis-kasko-kompakt-minimum-kkm-otlich
+  quote: Полисом ОСАГО вы страхуете свою ответственность перед третьими лицами, если ДТП произошло по вашей вине. Полисом ККМ вы страхуете свое авто на случай ДТП по вине водителей, у которых нет полиса ОСАГО.
+- ref: page/kasko-kompakt-minimum/faq#est-li-esche-situatsii-v-kotoryh-polis-kkm-deystvo
+  quote: Есть ли еще ситуации, в которых полис ККМ действовать не будет? Кроме наличия действующего полиса ОСАГО у виновника, полис ККМ не будет действовать в ситуации обоюдной вины или отсутствия установленных виновников. Подробнее смотрите в Правилах страхования и полисе.
+- ref: page/kasko-kompakt-minimum/faq#esli-u-vinovnika-est-polis-osago-budet-li-rabotat-
+  quote: Если у виновника есть полис ОСАГО, будет ли работать мой полис ККМ? Нет, страховым случаем считается ДТП по вине установленных лиц без ОСАГО. При этом ситуация, когда полис ОСАГО был, но виновный водитель в него вписан не был, так же не будет считаться страховым случаем по ККМ.
+- ref: page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche
+  quote: Нужно ли вызывать ГИБДД для получения возмещения по полису ККМ? Да, обязательно. Страховым случаем считается ДТП по вине установленных лиц без ОСАГО. Для установления виновных обязателен вызов ГИБДД и оформление соответствующих документов.
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko-kompakt-minimum/overview: 7001ae35
+    page/kasko-kompakt-minimum/faq: de1ec7a5
+checked:
+  page/kasko-kompakt-minimum/overview#0: file
+  page/kasko-kompakt-minimum/overview#zachem-nuzhen-kasko-kompakt-minimum: file
+  page/kasko-kompakt-minimum/overview#chto-strahuem: file
+  page/kasko-kompakt-minimum/faq#chem-dannyy-polis-kasko-kompakt-minimum-kkm-otlich: file
+  page/kasko-kompakt-minimum/faq#est-li-esche-situatsii-v-kotoryh-polis-kkm-deystvo: file
+  page/kasko-kompakt-minimum/faq#esli-u-vinovnika-est-polis-osago-budet-li-rabotat-: file
+  page/kasko-kompakt-minimum/faq#nuzhno-li-vyzyvat-gibdd-dlya-polucheniya-vozmesche: file

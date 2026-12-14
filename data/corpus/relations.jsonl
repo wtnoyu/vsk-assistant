@@ -1,0 +1,928 @@
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-remont-5-0", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-remont-5-0", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-remont-5-0", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-remont-5-0", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-remont-5-0", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-l-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/chery-tiggo-8", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/chery-tiggo-8", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/chery-tiggo-8", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.6", "target": "rules/171.5", "type": "previous_version"}
+{"source": "kid/kasko-mbi-optimum", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-mbi-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-mbi-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-mbi-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "rules/171.5", "target": "rules/171.4", "type": "previous_version"}
+{"source": "kid/t-l-zaschita-ot-polomok-optsiya-1", "target": "rules/156.2", "type": "based_on", "number": "156.2", "date": "2023-03-31"}
+{"source": "rules/168@2020-08-10", "target": "rules/168@2017-11-14", "type": "previous_version"}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/tank-promo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/tank-promo", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/tank-promo", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "tariff/168", "target": "rules/168@2023-02-01", "type": "appendix_of", "number": "168"}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/exeed-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/exeed-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/exeed-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-polnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "rules/171.5+173.3+168", "target": "rules/171.5", "type": "includes", "number": "171.5"}
+{"source": "rules/171.5+173.3+168", "target": "rules/173.3", "type": "includes", "number": "173.3"}
+{"source": "rules/171.5+173.3+168", "target": "rules/168@2023-02-01", "type": "includes", "number": "168"}
+{"source": "rules/green-card@2024-06-28", "target": "rules/green-card@2020-03-31", "type": "previous_version"}
+{"source": "kid/kasko-kompakt", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.5+172.3", "target": "rules/171.5", "type": "includes", "number": "171.5"}
+{"source": "rules/171.5+172.3", "target": "rules/172.3", "type": "includes", "number": "172.3"}
+{"source": "rules/171.5+173.3", "target": "rules/171.5", "type": "includes", "number": "171.5"}
+{"source": "rules/171.5+173.3", "target": "rules/173.3", "type": "includes", "number": "173.3"}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-polnoe-1-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "rules/173.3", "target": "rules/173.2", "type": "previous_version"}
+{"source": "tariff/125", "target": "rules/125.4", "type": "appendix_of", "number": "125"}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-l-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-probeg-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-probeg-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-probeg-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-probeg-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-probeg-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/172.3", "target": "rules/172.2", "type": "previous_version"}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-chery-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-probeg", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-probeg", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-probeg", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-probeg", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-probeg", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/chery-13-mesyatsev", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/uaz-fl-ugon-total", "target": "rules/171.5", "type": "based_on", "number": "171.5", "date": "2023-03-31"}
+{"source": "kid/uaz-fl-ugon-total", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-bez-kredita", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-bez-kredita", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-bez-kredita", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-probeg-pro", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-probeg-pro", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-probeg-pro", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-probeg-pro", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-probeg-pro", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/159.5", "type": "based_on", "number": "159.5", "date": "2023-03-31"}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/159.5", "type": "cites", "clauses": ["3.6"], "missing": ["3.6.15"]}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/159.5", "type": "cites", "clauses": ["3.6", "3.7"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/159.5", "type": "cites", "clauses": ["8.3", "8.4"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/servisnyy-kontrakt-lada", "target": "rules/159.5", "type": "cites", "clauses": ["8.5", "8.5.1"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-klassika-gap@482f0935", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/chery-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/chery-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/chery-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/geely-promo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/geely-promo", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/geely-promo", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-uverennyy-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.3", "target": "rules/171.1@2017-12-27", "type": "previous_version"}
+{"source": "rules/159.5+171.5", "target": "rules/159.5", "type": "includes", "number": "159.5"}
+{"source": "rules/159.5+171.5", "target": "rules/171.5", "type": "includes", "number": "171.5"}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-optimalnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-v-kredit", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-osnovnoy-risk-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/haval-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/haval-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/haval-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/haval-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-perehodi-na-polnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/haval-jolion", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/haval-jolion", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/haval-jolion", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "tariff/172", "target": "rules/172.1", "type": "appendix_of", "number": "172.1"}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-pod-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/173.1", "target": "rules/173", "type": "previous_version"}
+{"source": "kid/kasko-klassika", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-klassika", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/omoda-promo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/omoda-promo", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-promo", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/jaecoo-promo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/jaecoo-promo", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/jaecoo-promo", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-lstandart", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-lstandart", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-lstandart", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-yuridicheskaya-konsultatsiya-bez-kredi", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/omoda-privelege", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/omoda-privelege", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-privelege", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "rules/168@2023-02-01", "target": "rules/168@2020-08-10", "type": "previous_version"}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-yur-konsultatsiya-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/172.2", "target": "rules/172.1", "type": "previous_version"}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/exeed-promo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/exeed-promo", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/exeed-promo", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-mbi-standard", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-mbi-standard", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-mbi-standard", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/haval-h9", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/haval-h9", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/haval-h9", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-master", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-master", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-master", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-klassika-t-l", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/173.2", "target": "rules/173.1", "type": "previous_version"}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/159.5", "type": "based_on", "number": "159.5", "date": "2023-03-31"}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.1.9"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.1.1", "4.1.2", "4.1.4", "4.1.5"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/159.5", "type": "cites", "clauses": ["3.6"], "missing": ["3.6.15"]}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/159.5", "type": "cites", "clauses": ["3.6", "3.7"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/finkasko-kompakt-plyus", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/omoda-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/omoda-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-1", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-v-kredit", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-kompakt-minimum-ns-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum-ns-v-kredit", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "rules/green-card@2024-12-26", "target": "rules/green-card@2024-06-28", "type": "previous_version"}
+{"source": "kid/kasko-chery-klassika", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-chery-klassika", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-chery-klassika", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-chery-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-chery-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/159.5", "type": "based_on", "number": "159.5", "date": "2023-03-31"}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["4.1.2"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["4.1.4"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/159.5", "type": "cites", "clauses": ["3.6"], "missing": ["3.6.15"]}
+{"source": "kid/finkasko-kompakt", "target": "rules/159.5", "type": "cites", "clauses": ["3.6", "3.7"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/finkasko-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.1@2017-12-27", "target": "rules/171.1@2016-10-27", "type": "previous_version"}
+{"source": "kid/tehpomosch-na-doroge", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/tehpomosch-na-doroge", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/tehpomosch-na-doroge", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/t-m-klyuch", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/t-m-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/t-m-klyuch", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/lada-prostoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-2", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/chery-tiggo-7", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/chery-tiggo-7", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/chery-tiggo-7", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/green-card@2020-03-31", "target": "rules/green-card@2019-07-01", "type": "previous_version"}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-razumnoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/omoda", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/omoda", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/omoda", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/omoda", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/omoda", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/omoda", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/omoda", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/omoda", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/omoda", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/lada-optimalnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/jaecoo-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/jaecoo-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/jaecoo-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-kompakt-minimum", "target": "rules/171.5", "type": "based_on", "number": "171.5", "date": "2023-03-31"}
+{"source": "kid/kasko-kompakt-minimum", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/promotion-bazovyy", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/promotion-bazovyy", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/promotion-bazovyy", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/promotion-bazovyy", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.4", "target": "rules/171.3", "type": "previous_version"}
+{"source": "kid/kasko-avtozaschita", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-avtozaschita", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-avtozaschita", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-3", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/skywell-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/skywell-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/skywell-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/chery-tiggo-4", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/chery-tiggo-4", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/chery-tiggo-4", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-klassika-gap@c8c80d4e", "target": "rules/171.5", "type": "based_on", "number": "171.5", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika-gap@c8c80d4e", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-klassika-gap@c8c80d4e", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/geely-insurance", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/geely-insurance", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/geely-insurance", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/dobrovolnaya-grazhdanskaya-otvetstvennost-go", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/dobrovolnaya-grazhdanskaya-otvetstvennost-go", "target": "rules/171.6", "type": "cites", "clauses": ["4.3.3", "4.7"], "missing": []}
+{"source": "kid/dobrovolnaya-grazhdanskaya-otvetstvennost-go", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/dobrovolnaya-grazhdanskaya-otvetstvennost-go", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.8", "8.1.10", "8.1.11.7", "8.1.11.9", "8.1.11.10", "8.1.23", "8.1.23.1"], "missing": []}
+{"source": "kid/dobrovolnaya-grazhdanskaya-otvetstvennost-go", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/haval-promoday", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/haval-promoday", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/haval-promoday", "target": "rules/171.6", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/haval-dargo", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/haval-dargo", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/haval-dargo", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "tariff/173", "target": "rules/173.1", "type": "appendix_of", "number": "173.1"}
+{"source": "tariff/171", "target": "rules/171.1@2017-12-27", "type": "appendix_of", "number": "171"}
+{"source": "kid/promotion-klassika", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/promotion-klassika", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/promotion-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/promotion-klassika", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/171.5+172.3+173.3", "target": "rules/171.5", "type": "includes", "number": "171.5"}
+{"source": "rules/171.5+172.3+173.3", "target": "rules/172.3", "type": "includes", "number": "172.3"}
+{"source": "rules/171.5+172.3+173.3", "target": "rules/173.3", "type": "includes", "number": "173.3"}
+{"source": "kid/kiberkasko", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kiberkasko", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kiberkasko", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kiberkasko", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-promotion-samyy-pervyy", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": ["4.2"], "missing": ["4.1.2.4"]}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": [], "missing": ["11.4.4", "11.4.5"]}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-mbi-ideal", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "rules/156.2+172.3", "target": "rules/156.2", "type": "includes", "number": "156.2"}
+{"source": "rules/156.2+172.3", "target": "rules/172.3", "type": "includes", "number": "172.3"}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["2.1.31"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-l-optimum", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-remont-v-reno", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-remont-v-reno", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-remont-v-reno", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-remont-v-reno", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-remont-v-reno", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/uaz-fl-kasko", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/uaz-fl-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/uaz-fl-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-5", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-lada-strahovanie-4", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-uverennyy", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-uverennyy", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/garantiya-sohraneniya-stoimosti-avtomobilya", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/garantiya-sohraneniya-stoimosti-avtomobilya", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/garantiya-sohraneniya-stoimosti-avtomobilya", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/garantiya-sohraneniya-stoimosti-avtomobilya", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/lada-polnoe-kasko", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "rules/156.2", "target": "rules/156.1", "type": "previous_version"}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/173.3", "type": "based_on", "number": "173.3", "date": "2023-03-31"}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/168@2023-02-01", "type": "based_on", "number": "168", "date": "2023-02-01"}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/173.3", "type": "cites", "clauses": ["5.1.2", "5.3"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/173.3", "type": "cites", "clauses": ["15"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.1", "7.5", "7.8"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["7.7"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/173.3", "type": "cites", "clauses": ["12.2.10.4", "12.3.2"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.4.1", "6.4.3"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/173.3", "type": "cites", "clauses": ["14.4"], "missing": []}
+{"source": "kid/kasko-reno-prostoe", "target": "rules/168@2023-02-01", "type": "cites", "clauses": ["6.14.1", "6.14.3"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/kasko-t-l-kompakt", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/171.6", "type": "based_on", "number": "171.6", "date": "2024-12-20"}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/172.3", "type": "based_on", "number": "172.3", "date": "2023-03-31"}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["4.2", "4.3.3", "4.4.2", "4.7", "4.8", "4.9"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["11"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["4.1.2.4", "4.2"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["11.4.4", "11.4.5"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["8.1.7", "8.1.17"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/172.3", "type": "cites", "clauses": ["13.2.2"], "missing": []}
+{"source": "kid/pango-kompakt-fiks", "target": "rules/171.6", "type": "cites", "clauses": ["11.1", "11.9"], "missing": []}
+{"source": "page/kasko/documents", "target": "rules/171.6", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "tariff/171", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "rules/171.3", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "rules/171.5", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "rules/125.4", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "rules/171.4", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "promo/pravila-provedeniya-aktsii-bonusnye-optsii-podmennoe-avto-i-", "type": "links_to"}
+{"source": "page/kasko/documents", "target": "rules/125.4", "type": "mentions", "number": "125.4"}
+{"source": "page/kasko/documents", "target": "rules/171.3", "type": "mentions", "number": "171.3"}
+{"source": "page/kasko/documents", "target": "rules/171.4", "type": "mentions", "number": "171.4"}
+{"source": "page/kasko/documents", "target": "rules/171.5", "type": "mentions", "number": "171.5"}
+{"source": "page/kasko/documents", "target": "rules/171.6", "type": "mentions", "number": "171.6"}
+{"source": "page/osago/documents", "target": "form/oformlenie-dtp-po-evroprotokolu", "type": "links_to"}
+{"source": "page/osago/documents", "target": "regulation/431-p", "type": "links_to"}
+{"source": "page/osago/documents", "target": "regulation/837-p", "type": "links_to"}
+{"source": "page/osago/documents", "target": "list/stoa-osago", "type": "links_to"}
+{"source": "page/osago/documents", "target": "form/izveshchenie-o-dtp-osago", "type": "links_to"}
+{"source": "page/osago/documents", "target": "law/40-fz", "type": "links_to"}
+{"source": "page/osago/documents", "target": "list/representatives-osago", "type": "links_to"}
+{"source": "page/osago/documents", "target": "info/informatsiya-dlya-strahovateley-fizicheskih-lits-po-osago", "type": "links_to"}
+{"source": "page/osago/documents", "target": "tariff/osago-factors", "type": "links_to"}
+{"source": "page/osago/documents", "target": "list/lost-blanks-osago", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "regulation/431-p", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "list/stoa-osago", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "form/oformlenie-dtp-po-evroprotokolu", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "form/izveshchenie-o-dtp-kkm", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "info/informatsiya-dlya-strahovateley-fizicheskih-lits-po-osago", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "list/representatives-osago", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "rules/171.4", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "law/40-fz", "type": "links_to"}
+{"source": "page/kasko-kompakt-minimum/documents", "target": "rules/171.4", "type": "mentions", "number": "171.4"}
+{"source": "page/rastorzhenie/osago", "target": "form/zayavlenie-o-prekraschenii-dogovora-strahovaniya-forma", "type": "links_to"}
+{"source": "page/prava-potrebitelya/documents", "target": "regulation/bazovyy-standart-zaschity-prav-i-interesov-fiziche", "type": "links_to"}
+{"source": "page/prava-potrebitelya/documents", "target": "info/informatsiya-o-prave-potrebiteley-finansovyh-uslug-na-naprav", "type": "links_to"}
+{"source": "page/prava-potrebitelya/documents", "target": "info/broshyura-uregulirovanie-sporov-potrebiteley-so-strahovymi-o", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "form/obrazets-polisa-sinyaya-karta", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "form/zayavlenie-na-strahovanie-sinyaya-karta", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "form/obrazets-polisa-2022-vse-strany", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "rules/green-card@2024-12-26", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "rules/green-card@2020-03-31", "type": "links_to"}
+{"source": "page/zelenaya-karta/documents", "target": "list/lost-blanks-green-card", "type": "links_to"}

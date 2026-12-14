@@ -1,0 +1,1005 @@
+{
+ "source": {
+  "id": "dms-msb",
+  "name": "ДМС для малого и среднего бизнеса",
+  "path": "/dms/msb",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 357,
+  "template": "generic",
+  "collection": "DmsMsbPage",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/msb",
+ "fetched_at": "2026-12-11",
+ "content_sha": "de520a32dc55",
+ "payload": {
+  "translations": [
+   {
+    "marketSituationTitle": "Ситуация на рынке труда",
+    "sources": "Источники:",
+    "dmsBenefitsTitle": "Почему стоит подключить ДМС",
+    "dmsAdvantagesTitle": "Преимущества ДМС от ВСК",
+    "getOfferButton": "Получить предложение",
+    "insuranceCoverageTitle": "Страховое покрытие",
+    "dmsServiceTitle": "Качественный сервис",
+    "satisfactionMetricsTitle": "Показатели удовлетворённости медицинским сопровождением",
+    "clientSatisfactionTitle": "Показатели удовлетворенности клиентским сервисом",
+    "clientManagerTitle": "Клиентский менеджер",
+    "doctorCuratorTitle": "Врач-куратор",
+    "dmsHRTitle": "HR-портал",
+    "dmsHRSubtitle": "Единое окно взаимодействия  клиента со страховщиком",
+    "dmsPriceTitle": "Стоимость ДМС для малого и среднего бизнеса",
+    "descriptionDmsPrice": "<p>Цена добровольного медицинского страхования зависит от наполнения полиса и количества застрахованных лиц.</p>\n<p style=\"font-size: 32px;\"><strong>Минимальные условия: от 2 700 руб/полис</strong></p>\n<p>Расскажите нам о своей компании, и&nbsp;мы&nbsp;предложим вам оптимальные условия и&nbsp;рассчитаем индивидуальную стоимость.</p>",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "banners": [
+   {
+    "translations": [
+     {
+      "buttonText": "Получить предложение",
+      "description": null,
+      "title": "ДМС для малого и среднего бизнеса",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "8f4b25e6-fb81-4550-b8f8-c8cea99af166"
+    }
+   }
+  ],
+  "offerForm": [
+   {
+    "title": "Получить предложение",
+    "description": "Пожалуйста, заполните форму и опишите интересующий вас вопрос. Мы свяжемся с вами в ближайшее время.",
+    "namePlaceholder": "Имя",
+    "phoneNumberPlaceholder": "Телефон",
+    "innPlaceholder": "ИИН компании",
+    "employeesNumberPlaceholder": "Количество сотрудников",
+    "companyNamePlaceholder": "Название компании",
+    "commentPlaceholder": "Комментарий",
+    "button": "Отправить",
+    "requiredErrorMessage": "Обязательное поле",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "marketStatsCards": [
+   {
+    "translations": [
+     {
+      "description": "ЦБ",
+      "title": "Главная проблема экономики — дефицит кадров",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "cd0cc6df-dfba-4e3b-b26a-f72fc7933901"
+    },
+    "imageTablet": {
+     "id": "4dcfa098-8cbb-4b40-ac15-5400f8162ced"
+    }
+   },
+   {
+    "translations": [
+     {
+      "description": "снизилась производительность труда по итогам 2022 года",
+      "title": "на 3,8% ",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "46c2400d-42e7-4a85-82f0-de6b75c24d27"
+    },
+    "imageTablet": {
+     "id": "268d36b4-227b-4d65-af49-6f20e9106c48"
+    }
+   },
+   {
+    "translations": [
+     {
+      "description": "выросли зарплатные ожидания соискателей (особенно в IT-сфере) по сравнению с 2023 годом",
+      "title": "на 10–25% ",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "fa5efd65-382f-4336-a26c-4427547af275"
+    },
+    "imageTablet": {
+     "id": "2168dcfc-ec53-400b-b4fc-07ba01f93b1c"
+    }
+   },
+   {
+    "translations": [
+     {
+      "description": "выросло количество предложений о работе в реальном секторе экономики",
+      "title": "в 2,8 раза",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "8b6638ad-7ca5-4942-a94a-139d6b91a476"
+    },
+    "imageTablet": {
+     "id": "edb0c285-c152-49b3-af06-6f7410803594"
+    }
+   },
+   {
+    "translations": [
+     {
+      "description": "компаний испытывают недостаток в профессиональных кадрах — данные 2024 года",
+      "title": "91,4%",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "076a86dd-9cd9-4b2a-8bef-f8b0ad72db06"
+    },
+    "imageTablet": {
+     "id": "ef9a5090-e47d-48ae-aa30-ddfa5483c616"
+    }
+   },
+   {
+    "translations": [
+     {
+      "description": "нехватка персонала более чем в 90% российских компаний по итогам 2023 года",
+      "title": "4,8 млн",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "image": {
+     "id": "9f4feea0-6e6e-4e02-8119-0317091412b1"
+    },
+    "imageTablet": {
+     "id": "10620c57-30a7-4d1a-b634-a1af29a3c641"
+    }
+   }
+  ],
+  "sourcesMarketStats": [
+   {
+    "title": "«Ведомости»",
+    "sourceLink": "https://www.vedomosti.ru/economics/news/2023/11/09/1004904-nabiullina-nazvala"
+   },
+   {
+    "title": "Lenta.ru",
+    "sourceLink": "https://lenta.ru/news/2023/08/03/kadry/"
+   },
+   {
+    "title": "«Финам»",
+    "sourceLink": "https://www.finam.ru/publications/item/kadrovyy-golod-kakikh-spetsialistov-ne-khvataet-na-rynke-truda-v-2023-godu-20230814-0845/"
+   },
+   {
+    "title": "«Известия»",
+    "sourceLink": "https://iz.ru/1624816/mariia-stroiteleva/kak-zhe-bez-ruk-defitcit-rabotnikov-v-2023-godu-sostavil-48-mln?utm_source=yxnews&utm_medium=desktop"
+   },
+   {
+    "title": "данные ЦБ",
+    "sourceLink": null
+   }
+  ],
+  "dmsBenefits": [
+   {
+    "content": "Считают ДМС самой востребованной опцией"
+   },
+   {
+    "content": "Готовы заботиться о ментальном здоровье сотрудников"
+   },
+   {
+    "content": "Полагают, что их работодатель уделяет недостаточно внимания здоровью сотрудников"
+   },
+   {
+    "content": "Выбрали ДМС как важную льготу"
+   },
+   {
+    "content": "Предпочитают  санаторно-курортное лечение за счёт работодателя"
+   }
+  ],
+  "sourcesDmsBenefits": [
+   {
+    "title": "ТАСС",
+    "sourceLink": "https://tass.ru/obschestvo/18755033"
+   },
+   {
+    "title": "Яндекс для бизнеса",
+    "sourceLink": "https://business.go.yandex/journal/perks-research?from=rdr0330"
+   },
+   {
+    "title": "исследование hh.ru",
+    "sourceLink": null
+   }
+  ],
+  "dmsAdvantagesCards": [
+   {
+    "dmsAdvantagesType": 0,
+    "translations": [
+     {
+      "title": "Компаниям",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "dmsAdvantages": [
+     {
+      "translations": [
+       {
+        "name": "Покрытие по всей территории России.",
+        "description": "ДМС от ВСК одинаково хорошо подходит компаниям из крупных городов и небольших населённых пунктов.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Налоговые льготы.",
+        "description": "Возможность учесть до 6 % от суммы расходов на оплату труда (абз. 9 п. 16 ст. 255 НК РФ).",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Сопровождение договора на всех этапах.",
+        "description": "Клиентские менеджеры обучают персонал пользоваться ДМС, предоставляют презентации продукта, ведут документооборот, запускают и продлевают ДМС.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Расширение социального пакета и повышение лояльности персонала.",
+        "description": "Опросы показывают: ДМС — важный критерий при выборе работодателя.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "image": {
+     "id": "c4196d87-de51-4c57-9751-f57853a4e3db"
+    }
+   },
+   {
+    "dmsAdvantagesType": 1,
+    "translations": [
+     {
+      "title": "Сотрудникам",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "dmsAdvantages": [
+     {
+      "translations": [
+       {
+        "name": "Онлайн-помощь 24/7 из любой точки мира.",
+        "description": "Дистанционная консультация врачей по 18 профилям: терапевт, аллерголог-иммунолог, гастроэнтеролог, гинеколог, дерматолог, кардиолог, невролог, онкопсихолог, оториноларинголог, офтальмолог, пульмонолог, ревматолог, специалист по онкозащите, травматолог-ортопед, уролог, эндокринолог, психолог и психолог для пар.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Высокий уровень медицинской помощи.",
+        "description": "Многоступенчатая система контроля качества стимулирует врачей постоянно повышать уровень квалификации. Оказываем помощь и в частных клиниках.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Удобные сервисы и скидки.",
+        "description": "Доставка лекарств, сервисы красоты и фитнес-программы, абонемент в тренажёрный зал, бассейн и массаж, скидки на другие продукты ВСК и бонусы от наших партнёров.",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "image": {
+     "id": "ea8cb583-bcb1-457b-ae5f-dcfda3c82024"
+    }
+   }
+  ],
+  "insuranceCoverageCards": [
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#0EB6CC",
+     "translations": [
+      {
+       "title": "Цифровая клиника",
+       "content": "<p>300+ специалистов с медицинским образованием: от общей практики до узкого профиля</p>\n<ul>\n<li>Чат с медицинским советником &mdash; единое окно для любых медицинских вопросов</li>\n<li>Служба врачей телемедицины</li>\n<li>Служба онкологов и онкопсихологов</li>\n<li>Служба психологов</li>\n<li>Лабораторная диагностика (Invitro, Helix и др.)</li>\n<li>Помощь в получении квот</li>\n<li>Сервисы красоты и здоровья, включая онлайн-тренировки</li>\n<li>Покупка лекарств со скидкой</li>\n</ul>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "d3d5557e-d130-4675-8957-b1d1e68c38ef"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": "#F7F7F8",
+     "translations": [
+      {
+       "title": "Амбулаторно-поликлиническая помощь",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "fc8dc3ca-d69b-4b0a-8d5c-96bddc78d8be"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": "#F7F7F8",
+     "translations": [
+      {
+       "title": "Стоматология",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "4cebeff6-57ef-49af-b554-e77357dd1e76"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": "#F7F7F8",
+     "translations": [
+      {
+       "title": "Вызов врача на дом",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "c2a47986-5d6f-482f-91a8-f281e9635889"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": "#F7F7F8",
+     "translations": [
+      {
+       "title": "Скорая медицинская помощь",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "9797ca9d-7a9c-4d1b-9809-808a6c27686f"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": "#F7F7F8",
+     "translations": [
+      {
+       "title": "Плановая и/или экстренная госпитализация",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "0b7b4e8c-d2da-454d-a221-c016b89f7380"
+     }
+    }
+   }
+  ],
+  "mobileApplication": [
+   {
+    "translations": [
+     {
+      "title": "Мобильное приложение",
+      "subtitle": "Медпомощь под рукой: от «просто спросить» до видеоконсультации",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "tags": [
+     {
+      "translations": [
+       {
+        "name": "Условия программы ДМС",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Консультация с медсоветником",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Психологическая поддержка",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     },
+     {
+      "translations": [
+       {
+        "name": "Покупка лекарств по выгодным ценам",
+        "language": {
+         "code": "ru-RU",
+         "name": "Русский"
+        }
+       }
+      ]
+     }
+    ],
+    "image": {
+     "id": "d7b1907a-005e-470f-81e5-635ae16e2ae4"
+    },
+    "imageMobile": {
+     "id": "ca4fbfc5-0e47-4ac2-a808-06919cb0f106"
+    },
+    "imageRating": {
+     "id": "c261a3d8-d290-4bdd-b5e4-6b2b3a7660ae"
+    },
+    "imageDiscounts": {
+     "id": "6dcb7786-524b-4a51-82f9-f9980675942e"
+    }
+   }
+  ],
+  "dmsServiceCards": [
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#6245DD",
+     "translations": [
+      {
+       "title": "Административный сервис",
+       "content": "<p style=\"margin-top: 48px; font-size: 20px;\"><strong>от <span style=\"font-size: 36px;\">15</span> минут</strong></p>\n<p style=\"margin-bottom: 48px; max-width: 80%;\">Подготовка коммерческого предложения</p>\n<p><strong>от <span style=\"font-size: 36px;\">2</span> рабочих дней</strong></p>\n<p style=\"max-width: 48%;\">Оформление договора</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "bab6279a-dbda-408f-bd0a-4dae527f5017"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#0276FF",
+     "translations": [
+      {
+       "title": "Медицинский сервис",
+       "content": "<p><img style=\"width: 100%;\" src=\"/cms/assets/334cd7ff-0706-4039-a862-916393dfc7bb?width=null&amp;height=null\" alt=\"Service Bar\"></p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "5566a08d-8a3a-49f1-a2f0-622bf8c8d679"
+     }
+    }
+   }
+  ],
+  "satisfactionMetricsCards": [
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#6245DD",
+     "translations": [
+      {
+       "title": null,
+       "content": "<p style=\"text-align: center;\"><img src=\"/cms/assets/b60271b9-86fa-4fec-b69a-6ae8e433bdbc?width=null&amp;height=null\" alt=\"Rating\"></p>\n<p style=\"text-align: center;\"><strong>Оценка врачей и&nbsp;медицинской помощи</strong></p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "4ec682ef-8626-47bf-a0c6-eb3d7bcd3486"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Средняя оценка врачей телемедицины с апреля 2024 года",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "46cff339-b7a1-42a6-803d-93cf51ad02f1"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Средняя оценка ЛПУ",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "06ba84a2-7516-4d6a-b382-74340fb358ff"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Оценка психологов с марта 2024 года",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "6e3a3002-75ba-47be-a061-560cbc99e795"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Средняя оценка услуги «Помощь на дому»",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "d229665d-a760-4414-a7d9-6f47d67d8380"
+     }
+    }
+   }
+  ],
+  "clientSatisfactionCards": [
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#0276FF",
+     "translations": [
+      {
+       "title": null,
+       "content": "<p>Высокий уровень удовлетворённости компетентностью, профессионализмом&nbsp;<br>и вовлечённостью клиентских менеджеров, оценка 2023 &ndash;2024 гг.</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "35734760-6f18-4305-89b7-921bab947f96"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#0A40CF",
+     "translations": [
+      {
+       "title": null,
+       "content": "<p>Клиентский менеджер тесно взаимодействует с HR-отделом лично и через HR-портал &mdash; электронный документооборот ВСК.&nbsp;</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "6642286c-92bd-4d2a-be39-cb826bcd3c66"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": "#FFFFFF",
+     "backgroundColor": "#6245DD",
+     "translations": [
+      {
+       "title": null,
+       "content": "<p>Персональный клиентский менеджер помогает решать любые вопросы клиента на всех этапах действия договора.</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "a7987f7b-2862-4e20-a049-1764cc1a6ddb"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": null,
+       "content": "<p><img src=\"/cms/assets/48d1f2b6-2301-4256-a851-3bfe16ad1901?width=null&amp;height=null\" alt=\"4.8\"></p>\n<p>Уровень удовлетворённости компетентностью, профессионализмом и оперативностью работы врачей-кураторов, оценка 2023&ndash;2024 гг.</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "52ec7f4e-e61d-4d59-abcc-a2a83d356a95"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": null,
+       "content": "<p><img src=\"/cms/assets/90e42e17-dfc7-47a0-9e2f-55ad4069ff7e?width=null&amp;height=null\" alt=\"40+\"></p>\n<p>Врачей-кураторов в&nbsp;Москве, Санкт-Петербурге, Воронеже, Казани, Краснодаре, Новосибирске, Екатеринбурге, Хабаровске и&nbsp;других городах.</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "754ef4aa-038e-4cc5-8f11-a0aa253cbba6"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": null,
+       "content": "<p>&nbsp;</p>\n<p>Выделенный врач-куратор взаимодействует с HR-отделом по медицинским вопросам и расширению программы страхования.</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "64b8b3c8-f9a2-4e70-a581-9979c3616a8c"
+     }
+    }
+   }
+  ],
+  "dmsHRCards": [
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Просмотр договора и дополнительных соглашений",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "edaccee3-5a93-4c06-8e16-f51b25a95eca"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Возможность сохранить и распечатать полисы ДМС и ВЗР",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "0d61e054-4539-438c-9455-db8f66ca421d"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Просмотр памятки программы страхования",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "b479b6fe-d3dd-45fd-ba93-f82864e03236"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Просмотр и выгрузка списка застрахованных лиц на текущую дату",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "31d6b480-0baf-47da-aa19-eaaaa38edb4c"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Работа в формате заявок: отслеживание статуса и результата исполнения",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "7c40c3d6-9617-4af3-8923-1537d24c6db3"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Управление списком застрахованных, в том числе замена уволившихся сотрудников новыми",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "ac8c3ef8-039b-44c5-b6ac-0ba2d89b2c83"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Ведение графика платежей со статусами оплаты",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "e1895b36-bfde-4193-8ad2-587fdad440cd"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Ежеквартальная статистика по договору",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "0859050a-7df1-4cf1-9307-9b49a1fc9256"
+     }
+    }
+   },
+   {
+    "DmsMsbPageInfoCard_id": {
+     "color": null,
+     "backgroundColor": null,
+     "translations": [
+      {
+       "title": "Информация об акциях и предложениях",
+       "content": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "3031f036-07bc-4bce-898a-12cd98e9365c"
+     }
+    }
+   }
+  ],
+  "imageDmsBenefits": {
+   "id": "0d691851-6fa3-4dfe-8465-ed8267425bae"
+  },
+  "imageDmsBenefitsMobile": {
+   "id": "71de976e-f910-4143-aa20-5ca2d6a8e1b9"
+  },
+  "imageDmsVsk": {
+   "id": "3a7b24dc-7c3e-41da-859c-79d5172c7a94"
+  },
+  "imageDmsVskMobile": {
+   "id": "fad8feff-12a9-44a9-9225-05afb2604fc0"
+  },
+  "imageClientSatisfaction": {
+   "id": "bcb142cc-167d-4f4e-9e96-cefb52d93b52"
+  },
+  "imageMobileClientSatisfaction": {
+   "id": "a1d809af-98ad-4b9f-b65b-4fd5ec435c85"
+  },
+  "imageHR": {
+   "id": "230fca65-a1fe-44b7-9853-b7be432fd48d"
+  },
+  "imageMobileHR": {
+   "id": "5d26e2c0-4d48-4730-903a-ddcfc1d2ea9e"
+  },
+  "imageDmsPrice": {
+   "id": "f107877f-525f-42a8-9f57-da532a549b12"
+  }
+ }
+}

@@ -1,0 +1,516 @@
+# Реестр источников данных vsk.ru — единственное место, где описано, что и откуда собираем.
+#
+# Как поддерживать:
+#   1. python main.py audit           — сверяет реестр с живым сайтом, отчёт пишет в data/audit.md
+#   2. Ошибки аудита (маршрут исчез, путь сменился, страница пустая) правим здесь и обновляем reviewed_at источника.
+#   3. Новые страницы из раздела «Не классифицировано» добавляем в sources (scope core / extra / skip) или в ignore.
+#   4. После правок: python main.py parse, затем тесты и evals.
+#   Если reviewed_at в meta старше review_max_age_days, аудит предупреждает, что реестр пора пересмотреть.
+#
+# scope:
+#   core  — база знаний бота (data/docs): то, о чём бот отвечает по ТЗ — КАСКО, ОСАГО и всё, что к ним относится
+#   extra — собираем в data/extra, бот не использует (другие продукты ВСК; пригодится при расширении)
+# Документы (PDF и др.) всех core и extra источников скачивает python main.py files в data/files без дублей.
+#   skip  — сознательно не собираем; reason обязателен
+#
+# template — как читать страницу из CMS (коллекция и поля описаны в parser/fetch.py, TEMPLATES).
+# Запросы повторяют те, что делает сам сайт; список найден по sitemap.xml и рендерингу страниц браузером (2026-12-11).
+# Для template: generic поля берутся из parser/cms_fields.json — их записывает python -m parser.discover <путь>.
+
+meta:
+  site: https://www.vsk.ru
+  reviewed_at: 2026-12-11
+  review_max_age_days: 30
+
+sources:
+  - id: kasko
+    name: КАСКО
+    template: product_page
+    route_id: 60
+    path: /klientam/avto/kasko
+    scope: core
+    reviewed_at: 2026-12-11
+
+  - id: osago
+    name: ОСАГО
+    template: product_page
+    route_id: 33
+    path: /klientam/avto/osago
+    scope: core
+    reviewed_at: 2026-12-11
+
+  - id: kasko-kompakt-minimum
+    name: КАСКО Компакт Минимум
+    template: product_page
+    route_id: 37
+    path: /klientam/avto/kasko-kompakt-minimum
+    scope: core
+    reviewed_at: 2026-12-11
+    note: разновидность КАСКО; страница ОСАГО предлагает её как дополнение
+
+  - id: rastorzhenie
+    name: Расторжение договора
+    template: client_info
+    route_id: 41
+    path: /o-kompanii/dlya-kliyentov
+    select: [rastorzhenie_kontrakta]
+    scope: core
+    reviewed_at: 2026-12-11
+    note: FAQ КАСКО и ОСАГО отсылают сюда вопрос «Как расторгнуть договор»; глубоких ссылок на подразделы у сайта нет
+
+  - id: prava-potrebitelya
+    name: Права потребителя
+    template: client_info
+    route_id: 41
+    path: /o-kompanii/dlya-kliyentov
+    select: [prava_potrebitelya]
+    scope: core
+    reviewed_at: 2026-12-11
+    note: жалобы, финансовый уполномоченный, способы обращений — для недовольных клиентов
+
+  - id: zelenaya-karta
+    name: Зелёная карта
+    template: product_page
+    route_id: 25
+    path: /klientam/avto/zelenaya-karta
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: osgop
+    name: ОСГОП (ответственность перевозчика)
+    template: product_page
+    route_id: 215
+    path: /klientam/avto/osgop
+    scope: extra
+    reviewed_at: 2026-12-11
+    note: страницы нет в sitemap.xml, но она открывается
+
+  - id: puteshestviya
+    name: Страхование путешествий
+    template: product_page
+    route_id: 30
+    path: /klientam/puteshestviya
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: ipoteka
+    name: Ипотечное страхование
+    template: product_page
+    route_id: 27
+    path: /klientam/ipoteka
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-vzroslye
+    name: Здоровье — взрослые
+    template: product_page
+    route_id: 32
+    path: /klientam/zdorove/vzroslye
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-semya
+    name: Здоровье — семья
+    template: product_page
+    route_id: 45
+    path: /klientam/zdorove/semya
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-deti
+    name: Здоровье — дети
+    template: product_page
+    route_id: 44
+    path: /klientam/zdorove/deti
+    scope: extra
+    reviewed_at: 2026-12-11
+    note: найдено аудитом --deep; браузером страница не отрисовалась, в CMS — обычный шаблон продукта
+
+  - id: zdorove-antiklesch
+    name: Антиклещ
+    template: product_page
+    route_id: 38
+    path: /klientam/zdorove/antiklesch
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-medicina-bez-granic
+    name: Медицина без границ
+    template: product_page
+    route_id: 39
+    path: /klientam/zdorove/medicina-bez-granic
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-telemedicina
+    name: Телемедицина
+    template: product_page
+    route_id: 42
+    path: /klientam/zdorove/telemedicina
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: pravila-i-tarify
+    name: Правила и тарифы (каталог PDF)
+    template: client_info
+    route_id: 41
+    path: /o-kompanii/dlya-kliyentov
+    select: [pravila_i_tarifi_strahovaniya]
+    scope: extra
+    reviewed_at: 2026-12-11
+    note: только ссылки на PDF всех продуктов; правила КАСКО и ОСАГО уже есть на страницах продуктов
+
+  - id: kid
+    name: Ключевые информационные документы (каталог PDF)
+    template: client_info
+    route_id: 41
+    path: /o-kompanii/dlya-kliyentov
+    select: [kid]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: strahovoy-sluchay-avto
+    name: Страховой случай — Авто
+    template: case_cards
+    route_id: 12
+    path: /klientam/strahovoy-sluchay/avto
+    select: [avto]
+    scope: skip
+    duplicate_of: [kasko, osago, kasko-kompakt-minimum]
+    reason: дублирует страховые случаи со страниц продуктов (аудит --deep 2026-12-11 — 92% строк совпадают; новое только определения рисков); аудит пересчитывает долю
+    reviewed_at: 2026-12-11
+
+  - id: kasko-cars
+    name: Марки автомобилей для калькулятора КАСКО
+    route_id: 600
+    path: /klientam/avto/kasko/cars
+    scope: skip
+    reason: справочник марок калькулятора (коллекция brands), не условия страхования
+    reviewed_at: 2026-12-11
+
+  - id: avto-hub
+    name: Раздел «Авто»
+    route_id: 4
+    path: /klientam/avto
+    scope: skip
+    reason: навигационная страница со ссылками на продукты
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-hub
+    name: Раздел «Здоровье»
+    route_id: 6
+    path: /klientam/zdorove
+    scope: skip
+    reason: навигационная страница
+    reviewed_at: 2026-12-11
+
+  - id: klientam-home
+    name: Главная «Клиентам»
+    route_id: 3
+    path: /klientam
+    scope: skip
+    reason: главная страница со ссылками на разделы, не шаблон продукта
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-checkup
+    name: Чекап Инвитро
+    route_id: 119
+    path: /klientam/zdorove/checkup
+    scope: skip
+    reason: промо-лендинг партнёрской услуги, не шаблон продукта
+    reviewed_at: 2026-12-11
+
+  - id: zdorove-airflow
+    name: Курс здоровья. Эирфлоу
+    route_id: 120
+    path: /klientam/zdorove/airflow
+    scope: skip
+    reason: промо-лендинг партнёрской услуги, не шаблон продукта
+    reviewed_at: 2026-12-11
+
+  - id: imuschestvo-hub
+    name: Раздел «Имущество»
+    route_id: 14
+    path: /klientam/imuschestvo
+    scope: skip
+    reason: навигационная страница без шаблона продукта
+    reviewed_at: 2026-12-11
+
+  # --- VIP «Привилегия» (шаблоны VipMainPage, VipProductPages) ---
+  - id: vip
+    name: ВСК Привилегия
+    template: generic
+    collection: VipMainPage
+    route_id: 123
+    path: /vip
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: vip-avto
+    name: Привилегия Авто
+    template: generic
+    collection: VipProductPages
+    route_id: 126
+    path: /vip/avto
+    route_filter_field: routeFragment
+    scope: extra
+    reviewed_at: 2026-12-11
+    note: VIP-КАСКО; отдельный продукт, бот по ТЗ его не использует
+
+  - id: vip-imuschestvo
+    name: Привилегия Имущество
+    template: generic
+    collection: VipProductPages
+    route_id: 125
+    path: /vip/imuschestvo
+    route_filter_field: routeFragment
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: vip-investicii
+    name: Привилегия Инвестиции
+    template: generic
+    collection: VipProductPages
+    route_id: 127
+    path: /vip/investicii
+    route_filter_field: routeFragment
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: vip-puteshestviya
+    name: Привилегия Путешествия
+    template: generic
+    collection: VipProductPages
+    route_id: 128
+    path: /vip/puteshestviya
+    route_filter_field: routeFragment
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: vip-zdorove
+    name: Привилегия Здоровье
+    template: generic
+    collection: VipProductPages
+    route_id: 124
+    path: /vip/zdorove
+    route_filter_field: routeFragment
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: vip-offices
+    name: Привилегия Офисы
+    route_id: 129
+    path: /vip/offices
+    scope: skip
+    reason: адреса офисов
+    reviewed_at: 2026-12-11
+
+  - id: vip-kontakty
+    name: Привилегия Контакты
+    route_id: 130
+    path: /vip/kontakty
+    scope: skip
+    reason: контакты
+    reviewed_at: 2026-12-11
+
+  # --- ДМС для компаний: у каждой страницы своя коллекция ---
+  - id: dms
+    name: ДМС для компаний
+    template: generic
+    collection: DmsMainPage
+    route_id: 51
+    path: /dms
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-programs
+    name: "ДМС: программы"
+    template: generic
+    collection: DmsPrograms
+    route_id: 57
+    path: /dms/programs
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-msb
+    name: ДМС для малого и среднего бизнеса
+    template: generic
+    collection: DmsMsbPage
+    route_id: 357
+    path: /dms/msb
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-about
+    name: О ДМС
+    template: generic
+    collection: DmsAbout
+    route_id: 58
+    path: /dms/about
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-vsk-about
+    name: "ДМС: о ВСК"
+    template: generic
+    collection: DmsVskAbout
+    route_id: 59
+    path: /dms/vsk-about
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-digital-solutions
+    name: "ДМС: цифровые решения"
+    template: generic
+    collection: DmsDigitalSolutions
+    route_id: 53
+    path: /dms/advantages/digital-solutions
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-customer-service
+    name: "ДМС: клиентский сервис"
+    template: generic
+    collection: DmsCustomerService
+    route_id: 54
+    path: /dms/advantages/customer-service
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-digital-clinic
+    name: "ДМС: цифровая клиника"
+    template: generic
+    collection: DmsDigitalClinic
+    route_id: 55
+    path: /dms/advantages/digital-clinic
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-vsk-med
+    name: "ДМС: клиника «Медицина труда»"
+    template: generic
+    collection: DmsClinicSphere
+    route_id: 56
+    path: /dms/advantages/vsk-med
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: dms-advantages
+    name: "ДМС: преимущества"
+    route_id: 52
+    path: /dms/advantages
+    scope: skip
+    reason: перенаправляет на /dms/advantages/digital-solutions
+    reviewed_at: 2026-12-11
+
+  # --- Юридическим лицам ---
+  - id: biznesu
+    name: Страхование для юридических лиц
+    template: generic
+    collection: BusinessPage
+    route_id: 69
+    path: /biznesu
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  # --- Раздел «Страховой случай» по остальным направлениям (InsuranceCaseCard) ---
+  - id: strahovoy-sluchay
+    name: "Страховой случай: ОПО и ОСГОП"
+    template: case_cards
+    route_id: 11
+    path: /klientam/strahovoy-sluchay
+    select: [opo, osgop]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: strahovoy-sluchay-imuschestvo
+    name: "Страховой случай: имущество"
+    template: case_cards
+    route_id: 64
+    path: /klientam/strahovoy-sluchay/imuschestvo
+    select: [imuschestvo]
+    scope: extra
+    reviewed_at: 2026-12-11
+    note: имущества нет отдельной страницей продукта — это основной источник по нему
+
+  - id: strahovoy-sluchay-zdorove
+    name: "Страховой случай: здоровье"
+    template: case_cards
+    route_id: 13
+    path: /klientam/strahovoy-sluchay/zdorove
+    select: [zdorove]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: strahovoy-sluchay-puteshestviya
+    name: "Страховой случай: путешествия"
+    template: case_cards
+    route_id: 15
+    path: /klientam/strahovoy-sluchay/puteshestviya
+    select: [puteshestviya]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: strahovoy-sluchay-tehnika
+    name: "Страховой случай: техника"
+    template: case_cards
+    route_id: 17
+    path: /klientam/strahovoy-sluchay/tehnika
+    select: [tehnika]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: strahovoy-sluchay-pravo-sobstvennosti
+    name: "Страховой случай: право собственности"
+    template: case_cards
+    route_id: 16
+    path: /klientam/strahovoy-sluchay/pravo-sobstvennosti
+    select: [pravo-sobstvennosti]
+    scope: extra
+    reviewed_at: 2026-12-11
+
+  - id: osopo-info
+    name: События на опасных производственных объектах
+    route_id: 499
+    path: /klientam/strahovoy-sluchay/osopo-info
+    scope: skip
+    reason: реестр событий ОПО, а не условия продукта; сайт отдаёт его постранично, полный перебор не делаем
+    reviewed_at: 2026-12-11
+
+ignore:
+  - prefix: /o-kompanii/blog
+    reason: статьи блога — маркетинговые тексты, могут расходиться с условиями продуктов
+  - prefix: /post/
+    reason: статьи блога со старыми адресами
+  - prefix: /o-kompanii
+    reason: новости, история, раскрытие информации; нужные подразделы «Для клиентов» описаны в sources
+  - prefix: /agentam
+    reason: страницы для агентов
+  - prefix: /klientam/karyera
+    reason: вакансии
+  - prefix: /klientam/offices
+    reason: адреса офисов
+  - prefix: /klientam/svyazatsya-s-nami
+    reason: форма обратной связи
+  - prefix: /klientam/mkb
+    reason: партнёрская страница
+  - prefix: /klientam/eirc_lo
+    reason: партнёрская страница
+  - prefix: /promo-codes
+    reason: промокоды
+  - prefix: /checkup
+    reason: промо-лендинг
+  - prefix: /klientam/zdorove/chek-ap
+    reason: мёртвый адрес в sitemap.xml (страница не найдена, маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /klientam/zdorove/kurs-zdorovya-mini-dms
+    reason: мёртвый адрес в sitemap.xml (страница не найдена, маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /klientam/zdorove/onkozashchita
+    reason: мёртвый адрес в sitemap.xml (страница не найдена, маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /klientam/zdorove/privivka-bez-riska
+    reason: мёртвый адрес в sitemap.xml (страница не найдена, маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /klientam/zdorove/sohranyaya_glavnoe
+    reason: мёртвый адрес в sitemap.xml (страница не найдена, маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /biznesu/strahovoy-sluchay
+    reason: мёртвый адрес в sitemap.xml (маршрута в CMS нет) — проблема сайта, аудит 2026-12-11
+  - prefix: /dms/advantages/clinic-sphere
+    reason: мёртвый адрес в sitemap.xml (маршрута в CMS нет) — проблема сайта, аудит 2026-12-11

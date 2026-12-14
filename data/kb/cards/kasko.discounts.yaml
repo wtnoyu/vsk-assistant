@@ -1,0 +1,19 @@
+intent: kasko.discounts
+applies:
+  product: kasko
+blocks:
+- ref: page/kasko/faq#polozheny-li-skidki-za-bezavariynoe-vozhdenie-i-ka
+  quote: Да, безаварийность вождения оценивается на основании данных о безаварийной езде по полису ОСАГО через систему РСА. В зависимости от значения КБМ предусмотрены скидки до 20% к цене полиса Каско.
+- ref: page/kasko/faq#est-li-esche-kakie-to-skidki-naprimer-dlya-novyh-k
+  quote: Да, при переходе в ВСК аккуратных клиентов из других компаний им предлагаются скидки до 20% от цены полиса Каско в ВСК (программы Legacy).
+- ref: page/kasko/faq#mozhno-li-rasschityvat-na-poluchenie-skidki-po-kas
+  quote: Клиенты ВСК, в автомобилях которых установлены определенные спутниковые системы, могут рассчитывать на скидку (размер скидки зависит от типа используемой системы).
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko/faq: 180a5178
+checked:
+  page/kasko/faq#polozheny-li-skidki-za-bezavariynoe-vozhdenie-i-ka: file
+  page/kasko/faq#est-li-esche-kakie-to-skidki-naprimer-dlya-novyh-k: file
+  page/kasko/faq#mozhno-li-rasschityvat-na-poluchenie-skidki-po-kas: file

@@ -1,0 +1,20 @@
+intent: osago.price
+applies:
+  product: osago
+blocks:
+- ref: page/osago/overview#0
+  quote: от 5 507 ₽
+  lead: 'Цена полиса на странице продукта на сайте ВСК:'
+- ref: page/osago/faq#chto-vliyaet-na-stoimost-polisa-osago
+  quote: 'Стоимость полиса ОСАГО индивидуальна и складывается из базового тарифа и коэффициентов: территориального, возраста и стажа, безаварийного вождения, характеристик ТС и др.
+
+    Максимальный и минимальный размеры базового тарифа и размеры коэффициентов устанавливает Банк России.'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/osago/overview: 6a7427a8
+    page/osago/faq: 4605673d
+checked:
+  page/osago/overview#0: file
+  page/osago/faq#chto-vliyaet-na-stoimost-polisa-osago: file

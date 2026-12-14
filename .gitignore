@@ -1,0 +1,15 @@
+.env
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+state/sessions/*
+state/memory/*
+state/traces/*
+!state/*/.gitkeep
+evals/runs/*
+!evals/runs/.gitkeep
+data/files/*
+!data/files/manifest.json
+.sync/
+.idea/

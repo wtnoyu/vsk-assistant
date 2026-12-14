@@ -1,0 +1,1848 @@
+{
+ "source": {
+  "id": "pravila-i-tarify",
+  "name": "Правила и тарифы (каталог PDF)",
+  "path": "/o-kompanii/dlya-kliyentov",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 41,
+  "template": "client_info",
+  "collection": null,
+  "route_filter_field": null,
+  "select": [
+   "pravila_i_tarifi_strahovaniya"
+  ],
+  "duplicate_of": [],
+  "reason": null,
+  "note": "только ссылки на PDF всех продуктов; правила КАСКО и ОСАГО уже есть на страницах продуктов"
+ },
+ "source_url": "https://www.vsk.ru/o-kompanii/dlya-kliyentov",
+ "fetched_at": "2026-12-11",
+ "content_sha": "71378fe34d7a",
+ "payload": {
+  "navigationDropdowns": [
+   {
+    "url": "pravila_i_tarifi_strahovaniya",
+    "translations": [
+     {
+      "title": "Правила и тарифы",
+      "language": {
+       "code": "ru-RU"
+      }
+     }
+    ],
+    "options": [
+     {
+      "url": "pravila",
+      "translations": [
+       {
+        "title": "Правила страхования",
+        "description": null,
+        "language": {
+         "code": "ru-RU"
+        }
+       }
+      ],
+      "tabs": [],
+      "attachments": [
+       {
+        "directus_files_id": {
+         "id": "7d9f0411-c59b-48af-b7b5-003c5c92bbea",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий («Все риски»)",
+         "filename_download": "7d9f0411-c59b-48af-b7b5-003c5c92bbea.pdf",
+         "type": "application/pdf",
+         "filesize": "334810"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4a366acb-1a51-426f-9598-4883c9459bce",
+         "title": "Правила № 99/6 Страхования имущества предприятий («Все риски»)",
+         "filename_download": "4a366acb-1a51-426f-9598-4883c9459bce.pdf",
+         "type": "application/pdf",
+         "filesize": "1272735"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "217dd3c1-1440-473f-b530-bf60ce370ad6",
+         "title": "Правила № 18/6 Страхования строительно-монтажных рисков",
+         "filename_download": "217dd3c1-1440-473f-b530-bf60ce370ad6.pdf",
+         "type": "application/pdf",
+         "filesize": "1982218"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "291799e8-b9e2-4fc0-899f-a91db73d9829",
+         "title": "Правила 171.5 +172.3 + 173.3 Комбинированное страхование автотранспортных средств",
+         "filename_download": "291799e8-b9e2-4fc0-899f-a91db73d9829.pdf",
+         "type": "application/pdf",
+         "filesize": "648801"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d48ab9ad-4a0b-47ed-a5e3-fe91c6ee25ac",
+         "title": "Правила добровольного медицинского страхования трудовых мигрантов",
+         "filename_download": "d48ab9ad-4a0b-47ed-a5e3-fe91c6ee25ac.pdf",
+         "type": "application/pdf",
+         "filesize": "279072"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a93ab7d4-00b8-43a7-a2f3-ce636c03b832",
+         "title": "Правила № 161/3 добровольного медицинского страхования",
+         "filename_download": "a93ab7d4-00b8-43a7-a2f3-ce636c03b832.pdf",
+         "type": "application/pdf",
+         "filesize": "204211"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "dc4b7b76-4652-4b25-80d0-951ad0fb3563",
+         "title": "Правила 171.5 +173.3 +168 Вариант 2",
+         "filename_download": "dc4b7b76-4652-4b25-80d0-951ad0fb3563.pdf",
+         "type": "application/pdf",
+         "filesize": "1462735"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "af0038eb-d61a-4a3d-b9f6-2ae83c750256",
+         "title": "Правила 171.5 +172.3 Вариант 1",
+         "filename_download": "af0038eb-d61a-4a3d-b9f6-2ae83c750256.pdf",
+         "type": "application/pdf",
+         "filesize": "519295"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8900cfd3-cd4c-44c9-8bb8-7ce2e9b9a9f9",
+         "title": "Правила № 114/3 Страхования ответственности оценщика при осуществлении оценочной деятельности и страхования ответственности юридического лица, с которым оценщик заключил трудовой договор",
+         "filename_download": "8900cfd3-cd4c-44c9-8bb8-7ce2e9b9a9f9.pdf",
+         "type": "application/pdf",
+         "filesize": "208370"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "55c2da45-12c3-49e6-8c30-5c7cdfb896b1",
+         "title": "Правила 159.5+171.5",
+         "filename_download": "55c2da45-12c3-49e6-8c30-5c7cdfb896b1.pdf",
+         "type": "application/pdf",
+         "filesize": "531800"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "3bea9cef-661b-45a9-a1c7-045c4c233f5c",
+         "title": "Правила № 216 Комплексные правила имущественного страхования",
+         "filename_download": "Правила 216 Комплексные правила имущественного страхования.pdf",
+         "type": "application/pdf",
+         "filesize": "5561704"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "cb9cc669-fd50-4d7f-854a-e54f92a1e1d6",
+         "title": "Правила № 100 добровольного страхования имущества граждан",
+         "filename_download": "Pravila-100-05092022.pdf",
+         "type": "application/pdf",
+         "filesize": "337948"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9cd21235-8bd3-4f91-aae4-e9fc4116194a",
+         "title": "Правила № 173 страхования по продукту «Гарантия сохранения стоимости автомобиля» 173.2 от 14.02.2020",
+         "filename_download": "Pravila-173.2-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "172402"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "585c7723-7948-4843-9b97-4e0e2c607ed5",
+         "title": "Правила № 183 страхования банковских карт",
+         "filename_download": "Pravila-183-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "167693"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "515c1a40-adbc-4c53-86fd-75ba4a7fccd7",
+         "title": "Правила № 68 Добровольного страхования пассажиров от несчастных случаев",
+         "filename_download": "20231004_7497_Правила 68_с приложениями.pdf",
+         "type": "application/pdf",
+         "filesize": "484776"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "f86c6d83-03f8-43b2-acdc-25bb00d1e6f9",
+         "title": "Правила № 138 Страхования от инфекционных заболеваний",
+         "filename_download": "20231010_7621_Правила 138_с приложениями.pdf",
+         "type": "application/pdf",
+         "filesize": "559361"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b201287e-6d64-40b5-b73b-2dd198e6a215",
+         "title": "Правила № 199 Комбинированного страхования имущества и гражданской ответственности физических лиц",
+         "filename_download": "7639_rules_199.pdf",
+         "type": "application/pdf",
+         "filesize": "481496"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "57545675-90ae-4066-9af8-fa0d6adb960a",
+         "title": "Правила № 197 Комплексного ипотечного страхования (унифицированные Правила)",
+         "filename_download": "Правила №197 Комплексного ипотечного страхования (унифицированные правила).pdf",
+         "type": "application/pdf",
+         "filesize": "3864516"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0351eb27-cc0a-48c8-956d-d39ba6934335",
+         "title": "Правила № 212 Комбинированного страхования банковских карт и электронных средств платежа",
+         "filename_download": "Pravila-212-online.pdf",
+         "type": "application/pdf",
+         "filesize": "1802745"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8caab148-6f8c-41ac-8f26-ffe3290ae61f",
+         "title": "Правила № 199 Комбинированного страхования имущества и гражданской ответственности физических лиц",
+         "filename_download": "Pravila-199-A4-2019.pdf",
+         "type": "application/pdf",
+         "filesize": "305118"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c07656d2-1106-4538-8afb-251a143f4473",
+         "title": "Правила № 208 Страхования домашних животных",
+         "filename_download": "Правила 208.pdf",
+         "type": "application/pdf",
+         "filesize": "600906"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "3fbe773e-ac08-4b70-a05c-79109d8ca45e",
+         "title": "Правила № 171.5 + № 173.3",
+         "filename_download": "171.5 + 173.3.pdf",
+         "type": "application/pdf",
+         "filesize": "637293"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "673a3018-fe9a-456e-838b-c4b0dbe4dc2b",
+         "title": "Правила № 170 + Правила № 51",
+         "filename_download": "Правила 170+ Правила 51.pdf",
+         "type": "application/pdf",
+         "filesize": "418894"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "17c89073-6efb-4a1d-be33-0cc431802cc0",
+         "title": "Правила № 18.5 + правила № 192 + правила № 167.1",
+         "filename_download": "Правила 18.5+Правила 192+Правила 167.1.pdf",
+         "type": "application/pdf",
+         "filesize": "8843700"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "802309e8-86af-4f54-ae03-9db524661e4d",
+         "title": "Правила № 18.5 + правила № 192",
+         "filename_download": "Правила 18.5+Правила 192.pdf",
+         "type": "application/pdf",
+         "filesize": "3621580"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1da16bce-7c7f-4a89-bb96-27acaa647b00",
+         "title": "Правила 183 + Правила 159/5",
+         "filename_download": "Правила 183+ Правила 159_5.pdf",
+         "type": "application/pdf",
+         "filesize": "2087198"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "fab78850-e384-4aa8-8335-e61551c290d2",
+         "title": "Правила № 195 Комбинированного страхования от несчастных случаев и болезней",
+         "filename_download": "Parvila_195_20200703.pdf",
+         "type": "application/pdf",
+         "filesize": "14543397"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2ab85025-ed26-44a8-8123-a3e13b598ee7",
+         "title": "Правила № 201 Комбинированного страхования авиапассажиров",
+         "filename_download": "Pravila_201.pdf",
+         "type": "application/pdf",
+         "filesize": "787384"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "5f2a92a9-c146-4318-a4dc-003ac36f1675",
+         "title": "Правила № 159 и № 180 для продукта «Финансовые риски и ответственность  владельца электронной цифровой подписи",
+         "filename_download": "7894_rules_159_180.pdf",
+         "type": "application/pdf",
+         "filesize": "495202"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bc7751da-dfbb-42d4-bf59-4eaf26226569",
+         "title": "Правила № 167/1 комбинированного страхования от несчастных случаев, болезней и потери дохода и Правила № 195 Комбинированного страхования от несчастных случаев и болезней",
+         "filename_download": "Правила 167_1+Правила 195.pdf",
+         "type": "application/pdf",
+         "filesize": "5510195"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "172f6ecb-b14d-4869-b0c6-f4aa08abc2f7",
+         "title": "Правила № 195 Комбинированного страхования от несчастных случаев и болезней + Правила № 83 Добровольного страхования граждан от несчастных случаев и болезней",
+         "filename_download": "Правила 195+Правила 83.pdf",
+         "type": "application/pdf",
+         "filesize": "9476967"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a5b2e1b6-c981-4132-b92a-165226252c5d",
+         "title": "Правила № 199 комбинированного страхования имущества и гражданской ответственности физических лиц и Правила № 159/5 Страхования предпринимательских и финансовых рисков",
+         "filename_download": "Правила 199 + Правила 159_5.pdf",
+         "type": "application/pdf",
+         "filesize": "1919694"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "39a86465-1b0c-4133-91f5-b1e0fe901d39",
+         "title": "Правила № 156.2 Страхования транспортных средств от поломок",
+         "filename_download": "7237_rules_156-2.pdf",
+         "type": "application/pdf",
+         "filesize": "203269"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0f515987-d19b-4ba8-a75b-9a774f484e3f",
+         "title": "Правила № 25 Страхования гражданской ответственности владельцев воздушных судов и авиаперевозчиков",
+         "filename_download": "Правила_страхования_25.pdf",
+         "type": "application/pdf",
+         "filesize": "499169"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c34017e7-f155-485d-9842-b3b29bf9219d",
+         "title": "Правила № 56 Страхования ответственности администраций и служб аэропортов",
+         "filename_download": "Правила_страхования_56.pdf",
+         "type": "application/pdf",
+         "filesize": "333231"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b8dfe4af-79fe-4bc1-858b-cef899b4aeda",
+         "title": "Правила № 172.3 Страхования непредвиденных расходов владельцев транспортных средств",
+         "filename_download": "7238_rules_172-3.pdf",
+         "type": "application/pdf",
+         "filesize": "213011"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9ef962d5-ae52-433c-ab14-5a97125e4c4b",
+         "title": "Правила № 171.5 Комбинированного страхования автотранспортных средств",
+         "filename_download": "7240_rules_171-5.pdf",
+         "type": "application/pdf",
+         "filesize": "435146"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "740ae3b5-4188-44a7-9cdb-a33dba83568d",
+         "title": "Правила № 173.3 Страхования «Гарантия сохранения стоимости автомобиля (GAP)»",
+         "filename_download": "7239_rules_173-3.pdf",
+         "type": "application/pdf",
+         "filesize": "211122"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "34122fe9-58de-488b-8276-e5673c6001ba",
+         "title": "Правила № 110/3 Страхования специализированной техники (передвижного оборудования)",
+         "filename_download": "Правила № 110_3 Страхования специализированной техники (передвижного оборудования).pdf",
+         "type": "application/pdf",
+         "filesize": "1013851"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b70b9eaf-6c36-4be4-b2bf-afe9502e9c79",
+         "title": "Правила № 14/7 Страхования имущества предприятий (организаций и учреждений) всех организационно–правовых форм",
+         "filename_download": "Pravila-14-7_19032023.pdf",
+         "type": "application/pdf",
+         "filesize": "1365750"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d8f35db6-f671-41a2-8eb6-04f3a621a07f",
+         "title": "Правила № 195 Комбинированного страхования от несчастных случаев и болезней",
+         "filename_download": "20230420_7189_rules_195_(правила и прилож).pdf",
+         "type": "application/pdf",
+         "filesize": "1397909"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "508ada1e-a9a6-43c4-8721-1d3047810785",
+         "title": "Правила 156.2 + 172.3 Страхования транспортных средств от поломок",
+         "filename_download": "Правила СОП 156.2 + СНПР 172.3.pdf",
+         "type": "application/pdf",
+         "filesize": "332924"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "ef7aad01-89c5-4740-860a-94d00d5195be",
+         "title": "Правила № 163 Обязательного страхования (стандартные) гражданской ответственности перевозчика за причинение вреда жизни, здоровью, имуществу пассажиров",
+         "filename_download": "8455_rule_163_osgop.pdf",
+         "type": "application/pdf",
+         "filesize": "221678"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "f2437b7a-4724-41dd-9827-728cf839e458",
+         "title": "Правила № 167/1 комбинированного страхования от несчастных случаев, болезней и потери дохода и Правила № 199 Комбинированного страхования имущества и гражданской ответственности физических лиц",
+         "filename_download": "Правила 167_1 + Правила 199.pdf",
+         "type": "application/pdf",
+         "filesize": "5738953"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a5bbd93e-ae33-460c-b4b5-fda0a734ee6a",
+         "title": "Правила № 162/1 Страхования гражданской ответственности портов и портовых служб",
+         "filename_download": "Pravila-1621-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "151881"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bc1a1a39-9452-4677-baa7-dfa36d05bcc4",
+         "title": "Правила №165/4 страхования (стандартные) сельскохозяйственных животных, осуществляемого с государственной поддержкой",
+         "filename_download": "Pravila_165-4.pdf",
+         "type": "application/pdf",
+         "filesize": "474660"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "21e3ae85-7d62-49d2-a72b-9661bf8d1392",
+         "title": "Правила № 167/1 комбинированного страхования от несчастных случаев, болезней и потери дохода",
+         "filename_download": "Pravila_167-1_20200717.pdf",
+         "type": "application/pdf",
+         "filesize": "5223178"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4843446e-6f06-438e-8cbc-bfa681b13cb8",
+         "title": "Правила № 168 добровольного страхования от несчастных случаев",
+         "filename_download": "20230313_7227_Правила_168_с приложениями.pdf",
+         "type": "application/pdf",
+         "filesize": "975795"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0127f775-6e21-4242-881d-2889f76fe7af",
+         "title": "Правила № 168 добровольного страхования от несчастных случаев (по программе «Спортсмен»)",
+         "filename_download": "Pravila-168-sportsmen.pdf",
+         "type": "application/pdf",
+         "filesize": "179176"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "25e6a491-de67-4f19-83b4-70b310626737",
+         "title": "Правила № 170 добровольного страхования имущественных рисков физических лиц",
+         "filename_download": "Pravila-170_A4.pdf",
+         "type": "application/pdf",
+         "filesize": "248247"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "de9bc501-fd40-42a8-8e11-a50f8f4fec27",
+         "title": "Правила № 171.1 Комбинированного страхования автотранспортных средств",
+         "filename_download": "Pravila-171-1-online.pdf",
+         "type": "application/pdf",
+         "filesize": "4709791"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "65dcd1f2-2504-40f1-a574-db64efb03509",
+         "title": "Правила № 171.3 Комбинированного страхования автотранспортных средств",
+         "filename_download": "Pravila-171-3-online.pdf",
+         "type": "application/pdf",
+         "filesize": "334045"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d2ec5f29-0501-4712-a432-86150b6c02aa",
+         "title": "Правила № 171.4 Комбинированного страхования автотранспортных средств",
+         "filename_download": "Pravila-171-4-online.pdf",
+         "type": "application/pdf",
+         "filesize": "375518"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "83cedd3e-b064-4685-bb2d-1eae9b8b6109",
+         "title": "Правила № 172.2 страхования непредвиденных расходов владельцев транспортных средств",
+         "filename_download": "Pravila-172.2.pdf",
+         "type": "application/pdf",
+         "filesize": "188390"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "48e1f476-9dcd-4750-a6fa-f15affcaabd7",
+         "title": "Правила № 5 добровольного страхования граждан от несчастных случаев",
+         "filename_download": "20230419_7228_rules_5_с приложениями.pdf",
+         "type": "application/pdf",
+         "filesize": "568210"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "99c60100-2778-4d7f-b368-3cd2e93c57ef",
+         "title": "Правила № 11 Страхования воздушных судов",
+         "filename_download": "Правила_страхования_11.pdf",
+         "type": "application/pdf",
+         "filesize": "481766"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e9e4a7c5-28b9-4d88-ac7e-c4f05f12fa29",
+         "title": "Правила № 12/7 страхования каско водных судов",
+         "filename_download": "Правила 12.7.pdf",
+         "type": "application/pdf",
+         "filesize": "4509786"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "21e4205a-a40d-411a-b8fa-3eed437af389",
+         "title": "Правила № 13/3 Транспортного страхования грузов ",
+         "filename_download": "Pravila-133-A4_(05.11).pdf",
+         "type": "application/pdf",
+         "filesize": "181648"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d5610ff5-52c5-4f85-9204-e87ade8c9bb4",
+         "title": "Правила № 14/6 Страхования имущества предприятий (организаций и учреждений) всех организационно-правовых форм",
+         "filename_download": "Pravila-14-6-online.pdf",
+         "type": "application/pdf",
+         "filesize": "368046"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "86f0d190-dbaa-4958-ba5f-defd00d2ae9d",
+         "title": "Правила № 18/5 Страхования строительно-монтажных рисков",
+         "filename_download": "Pravila-185-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "3385390"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "ce754f5b-61c4-4aaa-92bb-e7b055354069",
+         "title": "Правила № 27/6 Страхования гражданской ответственности",
+         "filename_download": "Pravila-276-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "186669"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "7639c601-6ac0-41be-86f3-a1ea5129d295",
+         "title": "Правила № 33/4 Страхования гражданской ответственности перевозчиков",
+         "filename_download": "Pravila-334-25022021.pdf",
+         "type": "application/pdf",
+         "filesize": "135577"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0fa7a1f3-969a-4d8a-a7a9-4034d63d9d39",
+         "title": "Правила № 34/4 страхования гражданской ответственности при осуществлении профессиональной деятельности нотариусов",
+         "filename_download": "Pravila-34-4-online.pdf",
+         "type": "application/pdf",
+         "filesize": "213488"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bac678f7-9357-4572-8f4f-56fae5c2b904",
+         "title": "Правила № 43/2 Страхования (стандартные) гражданской ответственности эксплуатирующих организаций (операторов ядерных установок) за ядерный ущерб",
+         "filename_download": "Pravila-43-2-online.pdf",
+         "type": "application/pdf",
+         "filesize": "237869"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "822ef8a1-4b11-4268-a3b1-e01cb254ff8a",
+         "title": "Правила № 48/3 Страхования опасных грузов (класса 7: ядерных материалов, радиоактивных веществ и изделий на их основе) ",
+         "filename_download": "Pravila_48_3.pdf",
+         "type": "application/pdf",
+         "filesize": "197024"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "234f2187-51e6-4c96-9d18-8322ed8ce16d",
+         "title": "Правила № 50/3 Страхования гражданской ответственности экспедиторов",
+         "filename_download": "Pravila-50-3-online.pdf",
+         "type": "application/pdf",
+         "filesize": "231585"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2fff509a-d19a-4304-b877-4cc6b1f9c0c8",
+         "title": "Правила № 51 Добровольного страхования гражданской ответственности владельцев жилых помещений",
+         "filename_download": "Pravila-51-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "175709"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b1adafb5-b546-46e9-95a7-e368a86b5d8b",
+         "title": "Правила № 54/7 Страхования животных",
+         "filename_download": "Pravila_54-7.pdf",
+         "type": "application/pdf",
+         "filesize": "1040306"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2f9a9a38-6245-47f8-bd46-217a9584a67f",
+         "title": "Правила № 57/4 страхования урожая сельскохозяйственных культур",
+         "filename_download": "Pravila_57-4.pdf",
+         "type": "application/pdf",
+         "filesize": "881763"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "43712d42-f910-4851-804c-69db7f423145",
+         "title": "Правила № 60.13 страхования медицинских и иных непредвиденных расходов лиц‚ выезжающих с места постоянного проживания",
+         "filename_download": "Pravila-60_13.pdf",
+         "type": "application/pdf",
+         "filesize": "609111"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "7cc695c3-214b-4d44-911b-efa49fa6530b",
+         "title": "Правила № 61 Страхования жилых помещений в городе Москве",
+         "filename_download": "Pravila-61-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "133397"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "723036a2-5b97-4543-a172-936586789e1c",
+         "title": "Правила № 63/2 страхования ответственности финансовых институтов за причинение убытков",
+         "filename_download": "Pravila-632-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "271217"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1d67c154-0b50-4d5f-9a00-d68e53133dd4",
+         "title": "Правила № 73/2 Комбинированного страхования скважин и буровых работ",
+         "filename_download": "Pravila_73-2.pdf",
+         "type": "application/pdf",
+         "filesize": "1570449"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bc25cc76-467e-4c83-a8a1-eb5ab20469da",
+         "title": "Правила № 83 добровольного страхования граждан от несчастных случаев и болезней",
+         "filename_download": "Правила 83 в редакции от 29.10.2026 (+ тарифы).pdf",
+         "type": "application/pdf",
+         "filesize": "271274"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c7342035-f745-48e2-9287-ca4e05fbb26d",
+         "title": "Правила № 84/3 страхования гражданской (профессиональной) ответственности юристов",
+         "filename_download": "Pravila-84_3-A4_print.pdf",
+         "type": "application/pdf",
+         "filesize": "162442"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4883e0fc-2d91-4003-881e-de31474efd45",
+         "title": "Правила № 85/2 страхования многолетних насаждений",
+         "filename_download": "Pravila_85_2.pdf",
+         "type": "application/pdf",
+         "filesize": "962767"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e399e282-2346-4eca-8bfc-932fdea7a658",
+         "title": "Правила № 98/3 Страхования гражданской ответственности организатора зрелищных, спортивных и иных массовых мероприятий",
+         "filename_download": "Pravila-983-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "292855"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2767f573-c1b4-4ba3-962d-b39e4f3af918",
+         "title": "Правила № 99/5 Страхования имущества предприятий («Все риски»)",
+         "filename_download": "Pravila-99_5.pdf",
+         "type": "application/pdf",
+         "filesize": "1240089"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "48ac7b68-43fa-462d-b27f-dc1b8e093909",
+         "title": "Правила № 109 Добровольного страхования объектов общего имущества собственников помещений в многоквартирных домах в городе Москве",
+         "filename_download": "Pravila-109-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "1944876"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "5867f0da-13d1-48bc-a0c1-72e22af7d936",
+         "title": "Правила № 110/2 Страхования специализированной техники (передвижного оборудования)",
+         "filename_download": "Pravila-110-2-online.pdf",
+         "type": "application/pdf",
+         "filesize": "253013"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "eb5c4fb6-5720-41cd-bceb-499187e253a8",
+         "title": "Правила № 114/2 Страхования ответственности оценщика при осуществлении оценочной деятельности и страхования ответственности юридического лица, с которым оценщик заключил трудовой договор",
+         "filename_download": "Pravila-1142-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "307294"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "328e7704-12f0-4f97-ab6e-b54c765787fd",
+         "title": "Правила № 119 комплексного ипотечного страхования",
+         "filename_download": "Правила №119 в редакции от 29.10.2026 (+ тарифы).pdf",
+         "type": "application/pdf",
+         "filesize": "5975906"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "540c324b-20d7-41d4-b3ab-55dcff1c79e3",
+         "title": "Правила № 122 страхования средств железнодорожного транспорта",
+         "filename_download": "Pravila-122-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "158109"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c97a12d4-9ccb-4a31-9d29-89acd659935f",
+         "title": "Правила № 123 страхования права собственности",
+         "filename_download": "Pravila_123.pdf",
+         "type": "application/pdf",
+         "filesize": "467101"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "69e872e7-8b14-4d07-8862-a4e671271c80",
+         "title": "Правила № 124 Страхования контейнеров",
+         "filename_download": "Pravila-124-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "163591"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "49dd498f-e549-4e70-9ada-203c24c256a0",
+         "title": "Правила № 127 Страхования земель как объектов земельных отношений в Российской Федерации",
+         "filename_download": "Pravila_127.pdf",
+         "type": "application/pdf",
+         "filesize": "651829"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9cf45b80-21cd-4e9a-b27b-c5cad475f161",
+         "title": "Правила № 128/4 страхования (стандартные) урожая сельскохозяйственных культур, посадок многолетних насаждений, осуществляемого с государственной поддержкой",
+         "filename_download": "Pravila_128-4.pdf",
+         "type": "application/pdf",
+         "filesize": "4438481"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "53255d1f-9dcc-4453-9884-919802c111c9",
+         "title": "Правила № 130/1 Страхования гражданской ответственности при осуществлении строительной деятельности",
+         "filename_download": "Pravila-1301-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "156119"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bb9d9adb-fe6b-4ce4-a2b5-af501083aba0",
+         "title": "Правила № 132 Страхования гражданской ответственности при осуществлении проектирования и/или инженерных изысканий",
+         "filename_download": "Pravila-132-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "154807"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8cde4e06-c467-457b-9333-653989fd7658",
+         "title": "Правила № 133 страхования гражданской ответственности владельцев средств железнодорожного транспорта",
+         "filename_download": "Pravila-133-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "163709"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "36cdb890-6571-4019-980e-e3b4b74e0c60",
+         "title": "Правила № 134/4 Страхования гражданской ответственности, которая может наступить в случае причинения вреда вследствие недостатков работ, которые оказывают влияние на безопасность объектов капитального строительства",
+         "filename_download": "Pravila-1344-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "380561"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8bedb3b7-5ad0-4519-8afe-dc09c3a01a06",
+         "title": "Правила № 136/2 страхования аквакультур",
+         "filename_download": "Pravila_136_2.pdf",
+         "type": "application/pdf",
+         "filesize": "1043754"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "62f73dbf-f241-45b4-9bdf-6f9209c88b80",
+         "title": "Правила № 145/1 Страхования заемщиков кредитов от несчастных случаев, болезней и потери дохода",
+         "filename_download": "Pravila-1451-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "453761"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "f4c752ff-89f9-415a-bd73-62949d26135f",
+         "title": "Правила № 156.1 Страхования транспортных средств от поломок",
+         "filename_download": "Pravila-156-1.pdf",
+         "type": "application/pdf",
+         "filesize": "173478"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bcae9d82-6a63-497b-8373-8d45b8ea97b6",
+         "title": "Правил № 158 Страхования ответственности перед третьими лицами при транспортировании радиоактивных веществ, ядерных материалов, изделий на их основе и их отходов",
+         "filename_download": "Pravila-158-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "140888"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1515dc2d-c47c-4c11-ad7a-2e2d91492459",
+         "title": "Правила № 159/4 Страхования предпринимательских и финансовых рисков",
+         "filename_download": "Pravila-1594-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "140356"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "410ff4d4-1486-4993-a48b-8543b628af50",
+         "title": "Правила № 173.2 страхования по продукту «Гарантия сохранения стоимости автомобиля»",
+         "filename_download": "Pravila-173.2-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "172402"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a591a2ce-a29e-463e-a7aa-bc4714724880",
+         "title": "Правила № 178/3 страхования расходов по локализации и ликвидации последствий чрезвычайных ситуаций, аварий и ответственности от воздействия пожара",
+         "filename_download": "Pravila-1783-A4_no pril.pdf",
+         "type": "application/pdf",
+         "filesize": "198922"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "cf407bd7-2519-44b6-9b04-ba2e3318d406",
+         "title": "Правила № 180/2 Добровольного страхования гражданской ответственности перед третьими лицами",
+         "filename_download": "Pravila-183-2.pdf",
+         "type": "application/pdf",
+         "filesize": "279078"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "067c1830-5c1e-4463-b480-3b1290967016",
+         "title": "Правила № 183 Страхования банковских карт",
+         "filename_download": "Pravila-183-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "167693"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "59d4de30-9230-48a6-9e8a-8ee1f22b5bba",
+         "title": "Правила № 187 комбинированного страхования самоурегулируемой организации",
+         "filename_download": "Pravila-187.pdf",
+         "type": "application/pdf",
+         "filesize": "3412622"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6fd9d460-c73d-4e33-9721-9432fafc65b5",
+         "title": "Правила № 188 Страхования ценного имущества при хранении и перевозке (типовые, единые)",
+         "filename_download": "Pravila-188-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "441513"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6fb3471d-5537-42ac-931a-e79948bf9fa7",
+         "title": "Правила № 190 Страхования финансовых институтов от преступлений",
+         "filename_download": "Pravila_190.pdf",
+         "type": "application/pdf",
+         "filesize": "503972"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "ebb02ad3-6cab-4dff-bfd8-54aa4943fd5e",
+         "title": "Правила № 191 Страхования финансовых институтов от электронных и компьютерных преступлений",
+         "filename_download": "Pravila_191.pdf",
+         "type": "application/pdf",
+         "filesize": "503572"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "aac64bfc-1f63-44c4-9485-d8b5269dcbc9",
+         "title": "Комплексные правила страхования № 192",
+         "filename_download": "Pravila-192-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "245091"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8013ac74-6193-4d14-b091-e18862523fb4",
+         "title": "Правила № 194 Страхования таможенных рисков",
+         "filename_download": "Pravila-194-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "143849"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1e95ebe5-6764-421d-b307-83f4ee1bd2d3",
+         "title": "Правила № 196 Страхования транспортных операторов",
+         "filename_download": "Pravila-196-A4_v2.pdf",
+         "type": "application/pdf",
+         "filesize": "249598"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b4b8c8ea-a494-4814-bc48-760edf22463b",
+         "title": "Правила № 198 Страхования гражданской ответственности владельцев и эксплуатантов беспилотных воздушных судов",
+         "filename_download": "Pravila-198.pdf",
+         "type": "application/pdf",
+         "filesize": "201636"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e2408271-2908-4e73-8916-1b1521b2d705",
+         "title": "Правила № 202 Страхования спецтехники и передвижного оборудования от всех рисков",
+         "filename_download": "Pravila-202.pdf",
+         "type": "application/pdf",
+         "filesize": "4935575"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e733e2de-b3d8-4e32-a015-016124dab2b8",
+         "title": "Правила № 206 Страхования киберрисков",
+         "filename_download": "Pravila-206-online.pdf",
+         "type": "application/pdf",
+         "filesize": "382022"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a9e7fb99-f902-4322-8292-f7d60d6889b9",
+         "title": "Правила № 209 Страхования (стандартные) урожая сельскохозяйственных культур, посадок многолетних насаждений, осуществляемого с государственной поддержкой, на случай чрезвычайных ситуаций природного характера",
+         "filename_download": "Pravila_209.pdf",
+         "type": "application/pdf",
+         "filesize": "505960"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e3fd3f53-193f-468c-a9c4-7b1f60e641bf",
+         "title": "Правила № 214 Страхования коммерческих (торговых) кредитов",
+         "filename_download": "Pravila_214.pdf",
+         "type": "application/pdf",
+         "filesize": "197241"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9ba05777-d2d6-4d45-b4a7-2b9d4300aaa8",
+         "title": "Правила добровольного медицинского страхования трудовых мигрантов",
+         "filename_download": "Pravila-migrant.pdf",
+         "type": "application/pdf",
+         "filesize": "409991"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b5908d5e-c558-4a47-8093-fc2cede5a64f",
+         "title": "Правила обязательного страхования (стандартные) гражданской ответственности перевозчика за причинение вреда жизни, здоровью, имуществу пассажиров",
+         "filename_download": "Pravila-A4_(05.11).pdf",
+         "type": "application/pdf",
+         "filesize": "155113"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6050ed12-dc98-4d09-a2cb-31a4728bc7e5",
+         "title": "Правила страхования в рамках международной системы страхования гражданской ответственности владельцев транспортных средств «Зеленая карта»",
+         "filename_download": "Pravila_GreenCard-200331.pdf",
+         "type": "application/pdf",
+         "filesize": "85703"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "43d1a1fd-adee-40ca-bddd-14f132b6d2c5",
+         "title": "Правила ОСАГО",
+         "filename_download": "Pravila-OSAGO-01042022.pdf",
+         "type": "application/pdf",
+         "filesize": "1096903"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0b05e3f2-faa3-4ffd-80a0-54c9599062ca",
+         "title": "Правила № 152 Страхования служащих от несчастных случаев и болезней",
+         "filename_download": "Pravila-152-26012023.pdf",
+         "type": "application/pdf",
+         "filesize": "502736"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b10c0966-2061-4530-9a24-b72db6c5ee35",
+         "title": "Правила № 125.4 Добровольного страхования cредств наземного транспорта, гражданской ответственности владельцев транспортных средств и водителя и пассажиров от несчастного случая",
+         "filename_download": "Правила № 125.4 добровольного страхования средств наземного транспорта, гражданской ответственности владельцев транспортных средств и водителя и пассажиров от несчастного случая.pdf",
+         "type": "application/pdf",
+         "filesize": "463990"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6cf2dc48-1b4b-4b87-9570-c558b63d6d96",
+         "title": "Правила добровольного медицинского страхования трудовых мигрантов",
+         "filename_download": "Pravila-migrant-28122021.pdf",
+         "type": "application/pdf",
+         "filesize": "409991"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2c742254-fd0a-4901-a08d-40e9294310ca",
+         "title": "Правила № 159/5 Страхования предпринимательских и финансовых рисков",
+         "filename_download": "Pravila-159-5-31032023.pdf",
+         "type": "application/pdf",
+         "filesize": "1925133"
+        }
+       }
+      ]
+     },
+     {
+      "url": "tarifi",
+      "translations": [
+       {
+        "title": "Страховые тарифы",
+        "description": null,
+        "language": {
+         "code": "ru-RU"
+        }
+       }
+      ],
+      "tabs": [],
+      "attachments": [
+       {
+        "directus_files_id": {
+         "id": "e1788b53-4b57-497d-9dbf-1af34e7e1bf6",
+         "title": "Размер базовой тарифной ставки к Правилам №216",
+         "filename_download": "Размер базовой тарифной ставки к Правилам №216.pdf",
+         "type": "application/pdf",
+         "filesize": "488372"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "960a3a1d-1cf0-47c7-9eac-338426c70e39",
+         "title": "Тарифные ставки к Правилам №197",
+         "filename_download": "Тарифныке ставки к Правилам №197.pdf",
+         "type": "application/pdf",
+         "filesize": "581618"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "bfd596e9-eaae-43ac-9adc-5389394b46bc",
+         "title": "Размер базовых тарифных ставок",
+         "filename_download": "bfd596e9-eaae-43ac-9adc-5389394b46bc.pdf",
+         "type": "application/pdf",
+         "filesize": "311018"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "5eca5978-158b-4092-94c8-eae1a9636cc6",
+         "title": "Тарифные ставки по добровольному страхованию от несчастных случаев и болезней",
+         "filename_download": "Tarif_Pravil_5.pdf",
+         "type": "application/pdf",
+         "filesize": "392585"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0b01639b-d6df-49ed-8e53-76403d98054f",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий (организаций и учреждений) всех организационно правовых форм",
+         "filename_download": "Tarif_Pravila_14_5.pdf",
+         "type": "application/pdf",
+         "filesize": "178179"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d02db450-0b4d-496f-ba07-f7f64efb936a",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий (организаций и учреждений) всех организационно правовых форм",
+         "filename_download": "Tarif_Pravila-14_6.pdf",
+         "type": "application/pdf",
+         "filesize": "311018"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "65cdd4ff-6b54-407c-8c07-87f56b46ae95",
+         "title": "Размер базовой тарифной ставки по добровольному страхованию гражданской ответственности владельцев жилых помещений",
+         "filename_download": "Tarif_Pravila_51.pdf",
+         "type": "application/pdf",
+         "filesize": "709570"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d072f368-fb0d-4b95-866d-47d73ab52f15",
+         "title": "Размеры базовых тарифных ставок по страхованию медицинских и иных непредвиденных расходов лиц, выезжающих с места постоянного проживания",
+         "filename_download": "Tarif_Pravila_60-12.pdf",
+         "type": "application/pdf",
+         "filesize": "141381"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4b6132da-1c8e-41bf-bc1f-728e52d81969",
+         "title": "Размеры базовых тарифных ставок по страхованию медицинских и иных непредвиденных расходов лиц, выезжающих с места постоянного проживания",
+         "filename_download": "Tarif_Pravila_60-13.pdf",
+         "type": "application/pdf",
+         "filesize": "217427"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d60a6968-4bc2-4e71-94dc-4ecfeaff2c99",
+         "title": "Размеры базовых тарифных ставок добровольного страхования пассажиров от несчастных случаев",
+         "filename_download": "Tarif_pravila_68.pdf",
+         "type": "application/pdf",
+         "filesize": "303341"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9ff4e0b7-de00-4dcd-be1c-829a64aecf11",
+         "title": "Тарифные ставки по страхованию от тяжелых болезней",
+         "filename_download": "Tarif_Pravila_69.pdf",
+         "type": "application/pdf",
+         "filesize": "1062169"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6e5071bc-fb46-4dd6-b8bf-2ab92be236d5",
+         "title": "Тарифные ставки по добровольному страхованию граждан от несчастных случаев и болезней",
+         "filename_download": "Tarif_Pravila_83.pdf",
+         "type": "application/pdf",
+         "filesize": "998433"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "f9a3dd07-8940-40a6-8335-b5bab97563d9",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий («Все риски»)",
+         "filename_download": "Tarif_Pravila_99_4.pdf",
+         "type": "application/pdf",
+         "filesize": "224713"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "16b0a7be-3a0b-4d06-80be-0cbddbc0c865",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий («Все риски»)",
+         "filename_download": "Tarif_Pravila-99_5.pdf",
+         "type": "application/pdf",
+         "filesize": "332926"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2b7f560e-3d5f-487a-84c4-c62b696d400d",
+         "title": "Тарифные ставки по добровольному страхованию имущества граждан",
+         "filename_download": "Pravila-100-05092022-tarif.pdf",
+         "type": "application/pdf",
+         "filesize": "63532"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9a58d23e-1d8f-4987-97ab-3ec80c0d84cd",
+         "title": "Размер базовых тарифных ставок",
+         "filename_download": "Tarif_Pravila_110_2.pdf",
+         "type": "application/pdf",
+         "filesize": "196861"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8c37d736-4289-45db-ae65-539053e386a0",
+         "title": "Тарифные ставки по страхованию физических лиц от несчастных случаев и болезней",
+         "filename_download": "Tarif_Pravila_113.pdf",
+         "type": "application/pdf",
+         "filesize": "514916"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d19c10a0-d325-4da4-b3b8-c3fcc3c6e0e2",
+         "title": "Тарифные ставки по комплексному ипотечному страхованию",
+         "filename_download": "Tarif_22-12_Pravila_119.pdf",
+         "type": "application/pdf",
+         "filesize": "531655"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "381e4879-8cdb-434d-82b4-475539ea0016",
+         "title": "Размеры базовых тарифных ставок по добровольному страхованию средств наземного транспорта, гражданской ответственности владельцев транспортных средств и водителя и пассажиров от несчастного случая",
+         "filename_download": "Tarif_Pravila_125.pdf",
+         "type": "application/pdf",
+         "filesize": "298690"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c8b75316-1900-4198-924c-1c64bd26a3e4",
+         "title": "Размер базовых тарифных ставок",
+         "filename_download": "Tarif_Pravila_127.pdf",
+         "type": "application/pdf",
+         "filesize": "130887"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4e20b474-a245-444e-9cae-8a6875d8c138",
+         "title": "Размер базовой тарифной ставки по страхованию гражданской ответственности при осуществлении строительной деятельности",
+         "filename_download": "Tarif_130_1.pdf",
+         "type": "application/pdf",
+         "filesize": "540619"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8eb3800d-7904-4f7c-932c-aeaa774ddbd1",
+         "title": "Размер базовой тарифной ставки по страхованию гражданской ответственности при осуществлении проектирования и/или инженерных изысканий",
+         "filename_download": "Tarif_132.pdf",
+         "type": "application/pdf",
+         "filesize": "493147"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "fd54066d-d054-4343-89e1-5f5b574458ae",
+         "title": "Размер базовой тарифной ставки по страхованию гражданской ответственности, которая может наступить в случае причинения вреда вследствие недостатков работ, которые оказывают влияние на безопасность объектов капитального строительства",
+         "filename_download": "Tarif_134_4.pdf",
+         "type": "application/pdf",
+         "filesize": "520534"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2e19467d-e06b-412d-a07a-2173cf55bac3",
+         "title": "Тарифные ставки по страхованию заемщиков кредитов от несчастных случаев, болезней и потери дохода",
+         "filename_download": "Tarif_pravila_145.pdf",
+         "type": "application/pdf",
+         "filesize": "777180"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "d8b1da26-3e36-42b4-a99e-e61cefafb33e",
+         "title": "Тарифные ставки по комбинированному страхованию от несчастных случаев, болезней и потери дохода",
+         "filename_download": "Tarif_Pravila_167-1.pdf",
+         "type": "application/pdf",
+         "filesize": "812015"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "80fb38de-e481-4ba2-aef3-c6697d378ccd",
+         "title": "Тарифные ставки по добровольному страхованию от несчастных случаев и болезней",
+         "filename_download": "Tarif_Pravila_168.pdf",
+         "type": "application/pdf",
+         "filesize": "887413"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b1c1af5c-a31c-4aba-9777-893420e14c08",
+         "title": "Таблица № 2 размеров страховых выплат, производимых в связи со страховыми случаями",
+         "filename_download": "Tarif-168-sportsmen.pdf",
+         "type": "application/pdf",
+         "filesize": "431300"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "832a59e1-a41f-487a-bb08-e1d0609ff076",
+         "title": "Размер базовой тарифной ставки по добровольному страхованию имущественных рисков физических лиц",
+         "filename_download": "Tarif_Pravila_170.pdf",
+         "type": "application/pdf",
+         "filesize": "1383386"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1e4b9715-7523-479e-a36f-8f1bab6ef90a",
+         "title": "Размеры базовых тарифных ставок по добровольному страхованию транспортных средств, гражданской ответственности владельцев транспортных средств и водителя и пассажиров от несчастного случая",
+         "filename_download": "Tarif_Pravila_171.pdf",
+         "type": "application/pdf",
+         "filesize": "202894"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b30899db-4f79-4e74-b1d0-15367aab6522",
+         "title": "Размеры базовых тарифных ставок по Правилам страхования непредвиденных расходов владельцев транспортных средств",
+         "filename_download": "Tarif_Pravila_172-1.pdf",
+         "type": "application/pdf",
+         "filesize": "127815"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c380762d-68e6-4af8-a93a-7bc8bfbcd893",
+         "title": "Размеры базовых тарифных ставок по Правилам страхования по продукту «Гарантия сохранения стоимости автомобиля»",
+         "filename_download": "Tarif_Pravila_173-1.pdf",
+         "type": "application/pdf",
+         "filesize": "133677"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b3f6253f-e054-4a7e-b654-2ba080abad29",
+         "title": "Расчет страховых тарифов по страхованию строительно-монтажных рисков",
+         "filename_download": "Tarif_18_5.pdf",
+         "type": "application/pdf",
+         "filesize": "1123358"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c9976ad7-0bef-46ba-873a-6edec3963561",
+         "title": "Страховые тарифы к правилам страхования ценного имущества при хранении и перевозке",
+         "filename_download": "Tarif_188.pdf",
+         "type": "application/pdf",
+         "filesize": "3337632"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2c503270-228f-49a5-9519-c34a046a4730",
+         "title": "Страховые тарифы к Правилам страхования финансовых институтов от преступлений",
+         "filename_download": "Tarif_Pravila_190.pdf",
+         "type": "application/pdf",
+         "filesize": "180790"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "fcc8414e-ceb1-4d53-9e37-cb09ad0e6464",
+         "title": "Страховые тарифы к Правилам страхования финансовых институтов от электронных и компьютерных преступлений",
+         "filename_download": "Tarif_Pravila_191.pdf",
+         "type": "application/pdf",
+         "filesize": "265444"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0eb8aa2e-113d-4c9c-b49b-5d5f6314b006",
+         "title": "Размер базовой тарифной ставки",
+         "filename_download": "Tarif_Pravila_192.pdf",
+         "type": "application/pdf",
+         "filesize": "216891"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "3bc4b062-b4cc-431c-b85a-c174c7e36b8e",
+         "title": "Размер страховых тарифов по правилам комбинированного страхования банковских карт и электронных средств платежа",
+         "filename_download": "Pravila-212-tarif.pdf",
+         "type": "application/pdf",
+         "filesize": "1625218"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "5a4b5e58-cc75-4a39-a56d-e137c0851d44",
+         "title": "Базовые страховые тарифы и поправочные коэффициенты по страхованию (стандартному) урожая сельскохозяйственных культур, посадок многолетних насаждений, осуществляемого с государственной поддержкой, на случай чрезвычайных ситуаций природного характера",
+         "filename_download": "Pravila_209-tarif.pdf",
+         "type": "application/pdf",
+         "filesize": "122094"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "e44f4681-7e4b-48ff-9a4f-d704595c60b5",
+         "title": "Факторы, применяемые при установлении базовых ставок страховых тарифов ОСАГО",
+         "filename_download": "osago_baserate_factors.pdf",
+         "type": "application/pdf",
+         "filesize": "347117"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1f00062e-1510-4eb2-8cb8-f13eee68b98f",
+         "title": "Размер базовой тарифной ставки комбинированного страхования авиапассажиров",
+         "filename_download": "Tarif_Pravila_201.pdf",
+         "type": "application/pdf",
+         "filesize": "239631"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "b29f8fed-ad22-4d99-b283-089f3d286eb5",
+         "title": "Размер базовой тарифной ставки страхования имущества предприятий (организаций и учреждений) всех организационно-правовых форм",
+         "filename_download": "Tarif-Pravila-14-7_19032023.pdf",
+         "type": "application/pdf",
+         "filesize": "107143"
+        }
+       }
+      ]
+     },
+     {
+      "url": "archive",
+      "translations": [
+       {
+        "title": "Ранее действовавшие правила страхования",
+        "description": null,
+        "language": {
+         "code": "ru-RU"
+        }
+       }
+      ],
+      "tabs": [],
+      "attachments": [
+       {
+        "directus_files_id": {
+         "id": "2fe08699-b8c6-46c0-874b-f75768449ab3",
+         "title": "Типовая оферта по программе «Защита плюс»",
+         "filename_download": "PPI_Oferta_MKB.pdf",
+         "type": "application/pdf",
+         "filesize": "498119"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "0572c9ae-9844-422f-ba83-6ef13fdc492a",
+         "title": "Правила № 197 Комплексного ипотечного страхования",
+         "filename_download": "Pravila_197.pdf",
+         "type": "application/pdf",
+         "filesize": "2108726"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c79aaba6-6953-4b3a-ba3b-8c59a3930c7d",
+         "title": "Правила № 161/3 добровольного медицинского страхования",
+         "filename_download": "Pravila_1613_111219.pdf",
+         "type": "application/pdf",
+         "filesize": "173765"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "913f6210-946d-4b6d-8cb7-5990f0e03a73",
+         "title": "Правила № 100 добровольного страхования имущества граждан",
+         "filename_download": "Pravila-100-A4_2019.pdf",
+         "type": "application/pdf",
+         "filesize": "244854"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "4f9cded6-dd18-439e-bd9a-2a15bc129ab5",
+         "title": "Правила № 68 добровольного страхования пассажиров от несчастных случаев",
+         "filename_download": "Pravila-68.pdf",
+         "type": "application/pdf",
+         "filesize": "3676113"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "184779f5-0375-4fc3-a6c8-de933d0115c5",
+         "title": "Правила № 199 комбинированного страхования имущества и гражданской ответственности физических лиц",
+         "filename_download": "Pravila-199-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "305118"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "709c6a37-ba2c-47d7-be6c-75565506c2d1",
+         "title": "Правила № 197 Комплексного ипотечного страхования",
+         "filename_download": "709c6a37-ba2c-47d7-be6c-75565506c2d1.pdf",
+         "type": "application/pdf",
+         "filesize": "4403718"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "84b32d4e-f494-4799-98ae-b5fbe4928768",
+         "title": "Правила страхования каско водных судов №12/5",
+         "filename_download": "Правила 12.5.pdf",
+         "type": "application/pdf",
+         "filesize": "4315303"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "5d81b1f4-a11a-44ff-8168-11988e52d63d",
+         "title": "Правила страхования каско водных судов №12/6",
+         "filename_download": "Правила 12.6.pdf",
+         "type": "application/pdf",
+         "filesize": "4807797"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1f4f54c1-5d8f-48b4-969d-abd1879e5c08",
+         "title": "Правила страхования гражданской ответственности судовладельцев №67/2",
+         "filename_download": "Правила 67.2.pdf",
+         "type": "application/pdf",
+         "filesize": "4325272"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "a9a8a2c9-300a-4987-ae7a-89ab01894281",
+         "title": "Правила № 5 добровольного страхования граждан от несчастных случаев",
+         "filename_download": "Pravila-5-online.pdf",
+         "type": "application/pdf",
+         "filesize": "1815940"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "59414123-4a1a-410a-a14d-076c29192455",
+         "title": "Правила № 14/5 Страхования имущества предприятий (организаций и учреждений) всех организационно-правовых форм",
+         "filename_download": "Pravila_14_5.pdf",
+         "type": "application/pdf",
+         "filesize": "1429349"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "13b74f21-1d4b-45b2-a9e9-d5d0cd1f3bd0",
+         "title": "Привала № 33/3 Страхования гражданской ответственности перевозчиков",
+         "filename_download": "Pravila-333-A4_(05.11).pdf",
+         "type": "application/pdf",
+         "filesize": "151918"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "3960bb0d-5ad4-4010-8ee0-dec1e831d7f0",
+         "title": "Правила № 48/2 Страхования опасных грузов (класса 7: ядерных материалов, радиоактивных веществ и изделий на их основе)",
+         "filename_download": "Pravila-482-A4_(05.11).pdf",
+         "type": "application/pdf",
+         "filesize": "148447"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "f4085ddc-486e-4313-98ba-449f68f05554",
+         "title": "Правила № 50/2 Страхования гражданской ответственности экспедиторов",
+         "filename_download": "Pravila-502-A4_(05.11).pdf",
+         "type": "application/pdf",
+         "filesize": "136665"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1d4dd5a2-08a2-41ac-b8b3-25db861453aa",
+         "title": "Правила № 83 добровольного страхования граждан от несчастных случаев и болезней",
+         "filename_download": "Pravila-83-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "856536"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "52df2fa0-f9c8-4012-9b21-c4bc158e25a6",
+         "title": "Правила № 99/4 Страхования имущества предприятий («Все риски»)",
+         "filename_download": "Pravila_99_4.pdf",
+         "type": "application/pdf",
+         "filesize": "1023929"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "23e5bc18-701e-4cab-9cf7-18b644287c3f",
+         "title": "Правила № 159/3 Страхования предпринимательских и финансовых рисков",
+         "filename_download": "Pravila-1593-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "133398"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "2132da79-c52c-4c20-ad38-925c287761c5",
+         "title": "Правила № 119 комплексного ипотечного страхования",
+         "filename_download": "Pravila-119-A4_(30.10).pdf",
+         "type": "application/pdf",
+         "filesize": "258964"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "dd04d9b7-2d0f-47dc-9e19-68bfdec43aae",
+         "title": "Правила № 113 страхования физических лиц от несчастных случаев и болезней",
+         "filename_download": "Pravila-113-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "466738"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "03719623-56fc-4796-a599-8df14b95160d",
+         "title": "Правила № 161/3 добровольного медицинского страхования",
+         "filename_download": "Pravila-161_3.pdf",
+         "type": "application/pdf",
+         "filesize": "1659796"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c43c9a07-7dbb-4cae-9f0f-30845bf2f20f",
+         "title": "Правила № 167/1 комбинированного страхования от несчастных случаев, болезней и потери дохода",
+         "filename_download": "Pravila-1671-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "572506"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "1a9ff3e1-0ae7-4137-aa2b-9b644cfd71a6",
+         "title": "Правила № 168 добровольного страхования от несчастных случаев",
+         "filename_download": "Pravila-168-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "729155"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "56ed7ac6-f5a3-4471-9205-d87c31b68970",
+         "title": "Правила № 171.1 Комбинированного страхования автотранспортных средств от 27.10.2016",
+         "filename_download": "Правила № 171.1 ",
+         "type": "application/pdf",
+         "filesize": "251923"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8cd44390-5288-4761-8f98-5b8a5eb223aa",
+         "title": "Правила № 172.1 страхования непредвиденных расходов владельцев транспортных средств",
+         "filename_download": "Pravila-172.1-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "157062"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "45ed06df-707c-4a1e-aacc-c5b1f4fc0c4e",
+         "title": "Правила № 168 добровольного страхования от несчастных случаев",
+         "filename_download": "Pravila-168-20200810.pdf",
+         "type": "application/pdf",
+         "filesize": "935072"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "8c3eb2cd-273a-45e4-8e42-6657289b82be",
+         "title": "Правила № 173 страхования по продукту «Гарантия сохранения стоимости автомобиля»",
+         "filename_download": "Pravila-173.pdf",
+         "type": "application/pdf",
+         "filesize": "233600"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "c1651ca5-a805-4a01-a37f-9ac6a8367518",
+         "title": "Правила № 173.1 страхования по продукту «Гарантия сохранения стоимости автомобиля»",
+         "filename_download": "Pravila-173.1-A5.pdf",
+         "type": "application/pdf",
+         "filesize": "152891"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "40d934d1-8084-4796-87a2-29263042f2d2",
+         "title": "Правила № 180/1 Страхования гражданской ответственности перед третьими лицами",
+         "filename_download": "Pravila-1801-A4.pdf",
+         "type": "application/pdf",
+         "filesize": "167689"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "fab78850-e384-4aa8-8335-e61551c290d2",
+         "title": "Правила № 195 Комбинированного страхования от несчастных случаев и болезней",
+         "filename_download": "Parvila_195_20200703.pdf",
+         "type": "application/pdf",
+         "filesize": "14543397"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "158941b5-6b22-4859-af3f-fcd37604c445",
+         "title": "Правила № 197 Ипотечного страхования",
+         "filename_download": "Pravila-197-A4_2018.pdf",
+         "type": "application/pdf",
+         "filesize": "243952"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "6fe3670c-9399-48b6-b30a-c3c767be3cc8",
+         "title": "Правила страхования в рамках международной системы страхования гражданской ответственности владельцев транспортных средств «Зеленая карта»",
+         "filename_download": "Pravila_GreenCard.pdf",
+         "type": "application/pdf",
+         "filesize": "88058"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "cefcec6c-2c6a-46e8-a1ef-d26d61dc2f33",
+         "title": "Правила № 168 добровольного страхования от несчастных случаев",
+         "filename_download": "Pravila-168-01022023.pdf",
+         "type": "application/pdf",
+         "filesize": "975795"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "9f5c7fbf-8243-4445-9acd-868b9cc44356",
+         "title": "Правила № 159/2 Страхования предпринимательских и финансовых рисков",
+         "filename_download": "Pravila_159-2_11072017.pdf",
+         "type": "application/pdf",
+         "filesize": "3121696"
+        }
+       },
+       {
+        "directus_files_id": {
+         "id": "cfce6ded-b858-476d-8a9e-357fc8925fff",
+         "title": "Правила добровольного медицинского страхования трудовых мигрантов",
+         "filename_download": "Правила добровольного медицинского страхования трудовых мигрантов.pdf",
+         "type": "application/pdf",
+         "filesize": "409991"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

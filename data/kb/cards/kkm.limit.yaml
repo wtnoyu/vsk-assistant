@@ -1,0 +1,21 @@
+intent: kkm.limit
+applies:
+  product: kkm
+blocks:
+- ref: page/kasko-kompakt-minimum/overview#summy-i-sroki
+  quote: 'Страховые выплаты
+
+    Страхование авто
+
+    - до 1 000 000 ₽ по каждому случаю'
+- ref: page/kasko-kompakt-minimum/faq#esli-vse-oformleno-verno-ya-poluchu-dengi-v-kakom-
+  quote: В случае полной гибели авто максимальная сумма выплаты – 1 000 000 ₽.
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko-kompakt-minimum/overview: 7001ae35
+    page/kasko-kompakt-minimum/faq: de1ec7a5
+checked:
+  page/kasko-kompakt-minimum/overview#summy-i-sroki: file
+  page/kasko-kompakt-minimum/faq#esli-vse-oformleno-verno-ya-poluchu-dengi-v-kakom-: file

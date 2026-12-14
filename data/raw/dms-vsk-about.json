@@ -1,0 +1,309 @@
+{
+ "source": {
+  "id": "dms-vsk-about",
+  "name": "ДМС: о ВСК",
+  "path": "/dms/vsk-about",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 59,
+  "template": "generic",
+  "collection": "DmsVskAbout",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/vsk-about",
+ "fetched_at": "2026-12-11",
+ "content_sha": "398515798378",
+ "payload": {
+  "translations": [
+   {
+    "firstSectionTitle": "<h2>Заинтересованы в выздоровлении<br />поддержании здоровья<br />каждого застрахованного!</h2>",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "cards": [
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Обширная сеть<br />партнерских клиник<br />и лабораторий</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Собственный<br />медицинский сервис</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Собственная служба<br />врачей</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Покрытие в любом<br />регионе и точке<br />присутствия клиента</h3>",
+       "content": null,
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 4,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>24/7</h3>",
+       "content": "<p>сопровождаем клиентов по ДМС</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>9 000+</h3>",
+       "content": "<p>лечебных учреждений-партнеров</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 6,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>200+</h3>",
+       "content": "<p>врачей на медицинском пульте и в чате<br />медицинского советника</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "1f92ac75-6b83-4dd6-845a-3c3b4f638f9b"
+     }
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 7,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Компании всех<br />отраслей экономики</h3>",
+       "content": "<p>Наши клиенты &mdash; компании всех<br />отраслей экономики, национальные<br />корпорации и ведущие международные<br />финансовые институты</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 8,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>3 000+</h3>",
+       "content": "<p>компаний-клиентов по ДМС</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 9,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>755 000+</h3>",
+       "content": "<p>застрахованных</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   }
+  ],
+  "pluses": [
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<div><strong>30+ лет&nbsp;<br></strong>на рынке страхования</div>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>500+ офисов&nbsp;<br /></strong>от Камчатки&nbsp;<br />до Калининграда</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>7 200+ </strong><strong>сотрудников&nbsp;<br></strong>профессионалов</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>ruAA</strong> национальный&nbsp;<br />рейтинг финансовой&nbsp;<br />надежности</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "ВСК — ваш надежный и высокотехнологичный партнер",
+     "description": "<p>Страховой Дом ВСК &mdash; компания федерального<br>масштаба более чем с 30-летним опытом работы на рынке страхования и филиалами в каждом субъекте РФ</p>",
+     "sideText": null,
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "059850b3-4c65-46cf-8840-3b5d5bdc2cfb"
+   }
+  }
+ }
+}

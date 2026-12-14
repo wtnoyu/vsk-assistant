@@ -1,0 +1,767 @@
+{
+ "source": {
+  "id": "dms",
+  "name": "ДМС для компаний",
+  "path": "/dms",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 51,
+  "template": "generic",
+  "collection": "DmsMainPage",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms",
+ "fetched_at": "2026-12-11",
+ "content_sha": "d0dae6905e6e",
+ "payload": {
+  "getOfferLink": "/getOffer",
+  "dmsDefinitionCardLink": "/dms/about",
+  "programsAndCostDetailedButtonLink": "/dms/programs",
+  "vskAboutButtonLink": "/dms/vsk-about",
+  "translations": [
+   {
+    "mainCardTitle": "Корпоративный ДМС",
+    "mainCardContent": "<p>Оптимальные и технологичные программы<br />ДМС ВСК поддерживают здоровье<br />сотрудников, <strong>чтобы ваш бизнес работал<br />без перерыва</strong></p>",
+    "getOfferButton": "Получить предложение",
+    "aboutButton": "О ДМС",
+    "sideText": "К — Корпоративный ДМС",
+    "dmsDefinitionCardTitle": "<p>Добровольное<br />медицинское страхование <br />(ДМС)</p>",
+    "dmsDefinitionCardDescription": "<p>&mdash; &nbsp;значимая часть социального пакета и важный<br />элемент заботы о здоровье коллектива. &nbsp;Договор<br />ДМС решает задачу организации и оказания<br />качественной медицинской помощи<br />работодателю и сотрудникам.&nbsp;</p>",
+    "dmsDefinitionCardLinkText": "Подробно о ДМС",
+    "advantagesTitle": "Преимущества ДМС от ВСК",
+    "programsAndCostTitle": "Программы и стоимость",
+    "programsAndCostContent": "<p><strong>Программы</strong> состоят из оптимально<br />подобранных диагностик и методов<br />лечения, консультаций с врачами-<br />специалистами и списка лечебных<br />учреждений.&nbsp;</p>\n<p>&nbsp;</p>\n<p><strong>Стоимость </strong>программ ДМС зависит от<br />объема медицинских услуг и списка<br />лечебных учреждений.&nbsp;</p>",
+    "programsAndCostDetailedButtonText": "Подробнее",
+    "programsTitle": "Профилактические и лечебные программы",
+    "programsDescription": "Можно оформить как часть комплексной программы ДМС, так и без полиса страхования",
+    "programsTabHealth": "Забота о здоровье",
+    "programsTabAbroad": "Медицина за рубежом",
+    "vskAboutTitle": "ВСК — ваш надежный и высокотехнологичный партнер",
+    "vskAboutDescription": "Заинтересованы в выздоровлении и поддержании здоровья каждого застрахованного!",
+    "vskAboutButtonText": "Подробнее о ВСК",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "advantagesCards": [
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 0,
+     "cardButtonLink": "/dms/advantages/digital-solutions",
+     "videoLink": "https://www.rutube.ru/video/a05a169e0c5527bd2c34f4cfd547bc26",
+     "translations": [
+      {
+       "cardTitle": "<h3>Цифровые решения</h3>",
+       "cardContent": "<div><strong>&mdash; наша технологическая основа,</strong> то, что позволяет предоставлять мгновенный эффективный бесперебойный сервис нашим клиентам</div>",
+       "cardButtonText": "Подробнее",
+       "videoTitle": "О сервисах",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "64a7e8cf-533a-4de6-9dc4-0ff8a1ff69fd"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 2,
+     "cardButtonLink": "/dms/advantages/digital-clinic",
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Цифровая клиника</h3>",
+       "cardContent": "<p><strong>&mdash; &nbsp;комфортный путь к выздоровлению,<br />сервис онлайн-консультаций и полного<br />медицинского сопровождения.</strong></p>\n<p>Чат с Медицинским советником 24/7,<br />удобное мобильное приложение<br />с Телемедициной, сопровождение<br />практикующим врачом, выстраивание<br />полного пути к выздоровлению.</p>",
+       "cardButtonText": "Подробнее",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "69f8fa24-0162-41e7-9490-e41e6d3ce32f"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 1,
+     "cardButtonLink": "/dms/advantages/customer-service",
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Клиентский сервис</h3>",
+       "cardContent": "<p><strong>&mdash; организация медицинской помощи<br />любой сложности, разбор<br />нестандартных и спорных ситуаций,<br />высочайшая медицинская экспертиза.</strong></p>\n<p>Медицинский пульт, контроль качества<br />360, Искусственный интеллект в работе<br />с медицинской информацией, врачи-<br />кураторы и VIP-врачи.</p>",
+       "cardButtonText": "Подробнее",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "ee5baace-429a-4ac0-be70-f53af379a097"
+     }
+    }
+   },
+   {
+    "DmsAdvantagesCards_id": {
+     "order": 3,
+     "cardButtonLink": "/dms/advantages/vsk-med",
+     "videoLink": null,
+     "translations": [
+      {
+       "cardTitle": "<h3>Клиника &laquo;Мед-Партнер&raquo;</h3>",
+       "cardContent": "<p><strong>&mdash; медицинские услуги на рабочем<br />месте.</strong></p>\n<p>Медкабинеты и врач офиса, помощь на<br />дому, психологическая поддержка и Дни<br />здоровья, медосмотры сотрудников,<br />предрейсовые осмотры водителей.</p>",
+       "cardButtonText": "Подробнее",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "cardImage": {
+      "id": "bb105fae-372c-4b78-bd9c-5a72e1018524"
+     }
+    }
+   }
+  ],
+  "programs": [
+   {
+    "order": 0,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Well-being</h3>",
+      "cardContent": "<p>&mdash; основа здоровья и благополучия<br />сотрудников + консультации по ЗОЖ</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     },
+     {
+      "cardTitle": "<h3>Well-being</h3>",
+      "cardContent": "<p>&mdash; основа здоровья и благополучия<br />сотрудников + консультации по ЗОЖ</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2>Well-being</h2>\n<h3><strong>Well-being или &ldquo;благополучие человека&rdquo; &mdash; </strong>основа эффективности личности, залог ее продуктивности и энергичности</h3>\n<p>Динамично изменяющиеся обстоятельства в мире и в повседневной жизни заставляют все чаще испытывать стресс и повышают уровень тревожности. Люди сталкиваются с одними и теми же проблемами: нарушен баланс работы и личной жизни, трудно позаботиться о своем ментальном здоровье, нет чувства защищенности и уверенности в безопасности. Программы поддержки Well-being способны решить эти проблемы и сформировать к ним устойчивый &ldquo;иммунитет&rdquo;.</p>\n<p><strong>Новый подход к Well-being с ВСК это:</strong></p>\n<ul>\n<li>регулярные вебинары с практическими заданиями и сопровождением экспертов</li>\n<li>тематические задания, челленджи</li>\n<li>длительные программы с практическими заданиями, позволяющие сформировать устойчивые привычки</li>\n<li>модерация на протяжении всей программы &mdash; вовлечение и удержание заинтересованности сотрудников</li>\n<li>прямое общение с тренером и коучем</li>\n<li>привлечение и коучинг амбассадоров среди сотрудников</li>\n<li>вознаграждение участников за активность</li>\n<li>соревновательный дух и Well-being атмосфера внутри коллектива</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "2509e5e5-c23c-4973-b896-1020e7fd7edd"
+    }
+   },
+   {
+    "order": 2,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>CHECK-UP на море</h3>",
+      "cardContent": "<p>&mdash; индивидуальная программа проверки<br />здоровья</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2><strong>CHECK-UP на море</strong></h2>\n<p><strong>Услуги программы:</strong></p>\n<ul>\n<li>определение уровня энергетического обмена в клетках</li>\n<li>выявление нарушений белкового и углеводного обмена</li>\n<li>оценка гормонального фона</li>\n<li>диагностика состояния внутренних органов</li>\n<li>проверка онкомаркеров</li>\n<li>рекомендации по результатам исследований.</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "7154aefc-19ca-4513-869b-6331708a74b5"
+    }
+   },
+   {
+    "order": 1,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Сохраняя главное</h3>",
+      "cardContent": "<p>&mdash; лечение онкологии на&nbsp;территории РФ</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2>Сохраняя главное</h2>\n<h3>Онкострахование с лечением на территории РФ</h3>\n<p><strong>Услуги программы:</strong></p>\n<ul>\n<li>Верификация диагноза</li>\n<li>Составление плана лечения</li>\n<li>Диагностические исследования и анализы</li>\n<li>Лечебные медицинские вмешательства: хирургическое лечение, химиотерапия<br />лучевая терапию, радиоиммунотерапия, трансплантация костного мозга, иные&nbsp;<br />научно обоснованные и разрешенные к применению на территории Российской Федерации методы лечения</li>\n<li>Лекарства, применяемые для лечения в стационаре</li>\n<li>Второе медицинское мнение</li>\n<li>Психологическая поддержка</li>\n<li>Денежная выплата при диагностировании инвазивного рака</li>\n<li>Онкочекап</li>\n<li>Медицинский навигатор&nbsp;</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "06426569-62fd-4131-a096-f2b82253e6d9"
+    }
+   },
+   {
+    "order": 3,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Программы восстановления</h3>",
+      "cardContent": "<p>&mdash; направлены на оздоровление<br />и расслабление организма</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2><strong>Программы восстановления</strong></h2>\n<p><strong>&laquo;7 шагов к совершенству&raquo; </strong>(7 дней)</p>\n<p>Кедровое парение, скраб-бар, моделирующие и расслабляющие массажи, морские обертывания и молочные ванны. Общее оздоровление и восстановление баланса сил и энергии.</p>\n<p><strong>&laquo;Свободное дыхание и выносливость&raquo;</strong> (5 и 7 дней)</p>\n<p>Программа разработана командой клиники &laquo;Ланцетъ&raquo; специально для пациентов, перенесших заболевания дыхательных путей и имеющих постковидные осложнения.</p>\n<p><strong>&laquo;Здоровая спина&raquo; </strong>(10 дней)</p>\n<p>Программа разработана врачами-реабилитологами клиники &laquo;Ланцетъ&raquo; для восстановления и профилактики болезней позвоночника, направлена на проработку и укрепление мышц.</p>\n<p><strong>&laquo;Первый шаг&raquo; </strong>(4 дня)</p>\n<p>Комплексное диагностическое обследование всего организма и информация о состоянии здоровья.</p>\n<p><strong>Детокс. Восстановление сил и энергии</strong> (3 и 7 дней)</p>\n<p>Программа, сочетающая в себе диагностику, оздоровление и SPA-программы.</p>\n<p><strong>Путешествие по SPA-странам</strong> (3 дня)</p>\n<p>Программа, направленная на расслабление тела и уход за кожей.</p>\n<p><strong>&laquo;Relax &amp; Antistress&raquo; </strong>(5 дней)</p>\n<p>Погружение в заботу о теле. Наслаждение и отдых от городской суеты.</p>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "bc2b63c8-f126-44f5-ae26-27cf0fbf711a"
+    }
+   },
+   {
+    "order": 0,
+    "tab": 1,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Реабилитационно-восстановительное лечение за рубежом</h3>",
+      "cardContent": "<p>Курс оздоровления организма за рубежом</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Медицина за рубежом",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2><strong>Реабилитационно-восстановительное лечение за рубежом</strong></h2>\n<h3>Регионы участники программы: страны СНГ, Азии и Европы</h3>\n<p>Страны участницы программы уточняйте у менеджера</p>\n<p><strong>В программу входит:</strong></p>\n<ul>\n<li>разработка индивидуальной программы лечения</li>\n<li>заочные консультации с ведущими специалистами (возможны телемедицинские консультации)</li>\n<li>экстренная помощь</li>\n<li>предоставление квалифицированных медицинских переводчиков</li>\n<li>перевод медицинских документов</li>\n</ul>\n<p><strong>При необходимости оказываем услуги:</strong></p>\n<ul>\n<li>визовой поддержки</li>\n<li>бронирования гостиниц и авиабилетов</li>\n<li>организации встречи/проводов в аэропорту</li>\n<li>VIP-сервиса и 24-часового сопровождения</li>\n</ul>\n<p>&nbsp;</p>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "06426569-62fd-4131-a096-f2b82253e6d9"
+    }
+   },
+   {
+    "order": 2,
+    "tab": 1,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Медицина без границ</h3>",
+      "cardContent": "<p>Лечение серьёзных<br />заболеваний за рубежом</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Медицина за рубежом",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2>Медицина без границ</h2>\n<h3>Лечение за рубежом заболеваний, которые требуют проведения сложного и дорогостоящего вмешательства &mdash; злокачественные заболевания, сердечно-сосудистая хирургия, нейрохирургия, трансплантация.</h3>\n<p>&nbsp;</p>\n<p><strong>Услуги программы:</strong></p>\n<ul>\n<li>второе медицинское мнение от врача-эксперта международного уровня</li>\n<li>подбор для застрахованного лучших мед. центров</li>\n<li>организация и оплата проезда и проживания, в том числе для сопровождающего лица</li>\n<li>контроль хода лечения, помощь в организации поездок и проживания для застрахованного лица и его сопровождающего</li>\n<li>предоставление квалифицированных медицинских переводчиков</li>\n<li>повторные курсы лечения, поддержка и оплата медикаментов (до 50 тыс. евро) после прохождения лечения.</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "06426569-62fd-4131-a096-f2b82253e6d9"
+    }
+   },
+   {
+    "order": 1,
+    "tab": 1,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>CHECK-UP:<br />Германия,<br />Испания, Израиль</h3>",
+      "cardContent": "<p>Индивидуальная программа проверки здоровья за рубежом</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Медицина за рубежом",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2>CHECK-UP: Германия, Испания, Израиль</h2>\n<h3>Комплексное обследование за границей. Цель программы &mdash; ранняя диагностика заболеваний, профилактика наиболее серьезных заболеваний у людей активного возраста.</h3>\n<p>Время прохождения диагностики составляет от 3 часов до 2 дней.</p>\n<p><strong>Услуги программы:</strong></p>\n<ul>\n<li>индивидуальный подбор необходимого обследования для каждого застрахованного (в зависимости от необходимого профиля, времени пребывания в стране, от индивидуальных пожеланий застрахованного и его возраста)</li>\n<li>индивидуальное ведение застрахованного при прохождении программ</li>\n<li>выдача на руки застрахованному заключения о результатах обследования</li>\n<li>разработка дальнейшего плана лечения при необходимости.</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "06426569-62fd-4131-a096-f2b82253e6d9"
+    }
+   },
+   {
+    "order": 5,
+    "tab": 1,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Медицина без границ.<br />Онкология</h3>",
+      "cardContent": "<p>Лечение онкологических<br />заболеваний за рубежом</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Медицина за рубежом",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<h2>Медицина без границ.<br />Онкология</h2>\n<h3>Лечение злокачественных заболеваний за рубежом.</h3>\n<p><strong>Услуги программы:</strong></p>\n<ul>\n<li>второе медицинское мнение от врача-эксперта международного уровня</li>\n<li>подбор для застрахованного лучших мед. центров</li>\n<li>организация и оплата проезда и проживания, в том числе для сопровождающего лица</li>\n<li>контроль хода лечения, помощь в организации поездок и проживания для застрахованного лица и его сопровождающего</li>\n<li>предоставление квалифицированных медицинских переводчиков</li>\n<li>повторные курсы лечения, поддержка и оплата медикаментов (до 50 тыс. евро) после прохождения лечения.</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "06426569-62fd-4131-a096-f2b82253e6d9"
+    }
+   },
+   {
+    "order": 5,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Сервисы красоты и здоровья</h3>",
+      "cardContent": "<p>Поддержка своего здоровья с лёгким доступом к онлайн тренировкам не выходя из дома</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": " Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<ul>\n<li>Онлайн и офлайн формат</li>\n<li>Возможность скачать онлайн тренировки</li>\n<li>Посетить сервисы красоты</li>\n<li>Оформить бесплатный абонемент на посещение фитнес-клуба, бассейна или массажа</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "8de23222-2039-451e-8705-cf54497b2ca9"
+    }
+   },
+   {
+    "order": 6,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Светофор здоровья коллектива</h3>",
+      "cardContent": "<p>Поддержка своего здоровья с лёгким доступом к онлайн тренировкам не выходя из дома</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": " Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<p>Для сохранения и повышения производительности труда в коллективе очень важным является забота о здоровье коллектива.</p>\n<p>&laquo;Светофор здоровья коллектива&raquo; это:</p>\n<ul>\n<li>Вовлечение сотрудников в здоровый образ жизни</li>\n<li>Анкетирование сотрудников предприятия, для определения рисков конкретного застрахованного и коллектива</li>\n<li>Составление персональной карты рисков состояния здоровья и рекомендации для каждого прошедшего опрос</li>\n<li>Проведение профилактических мероприятий на территории Страхователя, направленных на выявление и предупреждение рисков заболеваний</li>\n<li>Составление карты рисков коллектива на основании анкетирования данных обращаемости (паспорт здоровья коллектива)</li>\n<li>Рекомендации собственной службы врачей ВСК по снижению рисков коллектива</li>\n</ul>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "0e05e92b-bc30-41c9-a9e9-8ee6259f8f38"
+    }
+   },
+   {
+    "order": 7,
+    "tab": 0,
+    "cardButtonLink": "/",
+    "secondButtonLink": null,
+    "translations": [
+     {
+      "cardTitle": "<h3>Психолог офиса</h3>",
+      "cardContent": "<p>Психологическая поддержка сотрудников компаний на рабочем месте</p>",
+      "cardButtonText": "Подробнее",
+      "secondButtonText": "Забота о здоровье",
+      "language": {
+       "code": "ru-RU",
+       "name": "Русский"
+      }
+     }
+    ],
+    "modalCard": [
+     {
+      "DmsModalCards_id": {
+       "translations": [
+        {
+         "cardText": "<p>Психолог в офисе проводит индивидуальные консультации, тренинги, семинары и другие мероприятия, направленные на улучшение психологического состояния сотрудников и повышение их эффективности.</p>\n<p>Помощь в преодолении стрессовых ситуаций, урегулировании конфликтов и решении других проблем, связанных с работой и личной жизнью. А так же специалист помогает работодателю в подборе и адаптации новых сотрудников.&nbsp;</p>",
+         "language": {
+          "code": "ru-RU",
+          "name": "Русский"
+         }
+        }
+       ],
+       "image": null
+      }
+     }
+    ],
+    "cardImage": {
+     "id": "5cfe120c-f9ef-41c2-bcbf-be2edb8efa0d"
+    }
+   }
+  ],
+  "programsPrice": [
+   {
+    "DmsProgram_id": {
+     "link": "/dms/programs",
+     "types": [
+      {
+       "DmsProgramType_id": {
+        "order": 0,
+        "translations": [
+         {
+          "name": "Классический",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "translations": [
+      {
+       "name": "ДМС",
+       "hint": "за сотрудника в год",
+       "price": "от 5 000 ₽",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ]
+    }
+   },
+   {
+    "DmsProgram_id": {
+     "link": "/dms/programs",
+     "types": [
+      {
+       "DmsProgramType_id": {
+        "order": 2,
+        "translations": [
+         {
+          "name": "Основной",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 3,
+        "translations": [
+         {
+          "name": "Оптимальный",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 4,
+        "translations": [
+         {
+          "name": "Онлайн",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      },
+      {
+       "DmsProgramType_id": {
+        "order": 1,
+        "translations": [
+         {
+          "name": "РЖД",
+          "language": {
+           "code": "ru-RU",
+           "name": "Русский"
+          }
+         }
+        ]
+       }
+      }
+     ],
+     "translations": [
+      {
+       "name": "ДМС Лайт",
+       "hint": "за сотрудника в год",
+       "price": "от 2 300 ₽",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ]
+    }
+   }
+  ],
+  "dmsPluses": [
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<div><strong>30+ лет&nbsp;<br></strong>на рынке страхования</div>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>500+ офисов&nbsp;<br /></strong>от Камчатки&nbsp;<br />до Калининграда</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>7 200+ </strong><strong>сотрудников&nbsp;<br></strong>профессионалов</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   },
+   {
+    "DmsPluses_id": {
+     "translations": [
+      {
+       "content": "<p><strong>ruAA</strong> национальный&nbsp;<br />рейтинг финансовой&nbsp;<br />надежности</p>",
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "plusImage": {
+      "id": "dee80ec2-718c-44c7-b471-016af0560be7"
+     }
+    }
+   }
+  ],
+  "getOfferFormTranslations": [
+   {
+    "title": "Получить предложение",
+    "description": "Пожалуйста, заполните форму и опишите интересующий вас вопрос. Мы свяжемся с вами в ближайшее время.",
+    "namePlaceholder": "Имя",
+    "phoneNumberPlaceholder": "Телефон",
+    "innPlaceholder": "ИНН компании",
+    "employeesNumberPlaceholder": "Количество сотрудников",
+    "companyNamePlaceholder": "Название компании",
+    "commentPlaceholder": "Комментарий",
+    "button": "Отправить",
+    "requiredErrorMessage": "Обязательное поле",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "fileAbout": {
+   "id": "bc440781-8703-401e-a7d7-98f69c0fc045",
+   "filename_download": "test.pdf",
+   "title": "Test",
+   "type": "application/pdf",
+   "description": null
+  },
+  "mainCardImage": {
+   "id": "7f982cb2-67d6-4e37-9e76-b39337724827"
+  },
+  "vskAboutImage": {
+   "id": "059850b3-4c65-46cf-8840-3b5d5bdc2cfb"
+  }
+ }
+}

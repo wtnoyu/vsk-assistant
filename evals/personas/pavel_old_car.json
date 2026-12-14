@@ -1,0 +1,30 @@
+{
+ "id": "pavel_old_car",
+ "has_profile": true,
+ "description": "Хочет КАСКО на машину старше 10 лет",
+ "profile": {
+  "name": "Павел (вымышленный клиент)",
+  "age": 38,
+  "city": "Екатеринбург",
+  "driving_experience_years": 12,
+  "car": {
+   "model": "Toyota Camry",
+   "year": 2013,
+   "financing": "куплена за свои"
+  },
+  "policies": [
+   "ОСАГО в другой компании"
+  ],
+  "notes": "Раньше КАСКО не было, хочет оформить впервые в 2026 году"
+ },
+ "record": {
+  "client_id": "TEST-1005",
+  "policies": [],
+  "claims": []
+ },
+ "typed": {
+  "client_id": "TEST-1005",
+  "contracts": [],
+  "claims": []
+ }
+}

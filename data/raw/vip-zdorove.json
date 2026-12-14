@@ -1,0 +1,516 @@
+{
+ "source": {
+  "id": "vip-zdorove",
+  "name": "Привилегия Здоровье",
+  "path": "/vip/zdorove",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 124,
+  "template": "generic",
+  "collection": "VipProductPages",
+  "route_filter_field": "routeFragment",
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/vip/zdorove",
+ "fetched_at": "2026-12-11",
+ "content_sha": "68c56c67ddf2",
+ "payload": [
+  {
+   "isSingleTab": false,
+   "tabs": [
+    {
+     "order": 1,
+     "tabName": "ДМС",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<ul>\n<li>Поликлиническое обслуживание</li>\n<li>Стоматологическое обслуживание</li>\n<li>Стационарное обслуживание</li>\n<li>Скорая медицинская помощь</li>\n</ul>",
+       "cardTitle": "Что входит",
+       "textBlockTitle": "Добровольное медицинское страхование",
+       "textBlockContent": "<p>Высокий уровень сервиса и индивидуальные решения для комплексной защиты здоровья и заботы о своём будущем</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "4ff11671-8dba-4dfa-9f41-c14f4cd2e9d4"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Свыше 50 клиник для обслуживания взрослых",
+         "text": "<p>в амбулаторных и стационарных условиях, в том числе оказание стоматологических услуг</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Более 30 клиник для обслуживания детей",
+         "text": "<p>патронажные программы, личный врач-педиатр, диспансеризация по возрасту и другое</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Личный кабинет на сайте и мобильное приложение",
+         "text": "<ul>\n<li>запись к врачу</li>\n<li>выбор клиники на карте</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Выбор категории обслуживания - ВИП, бизнес, стандарт и бюджет",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Ведущие клиники",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Постоянный контроль качества медицинских услуг",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 2,
+     "tabName": "Для своих",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>В программу включены ежедневные сервисы:</p>\n<ul>\n<li>второе медицинское мнение</li>\n<li>телемедицина</li>\n</ul>",
+       "cardTitle": "Помощь и забота",
+       "textBlockTitle": "Для своих",
+       "textBlockContent": "<p>Программа поможет получить плановое лечение серьёзных заболеваний в девяти популярных медицинских областях:</p>\n<ul>\n<li>гинекология</li>\n<li>общая хирургия</li>\n<li>урология</li>\n<li>сосудистая хирургия</li>\n<li>кардиология</li>\n<li>ортопедия и травматология</li>\n<li>неврология</li>\n<li>эндокринологическое лечение</li>\n<li>гастроэнтерологическое лечение</li>\n</ul>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "7925a1c2-bf5e-41b8-9817-77283859e84f"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Плановое хирургическое и консервативное лечение",
+         "text": "<p>в лучших стационарах Москвы</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Второе медицинское мнение",
+         "text": "<p>Очно-заочное подтверждение диагноза у квалифицированного врача на базе лучших российских клиник</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Организация и оплата авиаперелета и проживания",
+         "text": "<p>до места лечения и обратно - включено в вариант Максимальный</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Простое и быстрое оформление",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Удобная подача документов онлайн",
+         "text": "<p>и оперативная организация госпитализации</p>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 3,
+     "tabName": "Сохраняя главное",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>Страховое покрытие на случай инвазивного и преинвазивного рака</p>",
+       "cardTitle": "Поддержим в трудный момент",
+       "textBlockTitle": "Сохраняя главное",
+       "textBlockContent": "<p>Программа поможет:</p>\n<ul>\n<li>защитить себя и свою семью от больших расходов</li>\n<li>получить полноценную помощь и увеличить шансы на выздоровление при злокачественных новообразованиях</li>\n<li>оплатить срочные счета</li>\n</ul>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "f938a0a6-7245-4e09-b763-a4a6bd6a6dd3"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Лечение в лучших медицинских центрах России",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Консультации онкопсихолога для поддержки эмоционального состояния клиента",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Второе медицинское мнение",
+         "text": "<p>Дистанционное экспертное заключение врача</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Самые эффективные методы лечения, разрешённые на территории Российской Федерации",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Персональный врач-куратор для организации и сопровождения в процессе лечения",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Оплата медикаментов, расходных материалов, химиотерапии, лучевой терапии, хирургических вмешательств и др.",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 4,
+     "tabName": "Медицина без границ",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<p>получить квалифицированную помощь международного уровня при сложных заболеваниях</p>",
+       "cardTitle": "Уникальная возможность",
+       "textBlockTitle": "Медицина без границ",
+       "textBlockContent": "<p>Доступ к дорогостоящему лечению за рубежом и ваш вклад в заботу о себе и своих близких</p>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "4a51998f-3329-431b-a859-ba8fea1ffd4b"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Подтверждение диагноза зарубежными специалистами",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Лечение с использованием самых современных методов и оборудования",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Разработка плана лечения",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Решение административных вопросов",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Организация и оплата поездки и проживания",
+         "text": "<p>застрахованного и сопровождающего</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Услуги переводчика",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Повторные курсы лечения и оплата медикаментов",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Риски",
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": "#FFFFFF",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": null,
+         "text": "<ul>\n<li>Лечение злокачественных новообразований и предраковых состояний</li>\n<li>Аортокоронарное шунтирование</li>\n<li>Пересадка и восстановление клапанов сердца</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        },
+        {
+         "title": null,
+         "text": "<ul>\n<li>Нейрохирургическое вмешательство на внутричерепных структурах и при доброкачественных опухолях спинного мозга</li>\n<li>Трансплантация органов и тканей от живого донора</li>\n<li>Лечение злокачественных новообразований</li>\n</ul>",
+         "isWhiteText": true,
+         "tab": null
+        }
+       ],
+       "backgroundImage": {
+        "id": "f7a34c0a-d847-44ff-9039-fb155b081b76"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Расходы на госпитализацию и лечение в стационаре",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": null,
+         "text": "<ul>\n<li>Проживание, питание и общий уход</li>\n<li>Услуги, предоставляемые амбулаторным отделением стационара</li>\n<li>Предоставление дополнительной кровати для сопровождающего лиц (если стационар предоставляет такую услугу)</li>\n<li>Использование операционной и все связанные с операционной услуги</li>\n<li>Осмотры, лечение, оказание медицинской помощи, хирургические вмешательства</li>\n<li>Анестезия или применение анестетиков</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": null,
+         "text": "<ul>\n<li>Лабораторные анализы, гистологические исследования, рентген-диагностика, радиотерапия, радиоизотопная диагностика, химиотерапия, электрокардиография, эхокардиография, электроэнцефалография, ангиография, компьютерная томография и другие схожие исследования и способы лечения</li>\n<li>Переливание крови и ее компонентов</li>\n<li>Использование кислорода, применение внутривенных инфузий и инъекций</li>\n<li>Медикаменты по предписанию врача</li>\n</ul>",
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      },
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<ul>\n<li>Проживание пациента и сопровождающего в период ожидания госпитализации</li>\n<li>Проживание пациента и сопровождающего в период получения пациентом амбулаторного лечения вне стационара</li>\n<li>Проживание сопровождающего в период госпитализации пациента</li>\n<li>Питание пациента и сопровождающего (только завтраки)</li>\n</ul>",
+       "cardTitle": null,
+       "textBlockTitle": "Расходы на проживание в гостинице",
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "4caf98c1-aaa2-43f7-86e3-d0665cb849dc"
+       },
+       "image": null
+      }
+     ]
+    },
+    {
+     "order": 5,
+     "tabName": "Чекап",
+     "sections": [
+      {
+       "type": "infoSectionWithCard",
+       "cardContent": "<ul>\n<li>Мужское здоровье</li>\n<li>Женское здоровье</li>\n<li>Здоровый ребёнок</li>\n<li>Золотой возраст: мужчины</li>\n<li>Золотой возраст: женщины</li>\n<li>Онко: мужчины</li>\n<li>Онко: женщины</li>\n<li>Спортивный</li>\n</ul>",
+       "cardTitle": "Широкий выбор программ обследования:",
+       "textBlockTitle": "Чекап",
+       "textBlockContent": "<p>Комплексное медицинское обследование организма</p>\n<ul>\n<li>Три уровня комплексного обследования: базовый, стандартный и расширенный</li>\n<li>Лабораторные исследования</li>\n<li>Инструментальная диагностика</li>\n<li>Онлайн-консультация с врачом-терапевтом и врачами узких специальностей</li>\n<li>Заключение по результатам обследования вашего организма</li>\n</ul>",
+       "buttonText": "Персональная консультация",
+       "sectionTitle": null,
+       "secondaryTitle": null,
+       "backgroundColor": null,
+       "titleColor": null,
+       "isSingleTab": false,
+       "tabsNames": [],
+       "cards": [],
+       "backgroundImage": {
+        "id": "76362336-57b7-4833-9c4a-b0e4c9b5d53b"
+       },
+       "image": null
+      },
+      {
+       "type": "cardsSection",
+       "cardContent": null,
+       "cardTitle": null,
+       "textBlockTitle": null,
+       "textBlockContent": null,
+       "buttonText": null,
+       "sectionTitle": "Преимущества программы",
+       "secondaryTitle": null,
+       "backgroundColor": "#FBF9F7",
+       "titleColor": "#122767",
+       "isSingleTab": true,
+       "tabsNames": [],
+       "cards": [
+        {
+         "title": "Комплексная диагностика организма",
+         "text": "<p>в одной программе по лучшей цене</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Консультации врачей из ведущих клиник",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Широкий выбор программ обследования",
+         "text": "<p>под любые потребности и для любого возраста</p>",
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Обследование в лучших лабораториях и медицинских центрах в удобное время, без очереди и суеты",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Результаты обследования всегда доступны в Личном кабинете",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        },
+        {
+         "title": "Можно застраховаться даже при хронических заболеваниях",
+         "text": null,
+         "isWhiteText": false,
+         "tab": null
+        }
+       ],
+       "backgroundImage": null,
+       "image": null
+      }
+     ]
+    }
+   ],
+   "routeFragment": {
+    "id": 124
+   },
+   "banner": {
+    "title": "Здоровье",
+    "secondaryTitle": "Страховые программы",
+    "text": "<p>Здоровье - основа полноценной жизни каждого человека.</p>\n<p>Страховые программы позволяют получить доступ к качественным медицинским услугам в ведущих отечественных и зарубежных клиниках и защиту от финансовых потерь, связанных с дорогостоящим лечением или реабилитацией.</p>",
+    "image": {
+     "id": "41a242a2-8bf5-4223-9baf-4cdf7417becf"
+    }
+   },
+   "commonInfoCard": null,
+   "customAdvantagesBlock": null
+  }
+ ]
+}

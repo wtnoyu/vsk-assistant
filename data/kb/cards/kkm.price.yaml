@@ -1,0 +1,14 @@
+intent: kkm.price
+applies:
+  product: kkm
+blocks:
+- ref: page/kasko-kompakt-minimum/overview#0
+  quote: от 1 960 ₽
+  lead: 'Цена полиса на странице продукта на сайте ВСК:'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko-kompakt-minimum/overview: 7001ae35
+checked:
+  page/kasko-kompakt-minimum/overview#0: file

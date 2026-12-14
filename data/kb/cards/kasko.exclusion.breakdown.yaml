@@ -1,0 +1,22 @@
+intent: kasko.exclusion.breakdown
+applies:
+  product: kasko
+  rules: '171.6'
+blocks:
+- ref: rules/171.6#4.2
+  quote: '4.2. При страховании ТС (ДО) по любому из рисков, не покрывается страхованием и не является страховым случаем событие, наступившие:'
+- ref: rules/171.6#4.2.20
+  quote: 4.2.20. Вследствие поломки, отказа, выхода из строя деталей, узлов и агрегатов застрахованного имущества, вызванные иными причинами, чем страховой случай.
+- ref: page/kasko/faq#u-menya-slomalsya-avtomobil-v-doroge-poluchu-li-ya
+  quote: По Каско – нет, но на этот случай можно дополнить пакет по Каско есть дополнительной опцией «Техпомощь на дорогах».
+policy_note: true
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    rules/171.6: 055c5e4d
+    page/kasko/faq: 180a5178
+checked:
+  rules/171.6#4.2: file
+  rules/171.6#4.2.20: file
+  page/kasko/faq#u-menya-slomalsya-avtomobil-v-doroge-poluchu-li-ya: file

@@ -1,0 +1,77 @@
+{
+ "id": "maria_kompakt",
+ "has_profile": true,
+ "description": "Недавно оформила КАСКО Компакт в автокредит",
+ "profile": {
+  "name": "Мария (вымышленный клиент)",
+  "age": 33,
+  "city": "Краснодар",
+  "driving_experience_years": 6,
+  "car": {
+   "model": "Haval Jolion",
+   "year": 2025,
+   "financing": "автокредит банка"
+  },
+  "policies": [
+   "КАСКО Компакт в ВСК"
+  ],
+  "notes": "КАСКО оформлено при выдаче автокредита"
+ },
+ "record": {
+  "client_id": "TEST-1007",
+  "policies": [
+   {
+    "product": "КАСКО",
+    "program": "КАСКО Компакт",
+    "number": "ТЕСТ-КАСКО-0007",
+    "status": "действует",
+    "start": "2026-12-01",
+    "end": "2027-11-30",
+    "car": "Haval Jolion 2025",
+    "sum_insured": "2 300 000 ₽",
+    "deductible": "нет",
+    "risks": "Дорожное происшествие по вине установленных третьих лиц; Хищение ТС; Юридическая консультация (СНПР)",
+    "territory": "Российская Федерация",
+    "drivers": [
+     "Мария (страхователь)"
+    ],
+    "payment_form": "ремонт на СТОА по направлению страховщика",
+    "credit": "договор заключён при предоставлении потребительского кредита, выгодоприобретатель — банк-кредитор"
+   }
+  ],
+  "claims": []
+ },
+ "typed": {
+  "client_id": "TEST-1007",
+  "contracts": [
+   {
+    "product": "kasko",
+    "program": "kasko-kompakt",
+    "number": "ТЕСТ-КАСКО-0007",
+    "status": "active",
+    "concluded_at": "2026-12-01",
+    "start": "2026-12-01",
+    "end": "2027-11-30",
+    "rules": "171.6",
+    "sum_insured": 2300000,
+    "deductible": null,
+    "risks": [
+     "third_party_fault",
+     "theft"
+    ],
+    "territory": "RU",
+    "drivers": [
+     "Мария (страхователь)"
+    ],
+    "payment_form": "repair_by_referral",
+    "credit": true,
+    "beneficiary": "bank",
+    "car": {
+     "model": "Haval Jolion",
+     "year": 2025
+    }
+   }
+  ],
+  "claims": []
+ }
+}

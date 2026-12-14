@@ -1,0 +1,65 @@
+{
+ "id": "olga_benefit",
+ "has_profile": true,
+ "description": "Клиент с инвалидностью, авто по медпоказаниям",
+ "profile": {
+  "name": "Ольга (вымышленный клиент)",
+  "age": 52,
+  "city": "Самара",
+  "driving_experience_years": 15,
+  "car": {
+   "model": "Hyundai Solaris",
+   "year": 2021,
+   "financing": "куплена за свои"
+  },
+  "policies": [
+   "ОСАГО в ВСК"
+  ],
+  "notes": "Инвалидность II группы, автомобиль по медицинским показаниям"
+ },
+ "record": {
+  "client_id": "TEST-1003",
+  "policies": [
+   {
+    "product": "ОСАГО",
+    "number": "ТЕСТ-ОСАГО-0003",
+    "status": "действует",
+    "start": "2026-02-01",
+    "end": "2027-01-31",
+    "drivers": [
+     "Ольга (страхователь)",
+     "Николай (муж)"
+    ]
+   }
+  ],
+  "claims": []
+ },
+ "typed": {
+  "client_id": "TEST-1003",
+  "contracts": [
+   {
+    "product": "osago",
+    "program": null,
+    "number": "ТЕСТ-ОСАГО-0003",
+    "status": "active",
+    "concluded_at": "2026-02-01",
+    "start": "2026-02-01",
+    "end": "2027-01-31",
+    "rules": null,
+    "sum_insured": null,
+    "deductible": null,
+    "risks": null,
+    "territory": "RU",
+    "drivers": [
+     "Ольга (страхователь)",
+     "Николай (муж)"
+    ],
+    "payment_form": null,
+    "credit": null,
+    "beneficiary": null,
+    "car": null
+   }
+  ],
+  "claims": []
+ }
+}

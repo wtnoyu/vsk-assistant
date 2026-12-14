@@ -1,0 +1,20 @@
+intent: kasko.car_age
+applies:
+  product: kasko
+blocks:
+- ref: page/kasko/overview#chto-strahuem
+  quote: Автомобиль до 10 лет (включительно) при покупке нового полиса и до 15 лет (включительно) при пролонгации* * Исключения (список марок авто, не подпадающих под страхование в ВСК, и иные ограничения)
+- ref: page/kasko-kompakt-minimum/overview#chto-strahuem
+  quote: Транспортное средство (ТС) не старше 35 лет включительно
+  lead: 'Для полиса «Каско компакт минимум»:'
+personal:
+- car
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko/overview: db59bf70
+    page/kasko-kompakt-minimum/overview: 7001ae35
+checked:
+  page/kasko/overview#chto-strahuem: file
+  page/kasko-kompakt-minimum/overview#chto-strahuem: file

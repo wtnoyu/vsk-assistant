@@ -1,0 +1,13 @@
+intent: kasko.which_policy
+applies:
+  product: kasko
+blocks:
+- ref: page/kasko/faq#u-menya-est-i-osago-i-kasko-vsk-ya-ne-vinovat-v-dt
+  quote: 'Использовать в этом случае можно любой полис на ваше усмотрение. Полис Каско дает больше гарантий: в зависимости от размера ущерба ограниченного покрытия по ОСАГО (максимум 400 000 ₽) может не хватить на его полное урегулирование. Также, полис Каско гарантирует качественный ремонт на сертифицированных СТОА.'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/kasko/faq: 180a5178
+checked:
+  page/kasko/faq#u-menya-est-i-osago-i-kasko-vsk-ya-ne-vinovat-v-dt: file

@@ -1,0 +1,63 @@
+{
+ "id": "anna_credit",
+ "has_profile": true,
+ "description": "Покупает КАСКО на кредитную машину",
+ "profile": {
+  "name": "Анна (вымышленный клиент)",
+  "age": 29,
+  "city": "Москва",
+  "driving_experience_years": 4,
+  "car": {
+   "model": "Kia Rio",
+   "year": 2024,
+   "financing": "автокредит банка"
+  },
+  "policies": [
+   "ОСАГО в ВСК"
+  ],
+  "notes": "Рассматривает КАСКО, банк требует страховку"
+ },
+ "record": {
+  "client_id": "TEST-1002",
+  "policies": [
+   {
+    "product": "ОСАГО",
+    "number": "ТЕСТ-ОСАГО-0002",
+    "status": "действует",
+    "start": "2026-08-15",
+    "end": "2027-08-14",
+    "drivers": [
+     "Анна (страхователь)"
+    ]
+   }
+  ],
+  "claims": []
+ },
+ "typed": {
+  "client_id": "TEST-1002",
+  "contracts": [
+   {
+    "product": "osago",
+    "program": null,
+    "number": "ТЕСТ-ОСАГО-0002",
+    "status": "active",
+    "concluded_at": "2026-08-15",
+    "start": "2026-08-15",
+    "end": "2027-08-14",
+    "rules": null,
+    "sum_insured": null,
+    "deductible": null,
+    "risks": null,
+    "territory": "RU",
+    "drivers": [
+     "Анна (страхователь)"
+    ],
+    "payment_form": null,
+    "credit": null,
+    "beneficiary": null,
+    "car": null
+   }
+  ],
+  "claims": []
+ }
+}

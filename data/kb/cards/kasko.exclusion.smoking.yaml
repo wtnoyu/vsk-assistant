@@ -1,0 +1,18 @@
+intent: kasko.exclusion.smoking
+applies:
+  product: kasko
+  rules: '171.6'
+blocks:
+- ref: rules/171.6#4.2
+  quote: '4.2. При страховании ТС (ДО) по любому из рисков, не покрывается страхованием и не является страховым случаем событие, наступившие:'
+- ref: rules/171.6#4.2.11
+  quote: 4.2.11. Вследствие курения в салоне застрахованного ТС.
+policy_note: true
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    rules/171.6: 055c5e4d
+checked:
+  rules/171.6#4.2: file
+  rules/171.6#4.2.11: file

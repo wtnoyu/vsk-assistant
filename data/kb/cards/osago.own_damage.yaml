@@ -1,0 +1,30 @@
+intent: osago.own_damage
+applies:
+  product: osago
+blocks:
+- ref: page/osago/overview#riski
+  quote: '- Ущерб имуществу других участников ДТП по вашей вине
+
+    - Ущерб жизни или здоровью других участников ДТП по вашей вине
+
+    - Ущерб иному имуществу, поврежденному в ДТП по вашей вине (например, дорожная инфраструктура)'
+  lead: 'Риски ОСАГО:'
+- ref: page/osago/overview#strahovateli-i-poluchateli
+  quote: 'Кто может получить выплату?
+
+    - Лица, чьё имущество и здоровье пострадали в ДТП по вашей вине'
+- ref: page/osago/overview#mozhno-dopolnit-zaschitoy
+  quote: 'Можно дополнить защитой
+
+    - От базовых расходов на ремонт вашего ТС, пострадавшего в ДТП от водителей без ОСАГО, с фальшивым ОСАГО или не обязанных ОСАГО иметь – Каско компакт минимум
+
+    - От повреждения, гибели или хищения вашего авто по зависящим и не зависящим от вас причинам в ДТП и при других обстоятельствах – Каско'
+approved:
+  by: claude
+  at: '2026-12-13'
+  sources:
+    page/osago/overview: 6a7427a8
+checked:
+  page/osago/overview#riski: file
+  page/osago/overview#strahovateli-i-poluchateli: file
+  page/osago/overview#mozhno-dopolnit-zaschitoy: file

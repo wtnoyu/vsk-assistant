@@ -1,0 +1,148 @@
+{
+ "source": {
+  "id": "dms-customer-service",
+  "name": "ДМС: клиентский сервис",
+  "path": "/dms/advantages/customer-service",
+  "scope": "extra",
+  "reviewed_at": "2026-12-11",
+  "route_id": 54,
+  "template": "generic",
+  "collection": "DmsCustomerService",
+  "route_filter_field": null,
+  "select": [],
+  "duplicate_of": [],
+  "reason": null,
+  "note": null
+ },
+ "source_url": "https://www.vsk.ru/dms/advantages/customer-service",
+ "fetched_at": "2026-12-11",
+ "content_sha": "fcaf9766bf20",
+ "payload": {
+  "translations": [
+   {
+    "firstSectionTitle": "Как это устроено?",
+    "language": {
+     "code": "ru-RU",
+     "name": "Русский"
+    }
+   }
+  ],
+  "cards": [
+   {
+    "DmsCard_id": {
+     "order": 0,
+     "colorType": 1,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Высокая<br />удовлетворенность<br />наших клиентов<br />качеством сервиса</h3>",
+       "content": "<p>&mdash; нашу компанию готовы<br />рекомендовать партнерам, коллегам<br />и друзьям.</p>\n<h6><br /><br /></h6>\n<p><strong><span style=\"font-size: 83px;\">62%</span></strong> уровень NPS<br />по результатам организации<br />медицинской помощи через страховую<br />компанию &nbsp;</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 1,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Медицинский пульт</h3>",
+       "content": "<p>&mdash; федеральный медицинский<br />контактный центр 24/7/365 для быстрой<br />связи с врачом и получения<br />медицинской помощи</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 3,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Контроль качества 360</h3>",
+       "content": "<p><strong>&mdash; многоуровневая система контроля<br />качества работы сотрудников</strong></p>\n<p>Все ошибаются, главное знать, как потом<br />с этим работать и не допустить<br />повторения ошибок в будущем</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 5,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Врачи-кураторы и VIP-врачи</h3>",
+       "content": "<p><strong>&mdash; сопровождение врачом коллективов<br />любой численности и на всей<br />территории РФ, а для<br />привилегированных застрахованных &mdash;<br />персональный VIP-врач</strong></p>\n<p>Организация медицинской помощи<br />любой сложности, разбор нестандартных<br />и спорных ситуаций, высочайшая<br />медицинская экспертиза</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": null
+    }
+   },
+   {
+    "DmsCard_id": {
+     "order": 2,
+     "colorType": 0,
+     "videoLink": null,
+     "translations": [
+      {
+       "title": "<h3>Искусственный<br />интеллект в работе<br />с медицинской<br />информацией</h3>",
+       "content": "<p>&mdash; сокращаем срок обработки<br />обращений на медицинский пульт<br />в 15 раз&nbsp;</p>",
+       "videoTitle": null,
+       "language": {
+        "code": "ru-RU",
+        "name": "Русский"
+       }
+      }
+     ],
+     "image": {
+      "id": "a2602034-c9ff-4e38-8390-b1a02dc5d517"
+     }
+    }
+   }
+  ],
+  "banner": {
+   "videoLink": null,
+   "translations": [
+    {
+     "title": "Клиентский сервис",
+     "description": "<p>&mdash; &nbsp;то, чему мы уделяем максимум<br />внимания. Мы предоставляем такой<br />сервис, который позволяет <strong>быть лучшими</strong><br /><strong>на рынке в такого рода делах</strong></p>",
+     "sideText": null,
+     "videoTitle": null,
+     "language": {
+      "code": "ru-RU",
+      "name": "Русский"
+     }
+    }
+   ],
+   "image": {
+    "id": "ee5baace-429a-4ac0-be70-f53af379a097"
+   }
+  }
+ }
+}
