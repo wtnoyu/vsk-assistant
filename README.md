@@ -6,6 +6,8 @@
 В репозитории две версии ассистента и стенд, на котором они сравнивались на одних и тех же вопросах. По умолчанию работает версия 2 —
 ассистент на интентах на локальной модели Qwen3.5-4B: ни одного неверного ответа на 145 вопросах в четырёх прогонах, ответ за 1–2 секунды.
 
+Отчёты с ответами бота на каждый вопрос открываются в браузере: [версия 2](https://wtnoyu.github.io/vsk-assistant/evals/report_v2.html), [версия 1](https://wtnoyu.github.io/vsk-assistant/evals/report.html).
+
 ## Содержание
 
 - [Запуск за 5 минут](#запуск-за-5-минут) — установка, первый вопрос, диалог, ключи внешних моделей
@@ -358,7 +360,7 @@ python -m evals.run --strategy corpus_agent --model config/luna.env --judge conf
 к ошибкам вывода добавляется поиск: Qwen3.5-4B читает 82 % нужных пунктов, а из вопросов клиентов о своём договоре проходит 41 %.
 
 Полные правила агента — в [CLAUDE.md](CLAUDE.md), раздел «Правила ассистента corpus_agent»; все прогоны — в [evals/README.md](evals/README.md#прогоны-версии-1),
-эксперименты [0001](experiments/0001-local-models.md)–[0007](experiments/0007-repeat-call-guard.md), отчёт с ответами по каждому кейсу — `evals/report.html`.
+эксперименты [0001](experiments/0001-local-models.md)–[0007](experiments/0007-repeat-call-guard.md), отчёт с ответами по каждому кейсу — [evals/report.html](https://wtnoyu.github.io/vsk-assistant/evals/report.html).
 
 ### Версия 2: ассистент на интентах (`intent_agent`)
 
@@ -415,7 +417,7 @@ python -m evals.run --strategy corpus_agent --model config/luna.env --judge conf
 
 Планы версии — [архитектура](plans/v2-architecture.md), [данные](plans/v2-data.md), [тестирование](plans/v2-testing.md); прогоны —
 [evals/README.md](evals/README.md#прогоны-версии-2), эксперименты [0008](experiments/0008-intent-choice.md) и [0009](experiments/0009-intent-agent-full.md);
-отчёт версии 2 — `evals/report_v2.html` (открыть в браузере): итог, разрезы по группам интентов, клиентам и категориям, каталог,
+отчёт версии 2 — [evals/report_v2.html](https://wtnoyu.github.io/vsk-assistant/evals/report_v2.html): итог, разрезы по группам интентов, клиентам и категориям, каталог,
 ответ и трасса по каждому вопросу, все 572 ответа книги, сравнение с версией 1.
 
 ### Сравнение и вывод
@@ -582,5 +584,5 @@ LLM_STREAM=false
 | [experiments/README.md](experiments/README.md) | девять экспериментов: гипотеза, ожидания, результат, решение |
 | [plans/](plans/v2-architecture.md) | планы версии 2: архитектура и гарантии, данные, тестирование |
 | [CONTRADICTIONS.md](CONTRADICTIONS.md) | противоречия в источниках ВСК |
-| [evals/ledger.md](evals/ledger.md), `evals/report.html`, `evals/report_v2.html` | журнал всех прогонов и отчёты с ответами по каждому вопросу |
+| [evals/ledger.md](evals/ledger.md), [evals/report.html](https://wtnoyu.github.io/vsk-assistant/evals/report.html), [evals/report_v2.html](https://wtnoyu.github.io/vsk-assistant/evals/report_v2.html) | журнал всех прогонов и отчёты с ответами по каждому вопросу |
 | [CLAUDE.md](CLAUDE.md) | структура репозитория, все команды, правила ассистентов и кода |
